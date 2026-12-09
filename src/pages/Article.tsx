@@ -1,35 +1,11 @@
-import { Link, useLocation } from "react-router-dom";
-import { ChevronLeft } from "lucide-react";
-import { articles, readingTime } from "../content";
-import { Heading } from "../components/Shared";
-import NotFound from "./NotFound";
-export default function Article() {
-  const a = articles.find(
-    (a) => a.slug === useLocation().pathname.split("/").pop(),
-  );
-  if (!a) return <NotFound />;
-  return (
-    <article className="reading">
-      <Link className="back-link" to="/curiosity-journal">
-        <ChevronLeft size={16} />
-        Curiosity Journal
-      </Link>
-      <Heading
-        label={`${a.category} / ${readingTime(a.body)} MIN READ`}
-        title={a.title}
-        text={a.description}
-      />
-      <div className="notice">
-        Sample article · Demonstration content, not a published article by Kian.
-      </div>
-      <div className="article-body">
-        {a.body.map((p, i) => (
-          <p key={i}>{p}</p>
-        ))}
-      </div>
-      <div className="reading-end">
-        ✳<span>Keep asking interesting questions.</span>
-      </div>
-    </article>
-  );
+import {useEffect,useRef,useState} from 'react';
+import {Link,useLocation} from 'react-router-dom';
+import {ArrowLeft,ArrowRight} from 'lucide-react';
+import {articles,readingTime} from '../content';
+import NotFound from './NotFound';
+import './CuriosityJournal.css';
+export default function Article(){const {pathname}=useLocation();const index=articles.findIndex(a=>a.slug===pathname.split('/').pop());const a=articles[index];const body=useRef<HTMLDivElement>(null);const [progress,setProgress]=useState(0);
+ useEffect(()=>{const update=()=>{const el=body.current;if(!el)return;const r=el.getBoundingClientRect();setProgress(Math.min(100,Math.max(0,(innerHeight-r.top)/Math.max(1,el.offsetHeight)*100)));};update();window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);return()=>{window.removeEventListener('scroll',update);window.removeEventListener('resize',update);};},[pathname]);
+ if(!a)return <NotFound/>;
+ return <article className="journal-essay"><div className="journal-reading-progress" role="progressbar" aria-label="Reading progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress)}><span style={{width:progress+'%'}}/></div><Link to="/curiosity-journal" className="journal-back"><ArrowLeft size={16}/> Back to the journal</Link><header><span className="journal-entry-label">ENTRY {a.entry} <i/> {a.category} / {readingTime(a.body)} MIN READ</span><h1>{a.title}</h1><p>{a.description}</p></header><div className={`journal-essay-cover ${a.entry==='03'?'is-logo':''}`}><img src={a.image} alt={a.alt}/></div><div className="journal-essay-body" ref={body}>{a.body.map((p,i)=>p.startsWith('## ')?<h2 key={i}>{p.slice(3)}</h2>:<p key={i}>{a.entry==='03'&&i===0?<>{p.split('The Monument Collective')[0]}<a href="https://themonumentcollective.com" target="_blank" rel="noopener noreferrer">The Monument Collective<span className="journal-sr"> (opens in a new tab)</span></a>{p.split('The Monument Collective')[1]}</>:p}</p>)}</div><nav className="journal-essay-nav" aria-label="More journal entries">{index>0?<Link to={'/curiosity-journal/'+articles[index-1].slug}><span><ArrowLeft size={16}/> Previous entry</span><strong>{articles[index-1].title}</strong></Link>:<Link to="/curiosity-journal"><span><ArrowLeft size={16}/> The collection</span><strong>Back to the journal</strong></Link>}{index<articles.length-1&&<Link to={'/curiosity-journal/'+articles[index+1].slug}><span>Next entry <ArrowRight size={16}/></span><strong>{articles[index+1].title}</strong></Link>}</nav></article>;
 }
