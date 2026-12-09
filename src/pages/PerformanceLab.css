@@ -848,7 +848,7 @@ to {
 /* This layout exists only while the Performance Lab route is mounted. */
 body:has(.performance-layout){background:#101310}
 .site-shell.performance-layout{max-width:none;padding:0;background:#101310;color:#f2f4ef;min-height:100vh}
-.performance-layout>.site-header{width:87%;max-width:1253px;margin:auto;border-color:#39443c;color:#f2f4ef}
+.performance-layout>.site-header{width:87%;max-width:1253px;margin:auto;border-bottom:0;color:#f2f4ef}
 .performance-layout .site-header :is(.wordmark,.menu-toggle,.header-contact){color:#f2f4ef}
 .performance-layout .site-header nav a{color:#b8c3ba}
 .performance-layout .site-header nav a.active{color:#f2f4ef}
