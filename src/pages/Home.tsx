@@ -1,3 +1,4 @@
+import MonumentFeature from "../components/MonumentFeature";
 import BeerBuddy from "../components/BeerBuddy";
 import { Link } from "react-router-dom";
 import { ArrowUpRight, ArrowRight, BookOpen, PersonStanding, UserRound, Mail } from "lucide-react";
@@ -23,6 +24,8 @@ export default function Home() {
           {featuredProjects.map(project => <ProjectCard key={project.slug} project={project} />)}
         </div>
       </section>
+
+      <MonumentFeature />
 
       <section className="home-explore" aria-labelledby="explore-title">
         <div className="home-explore-intro">

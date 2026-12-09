@@ -1,0 +1,5 @@
+import {Link} from 'react-router-dom';
+import {ArrowRight,ArrowUpRight} from 'lucide-react';
+import {monument as tmc} from '../content/monument';
+import './MonumentFeature.css';
+export default function MonumentFeature(){return <section className="monument-feature" aria-labelledby="monument-feature-title"><div className="monument-feature-copy"><span>FOUNDER / THE MONUMENT COLLECTIVE</span><img src={tmc.logo} alt="The Monument Collective" width="340" height="100" loading="lazy"/><h2 id="monument-feature-title">A different kind<br/>of collective.</h2><p>{tmc.description}</p><div><Link to={tmc.route}>The story behind the business <ArrowRight size={17}/></Link><a href={tmc.website} target="_blank" rel="noopener noreferrer">Visit the website <ArrowUpRight size={16}/><span className="monument-feature-sr"> (opens in a new tab)</span></a></div></div><Link to={tmc.route} className="monument-feature-preview" aria-label="Explore The Monument Collective founder story"><img src={tmc.home} alt="The Monument Collective website, featuring tutor discovery and matching" width="1077" height="841" loading="lazy"/></Link></section>}

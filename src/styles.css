@@ -985,3 +985,5 @@ nav a:hover {
 
 /* All project-card thumbnails share one responsive 16:9 canvas. */
 .project-card .project-art { width: 100%; height: auto; aspect-ratio: 16 / 9; }
+/* Keep the six primary destinations comfortable without changing their behavior. */
+@media(min-width:761px){.site-header nav{gap:clamp(10px,1.4vw,22px)}}

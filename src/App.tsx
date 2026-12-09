@@ -20,6 +20,7 @@ import Soundcheck from "./pages/Soundcheck";
 import ProjectDetail from "./pages/ProjectDetail";
 import Article from "./pages/Article";
 import NotFound from "./pages/NotFound";
+const MonumentCollective = lazy(() => import("./pages/MonumentCollective"));
 const AboutMe = lazy(() => import("./pages/AboutMe"));
 function Brand({ showMascot = true }: { showMascot?: boolean }) {
   return (
@@ -117,6 +118,7 @@ export default function App() {
             <Route path="/projects/:slug" element={<ProjectDetail />} />
             <Route path="/curiosity-journal" element={<CuriosityJournal />} />
             <Route path="/performance-lab" element={<PerformanceLab />} />
+            <Route path="/the-monument-collective" element={<Suspense fallback={<p role="status">Loading The Monument Collective…</p>}><MonumentCollective /></Suspense>} />
             <Route path="/soundcheck" element={<Soundcheck />} />
             <Route path="/curiosity-journal/:slug" element={<Article />} />
             <Route path="/writing/:slug" element={<Article />} />
