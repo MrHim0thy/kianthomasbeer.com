@@ -1,16 +1,21 @@
 {
   "metadata": {
     "source": "Connected Apple Health synced from Google Health/Fitbit",
-    "snapshotCreated": "2026-11-05",
-    "lastDataDate": "2026-11-04",
+    "snapshotCreated": "2026-12-08",
+    "lastDataDate": "2026-12-08",
     "status": "historical_snapshot_not_live",
     "notes": [
       "Workout records with identical start and end timestamps were collapsed; other overlaps may still represent duplicates.",
       "Workout type labels beyond verified categories require mapping validation.",
-      "Steps are daily summary values for Oct 22 to Nov 4 only.",
       "Sleep segments were grouped by gaps greater than 90 minutes; only asleep stages counted.",
       "Missing data means unavailable, not zero.",
-      "Never claim automatic updates from this file."
+      "Never claim automatic updates from this file.",
+      "Update through 2026-12-08: 53 unique workout intervals; 4 repeated intervals removed (conflicting measurements set to null); 1 conflicting activity interval left unclassified.",
+      "December 8, 2026 may be incomplete. New sleep is assigned to wake date; asleep interval unions exclude in-bed and awake time.",
+      "Daily source values interpreted in standard HealthKit export units: metres, kg, kcal, bpm, breaths/min and mL/kg/min. Source omits explicit unit metadata; confirm upstream units before future imports."
+    ],
+    "imports": [
+      "2026-12-08"
     ]
   },
   "workouts": [
@@ -20,9 +25,9 @@
       "end": "2026-10-01T23:35:37.000000-05:00",
       "activityCode": 20,
       "activity": "Workout type 20 (verify mapping)",
-      "durationMinutes": 30.0,
+      "durationMinutes": 30,
       "distanceMiles": null,
-      "energyKcal": 123.0
+      "energyKcal": 123
     },
     {
       "date": "2026-10-02",
@@ -30,9 +35,9 @@
       "end": "2026-10-02T20:26:20.000000-05:00",
       "activityCode": 37,
       "activity": "Running",
-      "durationMinutes": 32.0,
+      "durationMinutes": 32,
       "distanceMiles": 3.98,
-      "energyKcal": 462.0
+      "energyKcal": 462
     },
     {
       "date": "2026-10-04",
@@ -40,9 +45,9 @@
       "end": "2026-10-04T00:57:00.000000-05:00",
       "activityCode": 11,
       "activity": "Workout type 11 (verify mapping)",
-      "durationMinutes": 40.0,
+      "durationMinutes": 40,
       "distanceMiles": null,
-      "energyKcal": 171.0
+      "energyKcal": 171
     },
     {
       "date": "2026-10-04",
@@ -52,7 +57,7 @@
       "activity": "Cycling",
       "durationMinutes": 29.7,
       "distanceMiles": null,
-      "energyKcal": 297.0
+      "energyKcal": 297
     },
     {
       "date": "2026-10-05",
@@ -60,9 +65,9 @@
       "end": "2026-10-05T22:04:22.000000-05:00",
       "activityCode": 50,
       "activity": "Workout type 50 (verify mapping)",
-      "durationMinutes": 55.0,
+      "durationMinutes": 55,
       "distanceMiles": null,
-      "energyKcal": 262.0
+      "energyKcal": 262
     },
     {
       "date": "2026-10-07",
@@ -70,9 +75,9 @@
       "end": "2026-10-07T13:28:00.000000-05:00",
       "activityCode": 63,
       "activity": "Workout type 63 (verify mapping)",
-      "durationMinutes": 55.0,
+      "durationMinutes": 55,
       "distanceMiles": null,
-      "energyKcal": 547.0
+      "energyKcal": 547
     },
     {
       "date": "2026-10-08",
@@ -80,9 +85,9 @@
       "end": "2026-10-08T21:46:00.000000-05:00",
       "activityCode": 20,
       "activity": "Workout type 20 (verify mapping)",
-      "durationMinutes": 43.0,
+      "durationMinutes": 43,
       "distanceMiles": null,
-      "energyKcal": 202.0
+      "energyKcal": 202
     },
     {
       "date": "2026-10-09",
@@ -92,7 +97,7 @@
       "activity": "Workout type 79 (verify mapping)",
       "durationMinutes": 115.2,
       "distanceMiles": null,
-      "energyKcal": 1001.0
+      "energyKcal": 1001
     },
     {
       "date": "2026-10-10",
@@ -100,9 +105,9 @@
       "end": "2026-10-10T14:26:00.000000-05:00",
       "activityCode": 37,
       "activity": "Running",
-      "durationMinutes": 6.0,
+      "durationMinutes": 6,
       "distanceMiles": 1.01,
-      "energyKcal": 78.0
+      "energyKcal": 78
     },
     {
       "date": "2026-10-11",
@@ -110,9 +115,9 @@
       "end": "2026-10-12T00:05:00.000000-05:00",
       "activityCode": 20,
       "activity": "Workout type 20 (verify mapping)",
-      "durationMinutes": 45.0,
+      "durationMinutes": 45,
       "distanceMiles": null,
-      "energyKcal": 212.0
+      "energyKcal": 212
     },
     {
       "date": "2026-10-12",
@@ -120,9 +125,9 @@
       "end": "2026-10-12T17:12:00.000000-05:00",
       "activityCode": 37,
       "activity": "Running",
-      "durationMinutes": 40.0,
+      "durationMinutes": 40,
       "distanceMiles": 3.65,
-      "energyKcal": 516.0
+      "energyKcal": 516
     },
     {
       "date": "2026-10-13",
@@ -132,7 +137,7 @@
       "activity": "Cycling",
       "durationMinutes": 28.4,
       "distanceMiles": null,
-      "energyKcal": 69.0
+      "energyKcal": 69
     },
     {
       "date": "2026-10-13",
@@ -142,7 +147,7 @@
       "activity": "Cycling",
       "durationMinutes": 26.3,
       "distanceMiles": null,
-      "energyKcal": 124.0
+      "energyKcal": 124
     },
     {
       "date": "2026-10-13",
@@ -152,7 +157,7 @@
       "activity": "Cycling",
       "durationMinutes": 30.7,
       "distanceMiles": 0.63,
-      "energyKcal": 203.0
+      "energyKcal": 203
     },
     {
       "date": "2026-10-14",
@@ -160,9 +165,9 @@
       "end": "2026-10-14T22:15:44.000000-05:00",
       "activityCode": 79,
       "activity": "Workout type 79 (verify mapping)",
-      "durationMinutes": 58.0,
+      "durationMinutes": 58,
       "distanceMiles": null,
-      "energyKcal": 487.0
+      "energyKcal": 487
     },
     {
       "date": "2026-10-16",
@@ -170,9 +175,9 @@
       "end": "2026-10-16T14:13:27.200000-05:00",
       "activityCode": 13,
       "activity": "Cycling",
-      "durationMinutes": 32.0,
+      "durationMinutes": 32,
       "distanceMiles": null,
-      "energyKcal": 155.0
+      "energyKcal": 155
     },
     {
       "date": "2026-10-16",
@@ -182,7 +187,7 @@
       "activity": "Cycling",
       "durationMinutes": 40.1,
       "distanceMiles": null,
-      "energyKcal": 250.0
+      "energyKcal": 250
     },
     {
       "date": "2026-10-17",
@@ -192,7 +197,7 @@
       "activity": "Ultimate frisbee / disc sports",
       "durationMinutes": 92.2,
       "distanceMiles": null,
-      "energyKcal": 949.0
+      "energyKcal": 949
     },
     {
       "date": "2026-10-17",
@@ -200,9 +205,9 @@
       "end": "2026-10-17T11:42:59.000000-05:00",
       "activityCode": 75,
       "activity": "Ultimate frisbee / disc sports",
-      "durationMinutes": 23.0,
+      "durationMinutes": 23,
       "distanceMiles": null,
-      "energyKcal": 252.0
+      "energyKcal": 252
     },
     {
       "date": "2026-10-17",
@@ -212,7 +217,7 @@
       "activity": "Ultimate frisbee / disc sports",
       "durationMinutes": 19.4,
       "distanceMiles": null,
-      "energyKcal": 187.0
+      "energyKcal": 187
     },
     {
       "date": "2026-10-17",
@@ -222,7 +227,7 @@
       "activity": "Ultimate frisbee / disc sports",
       "durationMinutes": 22.3,
       "distanceMiles": null,
-      "energyKcal": 204.0
+      "energyKcal": 204
     },
     {
       "date": "2026-10-18",
@@ -232,7 +237,7 @@
       "activity": "Ultimate frisbee / disc sports",
       "durationMinutes": 74.3,
       "distanceMiles": null,
-      "energyKcal": 725.0
+      "energyKcal": 725
     },
     {
       "date": "2026-10-18",
@@ -242,7 +247,7 @@
       "activity": "Ultimate frisbee / disc sports",
       "durationMinutes": 80.2,
       "distanceMiles": null,
-      "energyKcal": 830.0
+      "energyKcal": 830
     },
     {
       "date": "2026-10-18",
@@ -252,7 +257,7 @@
       "activity": "Ultimate frisbee / disc sports",
       "durationMinutes": 66.5,
       "distanceMiles": null,
-      "energyKcal": 688.0
+      "energyKcal": 688
     },
     {
       "date": "2026-10-21",
@@ -262,7 +267,7 @@
       "activity": "Workout type 50 (verify mapping)",
       "durationMinutes": 33.4,
       "distanceMiles": null,
-      "energyKcal": 154.0
+      "energyKcal": 154
     },
     {
       "date": "2026-10-21",
@@ -272,7 +277,7 @@
       "activity": "Workout type 50 (verify mapping)",
       "durationMinutes": 46.2,
       "distanceMiles": null,
-      "energyKcal": 202.0
+      "energyKcal": 202
     },
     {
       "date": "2026-10-23",
@@ -282,7 +287,7 @@
       "activity": "Workout type 47 (verify mapping)",
       "durationMinutes": 30.2,
       "distanceMiles": null,
-      "energyKcal": 251.0
+      "energyKcal": 251
     },
     {
       "date": "2026-10-23",
@@ -292,7 +297,7 @@
       "activity": "Workout type 79 (verify mapping)",
       "durationMinutes": 22.4,
       "distanceMiles": null,
-      "energyKcal": 131.0
+      "energyKcal": 131
     },
     {
       "date": "2026-10-24",
@@ -302,7 +307,7 @@
       "activity": "Cycling",
       "durationMinutes": 30.2,
       "distanceMiles": 0.17,
-      "energyKcal": 263.0
+      "energyKcal": 263
     },
     {
       "date": "2026-10-25",
@@ -312,7 +317,7 @@
       "activity": "Workout type 34 (verify mapping)",
       "durationMinutes": 24.8,
       "distanceMiles": null,
-      "energyKcal": 182.0
+      "energyKcal": 182
     },
     {
       "date": "2026-10-25",
@@ -322,7 +327,7 @@
       "activity": "Cycling",
       "durationMinutes": 45.1,
       "distanceMiles": 0.02,
-      "energyKcal": 447.0
+      "energyKcal": 447
     },
     {
       "date": "2026-10-27",
@@ -330,9 +335,9 @@
       "end": "2026-10-27T14:18:39.600000-05:00",
       "activityCode": 13,
       "activity": "Cycling",
-      "durationMinutes": 27.0,
+      "durationMinutes": 27,
       "distanceMiles": null,
-      "energyKcal": 150.0
+      "energyKcal": 150
     },
     {
       "date": "2026-10-27",
@@ -340,9 +345,9 @@
       "end": "2026-10-27T16:31:27.000000-05:00",
       "activityCode": 13,
       "activity": "Cycling",
-      "durationMinutes": 33.0,
+      "durationMinutes": 33,
       "distanceMiles": null,
-      "energyKcal": 174.0
+      "energyKcal": 174
     },
     {
       "date": "2026-10-27",
@@ -352,7 +357,7 @@
       "activity": "Ultimate frisbee / disc sports",
       "durationMinutes": 35.1,
       "distanceMiles": 0.49,
-      "energyKcal": 259.0
+      "energyKcal": 259
     },
     {
       "date": "2026-10-27",
@@ -362,7 +367,7 @@
       "activity": "Cycling",
       "durationMinutes": 18.2,
       "distanceMiles": null,
-      "energyKcal": 184.0
+      "energyKcal": 184
     },
     {
       "date": "2026-10-27",
@@ -372,7 +377,7 @@
       "activity": "Workout type 50 (verify mapping)",
       "durationMinutes": 21.2,
       "distanceMiles": null,
-      "energyKcal": 83.0
+      "energyKcal": 83
     },
     {
       "date": "2026-10-28",
@@ -382,7 +387,7 @@
       "activity": "Running",
       "durationMinutes": 18.3,
       "distanceMiles": 1.84,
-      "energyKcal": 211.0
+      "energyKcal": 211
     },
     {
       "date": "2026-10-28",
@@ -392,7 +397,7 @@
       "activity": "Ultimate frisbee / disc sports",
       "durationMinutes": 36.1,
       "distanceMiles": 0.95,
-      "energyKcal": 281.0
+      "energyKcal": 281
     },
     {
       "date": "2026-10-29",
@@ -402,7 +407,7 @@
       "activity": "Ultimate frisbee / disc sports",
       "durationMinutes": 117.4,
       "distanceMiles": 3.45,
-      "energyKcal": 1177.0
+      "energyKcal": 1177
     },
     {
       "date": "2026-10-30",
@@ -412,7 +417,7 @@
       "activity": "Workout type 79 (verify mapping)",
       "durationMinutes": 128.2,
       "distanceMiles": null,
-      "energyKcal": 959.0
+      "energyKcal": 959
     },
     {
       "date": "2026-11-02",
@@ -422,7 +427,7 @@
       "activity": "Workout type 50 (verify mapping)",
       "durationMinutes": 17.8,
       "distanceMiles": null,
-      "energyKcal": 89.0
+      "energyKcal": 89
     },
     {
       "date": "2026-11-02",
@@ -432,7 +437,7 @@
       "activity": "Workout type 50 (verify mapping)",
       "durationMinutes": 31.6,
       "distanceMiles": null,
-      "energyKcal": 134.0
+      "energyKcal": 134
     },
     {
       "date": "2026-11-02",
@@ -442,7 +447,7 @@
       "activity": "Cycling",
       "durationMinutes": 35.2,
       "distanceMiles": 0.21,
-      "energyKcal": 294.0
+      "energyKcal": 294
     },
     {
       "date": "2026-11-04",
@@ -452,7 +457,7 @@
       "activity": "Workout type 34 (verify mapping)",
       "durationMinutes": 43.1,
       "distanceMiles": 0.66,
-      "energyKcal": 269.0
+      "energyKcal": 269
     },
     {
       "date": "2026-11-04",
@@ -460,9 +465,9 @@
       "end": "2026-11-04T20:56:17.000000-05:00",
       "activityCode": 75,
       "activity": "Ultimate frisbee / disc sports",
-      "durationMinutes": 82.0,
+      "durationMinutes": 82,
       "distanceMiles": 2.3,
-      "energyKcal": 851.0
+      "energyKcal": 851
     },
     {
       "date": "2026-11-04",
@@ -472,7 +477,537 @@
       "activity": "Workout type 52 (verify mapping)",
       "durationMinutes": 17.6,
       "distanceMiles": 0.55,
-      "energyKcal": 125.0
+      "energyKcal": 125
+    },
+    {
+      "date": "2026-11-05",
+      "start": "2026-11-05T01:17:55.200000-05:00",
+      "end": "2026-11-05T01:34:29.200000-05:00",
+      "activityCode": 52,
+      "activity": "HealthKit activity",
+      "durationMinutes": 16.566666666666666,
+      "distanceMiles": 0.6078874373657839,
+      "energyKcal": 118
+    },
+    {
+      "date": "2026-11-05",
+      "start": "2026-11-05T18:28:11.600000-05:00",
+      "end": "2026-11-05T19:37:21.600000-05:00",
+      "activityCode": 79,
+      "activity": "HealthKit activity",
+      "durationMinutes": 69.16666666666667,
+      "distanceMiles": null,
+      "energyKcal": 582
+    },
+    {
+      "date": "2026-11-05",
+      "start": "2026-11-05T19:45:34.600000-05:00",
+      "end": "2026-11-05T20:47:34.600000-05:00",
+      "activityCode": 50,
+      "activity": "HealthKit activity",
+      "durationMinutes": 62,
+      "distanceMiles": null,
+      "energyKcal": 300
+    },
+    {
+      "date": "2026-11-07",
+      "start": "2026-11-07T15:14:46.200000-05:00",
+      "end": "2026-11-07T15:30:09.200000-05:00",
+      "activityCode": 37,
+      "activity": "HealthKit activity",
+      "durationMinutes": 15.383333333333333,
+      "distanceMiles": 1.9133883122564226,
+      "energyKcal": 219
+    },
+    {
+      "date": "2026-11-07",
+      "start": "2026-11-07T16:55:26.200000-05:00",
+      "end": "2026-11-07T17:12:31.200000-05:00",
+      "activityCode": 37,
+      "activity": "HealthKit activity",
+      "durationMinutes": 17.083333333333332,
+      "distanceMiles": 1.8511269187942414,
+      "energyKcal": 225
+    },
+    {
+      "date": "2026-11-09",
+      "start": "2026-11-09T14:58:38.800000-05:00",
+      "end": "2026-11-09T15:22:50.800000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 24.2,
+      "distanceMiles": 0.5632108486439195,
+      "energyKcal": 186
+    },
+    {
+      "date": "2026-11-09",
+      "start": "2026-11-09T18:24:36.000000-05:00",
+      "end": "2026-11-09T18:41:20.000000-05:00",
+      "activityCode": 50,
+      "activity": "HealthKit activity",
+      "durationMinutes": 16.733333333333334,
+      "distanceMiles": null,
+      "energyKcal": 65
+    },
+    {
+      "date": "2026-11-09",
+      "start": "2026-11-09T18:49:09.600000-05:00",
+      "end": "2026-11-09T19:38:09.600000-05:00",
+      "activityCode": 50,
+      "activity": "HealthKit activity",
+      "durationMinutes": 49,
+      "distanceMiles": null,
+      "energyKcal": 217
+    },
+    {
+      "date": "2026-11-10",
+      "start": "2026-11-10T14:57:26.000000-05:00",
+      "end": "2026-11-10T15:31:59.000000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 34.55,
+      "distanceMiles": 0.4380045534080967,
+      "energyKcal": 218
+    },
+    {
+      "date": "2026-11-11",
+      "start": "2026-11-11T10:10:13.200000-05:00",
+      "end": "2026-11-11T11:38:48.200000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 88.58333333333333,
+      "distanceMiles": 2.35356766483735,
+      "energyKcal": null
+    },
+    {
+      "date": "2026-11-11",
+      "start": "2026-11-11T16:30:00.000000-05:00",
+      "end": "2026-11-11T18:06:25.000000-05:00",
+      "activityCode": 79,
+      "activity": "HealthKit activity",
+      "durationMinutes": 96.41666666666667,
+      "distanceMiles": null,
+      "energyKcal": null
+    },
+    {
+      "date": "2026-11-12",
+      "start": "2026-11-12T14:10:27.600000-05:00",
+      "end": "2026-11-12T14:37:07.600000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 26.666666666666668,
+      "distanceMiles": 0.3870521156446353,
+      "energyKcal": 183
+    },
+    {
+      "date": "2026-11-12",
+      "start": "2026-11-12T22:48:24.000000-05:00",
+      "end": "2026-11-12T23:51:24.000000-05:00",
+      "activityCode": 50,
+      "activity": "HealthKit activity",
+      "durationMinutes": 63,
+      "distanceMiles": null,
+      "energyKcal": 407
+    },
+    {
+      "date": "2026-11-14",
+      "start": "2026-11-14T10:12:19.200000-05:00",
+      "end": "2026-11-14T11:36:31.200000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 84.2,
+      "distanceMiles": 2.164360136801082,
+      "energyKcal": 816
+    },
+    {
+      "date": "2026-11-14",
+      "start": "2026-11-14T15:12:55.200000-05:00",
+      "end": "2026-11-14T15:34:55.200000-05:00",
+      "activityCode": 52,
+      "activity": "HealthKit activity",
+      "durationMinutes": 22,
+      "distanceMiles": 0.6860559333492405,
+      "energyKcal": 130
+    },
+    {
+      "date": "2026-11-15",
+      "start": "2026-11-15T11:31:46.800000-05:00",
+      "end": "2026-11-15T11:58:58.800000-05:00",
+      "activityCode": 52,
+      "activity": "HealthKit activity",
+      "durationMinutes": 27.2,
+      "distanceMiles": 0.7091088045812455,
+      "energyKcal": null
+    },
+    {
+      "date": "2026-11-15",
+      "start": "2026-11-15T11:58:58.800000-05:00",
+      "end": "2026-11-15T12:14:36.800000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 15.633333333333333,
+      "distanceMiles": 0.1583253797820727,
+      "energyKcal": 102
+    },
+    {
+      "date": "2026-11-15",
+      "start": "2026-11-15T12:39:30.000000-05:00",
+      "end": "2026-11-15T12:58:53.000000-05:00",
+      "activityCode": 52,
+      "activity": "HealthKit activity",
+      "durationMinutes": 19.383333333333333,
+      "distanceMiles": 0.3710207388849121,
+      "energyKcal": 106
+    },
+    {
+      "date": "2026-11-15",
+      "start": "2026-11-15T16:46:39.600000-05:00",
+      "end": "2026-11-15T19:20:41.600000-05:00",
+      "activityCode": 6,
+      "activity": "HealthKit activity",
+      "durationMinutes": 154.03333333333333,
+      "distanceMiles": 3.285313767597232,
+      "energyKcal": 1452
+    },
+    {
+      "date": "2026-11-16",
+      "start": "2026-11-16T15:21:16.800000-05:00",
+      "end": "2026-11-16T15:42:08.800000-05:00",
+      "activityCode": 50,
+      "activity": "HealthKit activity",
+      "durationMinutes": 20.866666666666667,
+      "distanceMiles": null,
+      "energyKcal": 98
+    },
+    {
+      "date": "2026-11-16",
+      "start": "2026-11-16T15:48:58.800000-05:00",
+      "end": "2026-11-16T16:04:38.800000-05:00",
+      "activityCode": 50,
+      "activity": "HealthKit activity",
+      "durationMinutes": 15.666666666666666,
+      "distanceMiles": null,
+      "energyKcal": 66
+    },
+    {
+      "date": "2026-11-16",
+      "start": "2026-11-16T16:15:43.200000-05:00",
+      "end": "2026-11-16T16:40:44.200000-05:00",
+      "activityCode": 50,
+      "activity": "HealthKit activity",
+      "durationMinutes": 25.016666666666666,
+      "distanceMiles": null,
+      "energyKcal": 56
+    },
+    {
+      "date": "2026-11-18",
+      "start": "2026-11-18T00:51:00.000000-05:00",
+      "end": "2026-11-18T01:12:33.000000-05:00",
+      "activityCode": 13,
+      "activity": "HealthKit activity",
+      "durationMinutes": 21.5,
+      "distanceMiles": 0.12218146027201145,
+      "energyKcal": 179
+    },
+    {
+      "date": "2026-11-18",
+      "start": "2026-11-18T15:05:26.400000-05:00",
+      "end": "2026-11-18T15:37:01.400000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 31.583333333333332,
+      "distanceMiles": 0.520211962141096,
+      "energyKcal": 258
+    },
+    {
+      "date": "2026-11-18",
+      "start": "2026-11-18T18:54:57.200000-05:00",
+      "end": "2026-11-18T20:25:27.200000-05:00",
+      "activityCode": 6,
+      "activity": "HealthKit activity",
+      "durationMinutes": 90.5,
+      "distanceMiles": 2.6323769187942414,
+      "energyKcal": 833
+    },
+    {
+      "date": "2026-11-22",
+      "start": "2026-11-22T14:37:01.200000-05:00",
+      "end": "2026-11-22T15:09:38.200000-05:00",
+      "activityCode": 20,
+      "activity": "HealthKit activity",
+      "durationMinutes": 32.61666666666667,
+      "distanceMiles": null,
+      "energyKcal": 154
+    },
+    {
+      "date": "2026-11-23",
+      "start": "2026-11-23T20:50:29.400000-05:00",
+      "end": "2026-11-23T21:45:34.400000-05:00",
+      "activityCode": 13,
+      "activity": "HealthKit activity",
+      "durationMinutes": 55.083333333333336,
+      "distanceMiles": 0.16056231607412708,
+      "energyKcal": 515
+    },
+    {
+      "date": "2026-11-24",
+      "start": "2026-11-24T16:37:22.400000-05:00",
+      "end": "2026-11-24T17:01:57.400000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 24.583333333333332,
+      "distanceMiles": 0.45577576950608445,
+      "energyKcal": 180
+    },
+    {
+      "date": "2026-11-25",
+      "start": "2026-11-25T16:22:00.000000-05:00",
+      "end": "2026-11-25T16:57:00.000000-05:00",
+      "activityCode": 13,
+      "activity": "HealthKit activity",
+      "durationMinutes": 35,
+      "distanceMiles": 0.011557504175614412,
+      "energyKcal": 368
+    },
+    {
+      "date": "2026-11-26",
+      "start": "2026-11-26T22:37:09.000000-05:00",
+      "end": "2026-11-26T23:07:22.000000-05:00",
+      "activityCode": 13,
+      "activity": "HealthKit activity",
+      "durationMinutes": 30.166666666666668,
+      "distanceMiles": 0.07563205877674381,
+      "energyKcal": 338
+    },
+    {
+      "date": "2026-11-27",
+      "start": "2026-11-27T13:30:47.000000-05:00",
+      "end": "2026-11-27T14:09:25.000000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 38.63333333333333,
+      "distanceMiles": 0.4990232044858029,
+      "energyKcal": 219
+    },
+    {
+      "date": "2026-11-27",
+      "start": "2026-11-27T15:28:13.200000-05:00",
+      "end": "2026-11-27T15:41:58.200000-05:00",
+      "activityCode": 37,
+      "activity": "HealthKit activity",
+      "durationMinutes": 13.75,
+      "distanceMiles": 1.6317828879344627,
+      "energyKcal": 198
+    },
+    {
+      "date": "2026-11-27",
+      "start": "2026-11-27T21:57:30.000000-05:00",
+      "end": "2026-11-27T22:18:55.000000-05:00",
+      "activityCode": 52,
+      "activity": "HealthKit activity",
+      "durationMinutes": 21.416666666666668,
+      "distanceMiles": 1.1573038455420346,
+      "energyKcal": 175
+    },
+    {
+      "date": "2026-11-28",
+      "start": "2026-11-28T13:56:46.800000-05:00",
+      "end": "2026-11-28T14:11:46.800000-05:00",
+      "activityCode": 52,
+      "activity": "HealthKit activity",
+      "durationMinutes": 15,
+      "distanceMiles": 0.13757158196134575,
+      "energyKcal": 60
+    },
+    {
+      "date": "2026-11-28",
+      "start": "2026-11-28T15:29:25.000000-05:00",
+      "end": "2026-11-28T15:56:00.000000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 26.583333333333332,
+      "distanceMiles": 0.4412978207269546,
+      "energyKcal": 212
+    },
+    {
+      "date": "2026-11-28",
+      "start": "2026-11-28T19:23:30.000000-05:00",
+      "end": "2026-11-28T19:59:30.000000-05:00",
+      "activityCode": 52,
+      "activity": "HealthKit activity",
+      "durationMinutes": 36,
+      "distanceMiles": 1.461589318380657,
+      "energyKcal": 243
+    },
+    {
+      "date": "2026-11-28",
+      "start": "2026-11-28T21:07:47.800000-05:00",
+      "end": "2026-11-28T21:41:00.800000-05:00",
+      "activityCode": 52,
+      "activity": "HealthKit activity",
+      "durationMinutes": 33.21666666666667,
+      "distanceMiles": 1.490669490177364,
+      "energyKcal": 253
+    },
+    {
+      "date": "2026-11-28",
+      "start": "2026-11-28T22:27:23.600000-05:00",
+      "end": "2026-11-28T22:38:58.600000-05:00",
+      "activityCode": 37,
+      "activity": "HealthKit activity",
+      "durationMinutes": 11.583333333333334,
+      "distanceMiles": 1.4189632545931758,
+      "energyKcal": 161
+    },
+    {
+      "date": "2026-11-29",
+      "start": "2026-11-29T13:33:01.400000-05:00",
+      "end": "2026-11-29T15:18:16.400000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 105.25,
+      "distanceMiles": 2.2402295593732604,
+      "energyKcal": 988
+    },
+    {
+      "date": "2026-11-30",
+      "start": "2026-11-30T13:03:46.800000-05:00",
+      "end": "2026-11-30T14:27:46.800000-05:00",
+      "activityCode": 50,
+      "activity": "HealthKit activity",
+      "durationMinutes": 84,
+      "distanceMiles": null,
+      "energyKcal": 246
+    },
+    {
+      "date": "2026-11-30",
+      "start": "2026-11-30T17:25:36.800000-05:00",
+      "end": "2026-11-30T19:11:19.800000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 105.71666666666667,
+      "distanceMiles": 2.1711952199156923,
+      "energyKcal": 897
+    },
+    {
+      "date": "2026-12-01",
+      "start": "2026-12-01T15:57:42.000000-05:00",
+      "end": "2026-12-01T16:31:42.000000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 34,
+      "distanceMiles": 0.4372589079774119,
+      "energyKcal": 151
+    },
+    {
+      "date": "2026-12-02",
+      "start": "2026-12-02T00:14:29.000000-05:00",
+      "end": "2026-12-02T00:35:49.000000-05:00",
+      "activityCode": 13,
+      "activity": "HealthKit activity",
+      "durationMinutes": 21.1,
+      "distanceMiles": 0.026111881611389488,
+      "energyKcal": 182
+    },
+    {
+      "date": "2026-12-02",
+      "start": "2026-12-02T14:42:00.000000-05:00",
+      "end": "2026-12-02T15:38:30.000000-05:00",
+      "activityCode": 0,
+      "activity": "Conflicting source activity labels",
+      "durationMinutes": 56.5,
+      "distanceMiles": null,
+      "energyKcal": 550
+    },
+    {
+      "date": "2026-12-04",
+      "start": "2026-12-04T14:24:55.000000-05:00",
+      "end": "2026-12-04T14:39:21.000000-05:00",
+      "activityCode": 37,
+      "activity": "HealthKit activity",
+      "durationMinutes": 14.35,
+      "distanceMiles": 1.7975448381452317,
+      "energyKcal": 212
+    },
+    {
+      "date": "2026-12-04",
+      "start": "2026-12-04T15:32:00.000000-05:00",
+      "end": "2026-12-04T16:15:38.000000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 43.63333333333333,
+      "distanceMiles": 0.5498513680108168,
+      "energyKcal": 328
+    },
+    {
+      "date": "2026-12-05",
+      "start": "2026-12-05T10:11:39.000000-05:00",
+      "end": "2026-12-05T12:26:09.000000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 134.5,
+      "distanceMiles": 4.103286805058459,
+      "energyKcal": 1460
+    },
+    {
+      "date": "2026-12-05",
+      "start": "2026-12-05T17:11:50.000000-05:00",
+      "end": "2026-12-05T19:06:10.000000-05:00",
+      "activityCode": 79,
+      "activity": "HealthKit activity",
+      "durationMinutes": 114.33333333333333,
+      "distanceMiles": null,
+      "energyKcal": 762
+    },
+    {
+      "date": "2026-12-07",
+      "start": "2026-12-07T00:46:37.200000-05:00",
+      "end": "2026-12-07T02:11:37.200000-05:00",
+      "activityCode": 50,
+      "activity": "HealthKit activity",
+      "durationMinutes": 85,
+      "distanceMiles": null,
+      "energyKcal": 25
+    },
+    {
+      "date": "2026-12-07",
+      "start": "2026-12-07T14:55:33.800000-05:00",
+      "end": "2026-12-07T15:30:28.800000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 34.916666666666664,
+      "distanceMiles": 0.6226139346218086,
+      "energyKcal": 227
+    },
+    {
+      "date": "2026-12-07",
+      "start": "2026-12-07T19:17:15.400000-05:00",
+      "end": "2026-12-07T19:33:00.400000-05:00",
+      "activityCode": 50,
+      "activity": "HealthKit activity",
+      "durationMinutes": 15.75,
+      "distanceMiles": null,
+      "energyKcal": 73
+    },
+    {
+      "date": "2026-12-07",
+      "start": "2026-12-07T20:15:39.600000-05:00",
+      "end": "2026-12-07T20:29:10.600000-05:00",
+      "activityCode": 50,
+      "activity": "HealthKit activity",
+      "durationMinutes": 13.516666666666667,
+      "distanceMiles": null,
+      "energyKcal": 47
+    },
+    {
+      "date": "2026-12-08",
+      "start": "2026-12-08T15:23:28.800000-05:00",
+      "end": "2026-12-08T15:48:17.800000-05:00",
+      "activityCode": 75,
+      "activity": "HealthKit activity",
+      "durationMinutes": 24.816666666666666,
+      "distanceMiles": 0.34448818897637795,
+      "energyKcal": 140
     }
   ],
   "dailyActivity": [
@@ -545,36 +1080,372 @@
       "date": "2026-11-04",
       "steps": 6738,
       "walkingRunningMiles": 3
+    },
+    {
+      "date": "2026-11-05",
+      "steps": 7203,
+      "walkingRunningMiles": 3.003086972083035,
+      "activeEnergyKcal": 565
+    },
+    {
+      "date": "2026-11-06",
+      "steps": 4718,
+      "walkingRunningMiles": 1.9100950449375647,
+      "activeEnergyKcal": 136
+    },
+    {
+      "date": "2026-11-07",
+      "steps": 11270,
+      "walkingRunningMiles": 5.932852143482065,
+      "activeEnergyKcal": 594
+    },
+    {
+      "date": "2026-11-08",
+      "steps": 3423,
+      "walkingRunningMiles": 1.613079615048119,
+      "activeEnergyKcal": 158
+    },
+    {
+      "date": "2026-11-09",
+      "steps": 3472,
+      "walkingRunningMiles": 1.3819295315358306,
+      "activeEnergyKcal": 143
+    },
+    {
+      "date": "2026-11-10",
+      "steps": 3092,
+      "walkingRunningMiles": 1.5167670802513322,
+      "activeEnergyKcal": 162
+    },
+    {
+      "date": "2026-11-11",
+      "steps": 11569,
+      "walkingRunningMiles": 5.06231110315756,
+      "activeEnergyKcal": 1129
+    },
+    {
+      "date": "2026-11-12",
+      "steps": 2594,
+      "walkingRunningMiles": 1.2185089079774118,
+      "activeEnergyKcal": 170
+    },
+    {
+      "date": "2026-11-13",
+      "steps": 3794,
+      "walkingRunningMiles": 1.745431678994671,
+      "activeEnergyKcal": 193
+    },
+    {
+      "date": "2026-11-14",
+      "steps": 12346,
+      "walkingRunningMiles": 5.036213513083592,
+      "activeEnergyKcal": 918
+    },
+    {
+      "date": "2026-11-15",
+      "steps": 11071,
+      "walkingRunningMiles": 5.253693430366659,
+      "activeEnergyKcal": 1111
+    },
+    {
+      "date": "2026-11-16",
+      "steps": 2444,
+      "walkingRunningMiles": 1.0662729658792651,
+      "activeEnergyKcal": 279
+    },
+    {
+      "date": "2026-11-17",
+      "steps": 1083,
+      "walkingRunningMiles": 0.5039320369044779,
+      "activeEnergyKcal": 120
+    },
+    {
+      "date": "2026-11-18",
+      "steps": 9384,
+      "walkingRunningMiles": 4.2936749383599775,
+      "activeEnergyKcal": 831
+    },
+    {
+      "date": "2026-11-19",
+      "steps": 1445,
+      "walkingRunningMiles": 0.6766732283464567,
+      "activeEnergyKcal": 50
+    },
+    {
+      "date": "2026-11-20",
+      "steps": 4323,
+      "walkingRunningMiles": 1.825588562793287,
+      "activeEnergyKcal": 174
+    },
+    {
+      "date": "2026-11-21",
+      "steps": 1876,
+      "walkingRunningMiles": 0.735082120416766,
+      "activeEnergyKcal": 54
+    },
+    {
+      "date": "2026-11-22",
+      "steps": 1504,
+      "walkingRunningMiles": 0.5834675495108566,
+      "activeEnergyKcal": 68
+    },
+    {
+      "date": "2026-11-23",
+      "steps": 4089,
+      "walkingRunningMiles": 1.7031784379225323,
+      "activeEnergyKcal": 132
+    },
+    {
+      "date": "2026-11-24",
+      "steps": 5581,
+      "walkingRunningMiles": 2.128817704605106,
+      "activeEnergyKcal": 139
+    },
+    {
+      "date": "2026-11-25",
+      "steps": 2700,
+      "walkingRunningMiles": 1.0581951403801797,
+      "activeEnergyKcal": 78
+    },
+    {
+      "date": "2026-11-26",
+      "steps": 3211,
+      "walkingRunningMiles": 1.280024656008908,
+      "activeEnergyKcal": 107
+    },
+    {
+      "date": "2026-11-27",
+      "steps": 8307,
+      "walkingRunningMiles": 4.240858387019804,
+      "activeEnergyKcal": 400
+    },
+    {
+      "date": "2026-11-28",
+      "steps": 15139,
+      "walkingRunningMiles": 6.72634315596914,
+      "activeEnergyKcal": 715
+    },
+    {
+      "date": "2026-11-29",
+      "steps": 5398,
+      "walkingRunningMiles": 2.4494452397995703,
+      "activeEnergyKcal": 609
+    },
+    {
+      "date": "2026-11-30",
+      "steps": 8595,
+      "walkingRunningMiles": 3.841938081603436,
+      "activeEnergyKcal": 837
+    },
+    {
+      "date": "2026-12-01",
+      "steps": 4750,
+      "walkingRunningMiles": 2.097127773801002,
+      "activeEnergyKcal": 194
+    },
+    {
+      "date": "2026-12-02",
+      "steps": 4594,
+      "walkingRunningMiles": 1.966639823431162,
+      "activeEnergyKcal": 182
+    },
+    {
+      "date": "2026-12-03",
+      "steps": 1804,
+      "walkingRunningMiles": 0.7599369681062594,
+      "activeEnergyKcal": 109
+    },
+    {
+      "date": "2026-12-04",
+      "steps": 6610,
+      "walkingRunningMiles": 3.4374254354569316,
+      "activeEnergyKcal": 446
+    },
+    {
+      "date": "2026-12-05",
+      "steps": 15622,
+      "walkingRunningMiles": 7.13644814284578,
+      "activeEnergyKcal": 1496
+    },
+    {
+      "date": "2026-12-06",
+      "steps": 835,
+      "walkingRunningMiles": 0.34361826930724565,
+      "activeEnergyKcal": 96
+    },
+    {
+      "date": "2026-12-07",
+      "steps": 2451,
+      "walkingRunningMiles": 1.071865306609401,
+      "activeEnergyKcal": 194
+    },
+    {
+      "date": "2026-12-08",
+      "steps": 929,
+      "walkingRunningMiles": 0.4038912749542671,
+      "activeEnergyKcal": 92
     }
   ],
   "restingHeartRate": [
     {
       "date": "2026-10-27",
-      "bpm": 53.0
+      "bpm": 53
     },
     {
       "date": "2026-10-28",
-      "bpm": 54.0
+      "bpm": 54
     },
     {
       "date": "2026-10-29",
-      "bpm": 54.0
+      "bpm": 54
     },
     {
       "date": "2026-10-30",
-      "bpm": 53.0
+      "bpm": 53
     },
     {
       "date": "2026-10-31",
-      "bpm": 53.0
+      "bpm": 53
     },
     {
       "date": "2026-11-02",
-      "bpm": 52.0
+      "bpm": 52
     },
     {
       "date": "2026-11-03",
-      "bpm": 53.0
+      "bpm": 53
+    },
+    {
+      "date": "2026-11-05",
+      "bpm": 55
+    },
+    {
+      "date": "2026-11-06",
+      "bpm": 55
+    },
+    {
+      "date": "2026-11-07",
+      "bpm": 56
+    },
+    {
+      "date": "2026-11-08",
+      "bpm": 55
+    },
+    {
+      "date": "2026-11-09",
+      "bpm": 53
+    },
+    {
+      "date": "2026-11-10",
+      "bpm": 53
+    },
+    {
+      "date": "2026-11-11",
+      "bpm": 52
+    },
+    {
+      "date": "2026-11-12",
+      "bpm": 54
+    },
+    {
+      "date": "2026-11-13",
+      "bpm": 54
+    },
+    {
+      "date": "2026-11-14",
+      "bpm": 54
+    },
+    {
+      "date": "2026-11-15",
+      "bpm": 53
+    },
+    {
+      "date": "2026-11-16",
+      "bpm": 53
+    },
+    {
+      "date": "2026-11-17",
+      "bpm": 53
+    },
+    {
+      "date": "2026-11-18",
+      "bpm": 54
+    },
+    {
+      "date": "2026-11-19",
+      "bpm": 56
+    },
+    {
+      "date": "2026-11-20",
+      "bpm": 55
+    },
+    {
+      "date": "2026-11-21",
+      "bpm": 54
+    },
+    {
+      "date": "2026-11-22",
+      "bpm": 52
+    },
+    {
+      "date": "2026-11-23",
+      "bpm": 52
+    },
+    {
+      "date": "2026-11-24",
+      "bpm": 53
+    },
+    {
+      "date": "2026-11-25",
+      "bpm": 52
+    },
+    {
+      "date": "2026-11-26",
+      "bpm": 52
+    },
+    {
+      "date": "2026-11-27",
+      "bpm": 52
+    },
+    {
+      "date": "2026-11-28",
+      "bpm": 54
+    },
+    {
+      "date": "2026-11-29",
+      "bpm": 55
+    },
+    {
+      "date": "2026-11-30",
+      "bpm": 56
+    },
+    {
+      "date": "2026-12-01",
+      "bpm": 57
+    },
+    {
+      "date": "2026-12-02",
+      "bpm": 55
+    },
+    {
+      "date": "2026-12-03",
+      "bpm": 54
+    },
+    {
+      "date": "2026-12-04",
+      "bpm": 55
+    },
+    {
+      "date": "2026-12-05",
+      "bpm": 55
+    },
+    {
+      "date": "2026-12-06",
+      "bpm": 55
+    },
+    {
+      "date": "2026-12-07",
+      "bpm": 54
     }
   ],
   "sleepSessions": [
@@ -627,6 +1498,771 @@
       "date": "2026-11-04",
       "minutesAsleep": 459,
       "end": "2026-11-04T11:39:00.000000-05:00"
+    },
+    {
+      "date": "2026-11-05",
+      "end": "2026-11-05T11:58:00.000000-05:00",
+      "start": "2026-11-05T02:57:00.000000-05:00",
+      "minutesAsleep": 535,
+      "coreMinutes": 385,
+      "deepMinutes": 62,
+      "remMinutes": 88
+    },
+    {
+      "date": "2026-11-06",
+      "end": "2026-11-06T11:47:00.000000-05:00",
+      "start": "2026-11-06T02:59:00.000000-05:00",
+      "minutesAsleep": 506,
+      "coreMinutes": 433,
+      "deepMinutes": 53,
+      "remMinutes": 20
+    },
+    {
+      "date": "2026-11-07",
+      "end": "2026-11-07T07:35:00.000000-05:00",
+      "start": "2026-11-07T02:20:00.000000-05:00",
+      "minutesAsleep": 297,
+      "coreMinutes": 270,
+      "deepMinutes": 27,
+      "remMinutes": 0
+    },
+    {
+      "date": "2026-11-07",
+      "end": "2026-11-07T13:20:00.000000-05:00",
+      "start": "2026-11-07T10:25:00.000000-05:00",
+      "minutesAsleep": 163,
+      "coreMinutes": 143,
+      "deepMinutes": 20,
+      "remMinutes": 0
+    },
+    {
+      "date": "2026-11-08",
+      "end": "2026-11-08T11:53:00.000000-05:00",
+      "start": "2026-11-08T03:34:00.000000-05:00",
+      "minutesAsleep": 499,
+      "coreMinutes": 381,
+      "deepMinutes": 72,
+      "remMinutes": 46
+    },
+    {
+      "date": "2026-11-09",
+      "end": "2026-11-09T10:04:00.000000-05:00",
+      "start": "2026-11-09T02:15:00.000000-05:00",
+      "minutesAsleep": 464,
+      "coreMinutes": 297,
+      "deepMinutes": 74,
+      "remMinutes": 93
+    },
+    {
+      "date": "2026-11-09",
+      "end": "2026-11-09T12:05:00.000000-05:00",
+      "start": "2026-11-09T11:47:00.000000-05:00",
+      "minutesAsleep": 18,
+      "coreMinutes": 15,
+      "deepMinutes": 0,
+      "remMinutes": 3
+    },
+    {
+      "date": "2026-11-10",
+      "end": "2026-11-10T10:06:00.000000-05:00",
+      "start": "2026-11-10T02:38:00.000000-05:00",
+      "minutesAsleep": 441,
+      "coreMinutes": 355,
+      "deepMinutes": 35,
+      "remMinutes": 51
+    },
+    {
+      "date": "2026-11-10",
+      "end": "2026-11-10T12:54:00.000000-05:00",
+      "start": "2026-11-10T12:39:00.000000-05:00",
+      "minutesAsleep": 15,
+      "coreMinutes": 15,
+      "deepMinutes": 0,
+      "remMinutes": 0
+    },
+    {
+      "date": "2026-11-11",
+      "end": "2026-11-11T09:15:00.000000-05:00",
+      "start": "2026-11-11T03:54:00.000000-05:00",
+      "minutesAsleep": 315,
+      "coreMinutes": 215,
+      "deepMinutes": 30,
+      "remMinutes": 70
+    },
+    {
+      "date": "2026-11-12",
+      "end": "2026-11-12T12:12:00.000000-05:00",
+      "start": "2026-11-12T01:45:00.000000-05:00",
+      "minutesAsleep": 591,
+      "coreMinutes": 451,
+      "deepMinutes": 57,
+      "remMinutes": 83
+    },
+    {
+      "date": "2026-11-13",
+      "end": "2026-11-13T12:45:00.000000-05:00",
+      "start": "2026-11-13T04:41:00.000000-05:00",
+      "minutesAsleep": 428,
+      "coreMinutes": 316,
+      "deepMinutes": 83,
+      "remMinutes": 29
+    },
+    {
+      "date": "2026-11-14",
+      "end": "2026-11-14T09:15:00.000000-05:00",
+      "start": "2026-11-14T04:46:00.000000-05:00",
+      "minutesAsleep": 269,
+      "coreMinutes": 176,
+      "deepMinutes": 67,
+      "remMinutes": 26
+    },
+    {
+      "date": "2026-11-15",
+      "end": "2026-11-15T09:51:00.000000-05:00",
+      "start": "2026-11-15T03:10:00.000000-05:00",
+      "minutesAsleep": 397,
+      "coreMinutes": 279,
+      "deepMinutes": 66,
+      "remMinutes": 52
+    },
+    {
+      "date": "2026-11-15",
+      "end": "2026-11-15T15:43:00.000000-05:00",
+      "start": "2026-11-15T14:29:00.000000-05:00",
+      "minutesAsleep": 57,
+      "coreMinutes": 46,
+      "deepMinutes": 7,
+      "remMinutes": 4
+    },
+    {
+      "date": "2026-11-16",
+      "end": "2026-11-16T12:20:00.000000-05:00",
+      "start": "2026-11-16T03:46:00.000000-05:00",
+      "minutesAsleep": 494,
+      "coreMinutes": 371,
+      "deepMinutes": 55,
+      "remMinutes": 68
+    },
+    {
+      "date": "2026-11-17",
+      "end": "2026-11-17T12:04:00.000000-05:00",
+      "start": "2026-11-17T02:55:00.000000-05:00",
+      "minutesAsleep": 519,
+      "coreMinutes": 405,
+      "deepMinutes": 36,
+      "remMinutes": 78
+    },
+    {
+      "date": "2026-11-17",
+      "end": "2026-11-17T15:04:00.000000-05:00",
+      "start": "2026-11-17T14:02:00.000000-05:00",
+      "minutesAsleep": 52,
+      "coreMinutes": 39,
+      "deepMinutes": 3,
+      "remMinutes": 10
+    },
+    {
+      "date": "2026-11-17",
+      "end": "2026-11-17T21:17:00.000000-05:00",
+      "start": "2026-11-17T20:49:00.000000-05:00",
+      "minutesAsleep": 28,
+      "coreMinutes": 16,
+      "deepMinutes": 12,
+      "remMinutes": 0
+    },
+    {
+      "date": "2026-11-18",
+      "end": "2026-11-18T11:00:00.000000-05:00",
+      "start": "2026-11-18T03:32:00.000000-05:00",
+      "minutesAsleep": 448,
+      "coreMinutes": 339,
+      "deepMinutes": 37,
+      "remMinutes": 72
+    },
+    {
+      "date": "2026-11-19",
+      "end": "2026-11-19T10:53:00.000000-05:00",
+      "start": "2026-11-19T02:31:00.000000-05:00",
+      "minutesAsleep": 456,
+      "coreMinutes": 321,
+      "deepMinutes": 76,
+      "remMinutes": 59
+    },
+    {
+      "date": "2026-11-19",
+      "end": "2026-11-19T16:56:00.000000-05:00",
+      "start": "2026-11-19T15:07:00.000000-05:00",
+      "minutesAsleep": 109,
+      "coreMinutes": 93,
+      "deepMinutes": 13,
+      "remMinutes": 3
+    },
+    {
+      "date": "2026-11-20",
+      "end": "2026-11-20T09:53:00.000000-05:00",
+      "start": "2026-11-20T04:50:00.000000-05:00",
+      "minutesAsleep": 303,
+      "coreMinutes": 195,
+      "deepMinutes": 45,
+      "remMinutes": 63
+    },
+    {
+      "date": "2026-11-22",
+      "end": "2026-11-22T13:00:00.000000-05:00",
+      "start": "2026-11-22T04:42:00.000000-05:00",
+      "minutesAsleep": 470,
+      "coreMinutes": 297,
+      "deepMinutes": 89,
+      "remMinutes": 84
+    },
+    {
+      "date": "2026-11-23",
+      "end": "2026-11-23T10:34:00.000000-05:00",
+      "start": "2026-11-23T03:04:00.000000-05:00",
+      "minutesAsleep": 450,
+      "coreMinutes": 301,
+      "deepMinutes": 88,
+      "remMinutes": 61
+    },
+    {
+      "date": "2026-11-23",
+      "end": "2026-11-23T17:01:00.000000-05:00",
+      "start": "2026-11-23T16:21:00.000000-05:00",
+      "minutesAsleep": 33,
+      "coreMinutes": 26,
+      "deepMinutes": 0,
+      "remMinutes": 7
+    },
+    {
+      "date": "2026-11-24",
+      "end": "2026-11-24T07:34:00.000000-05:00",
+      "start": "2026-11-24T01:17:00.000000-05:00",
+      "minutesAsleep": 377,
+      "coreMinutes": 249,
+      "deepMinutes": 72,
+      "remMinutes": 56
+    },
+    {
+      "date": "2026-11-24",
+      "end": "2026-11-24T10:54:00.000000-05:00",
+      "start": "2026-11-24T10:09:00.000000-05:00",
+      "minutesAsleep": 45,
+      "coreMinutes": 36,
+      "deepMinutes": 0,
+      "remMinutes": 9
+    },
+    {
+      "date": "2026-11-25",
+      "end": "2026-11-25T11:40:00.000000-05:00",
+      "start": "2026-11-25T02:09:00.000000-05:00",
+      "minutesAsleep": 427,
+      "coreMinutes": 292,
+      "deepMinutes": 70,
+      "remMinutes": 65
+    },
+    {
+      "date": "2026-11-25",
+      "end": "2026-11-25T21:59:00.000000-05:00",
+      "start": "2026-11-25T21:10:00.000000-05:00",
+      "minutesAsleep": 49,
+      "coreMinutes": 34,
+      "deepMinutes": 15,
+      "remMinutes": 0
+    },
+    {
+      "date": "2026-11-26",
+      "end": "2026-11-26T11:42:00.000000-05:00",
+      "start": "2026-11-26T03:36:00.000000-05:00",
+      "minutesAsleep": 429,
+      "coreMinutes": 301,
+      "deepMinutes": 53,
+      "remMinutes": 75
+    },
+    {
+      "date": "2026-11-27",
+      "end": "2026-11-27T10:57:00.000000-05:00",
+      "start": "2026-11-27T02:51:00.000000-05:00",
+      "minutesAsleep": 480,
+      "coreMinutes": 298,
+      "deepMinutes": 63,
+      "remMinutes": 119
+    },
+    {
+      "date": "2026-11-28",
+      "end": "2026-11-28T11:51:00.000000-05:00",
+      "start": "2026-11-28T04:17:00.000000-05:00",
+      "minutesAsleep": 441,
+      "coreMinutes": 335,
+      "deepMinutes": 46,
+      "remMinutes": 60
+    },
+    {
+      "date": "2026-11-29",
+      "end": "2026-11-29T11:41:00.000000-05:00",
+      "start": "2026-11-29T02:56:00.000000-05:00",
+      "minutesAsleep": 498,
+      "coreMinutes": 367,
+      "deepMinutes": 89,
+      "remMinutes": 42
+    },
+    {
+      "date": "2026-11-30",
+      "end": "2026-11-30T11:47:00.000000-05:00",
+      "start": "2026-11-30T03:43:00.000000-05:00",
+      "minutesAsleep": 479,
+      "coreMinutes": 359,
+      "deepMinutes": 45,
+      "remMinutes": 75
+    },
+    {
+      "date": "2026-12-01",
+      "end": "2026-12-01T12:09:00.000000-05:00",
+      "start": "2026-12-01T03:19:00.000000-05:00",
+      "minutesAsleep": 495,
+      "coreMinutes": 378,
+      "deepMinutes": 58,
+      "remMinutes": 59
+    },
+    {
+      "date": "2026-12-02",
+      "end": "2026-12-02T12:34:00.000000-05:00",
+      "start": "2026-12-02T03:24:00.000000-05:00",
+      "minutesAsleep": 481,
+      "coreMinutes": 414,
+      "deepMinutes": 44,
+      "remMinutes": 23
+    },
+    {
+      "date": "2026-12-03",
+      "end": "2026-12-03T12:12:00.000000-05:00",
+      "start": "2026-12-03T04:00:00.000000-05:00",
+      "minutesAsleep": 442,
+      "coreMinutes": 337,
+      "deepMinutes": 48,
+      "remMinutes": 57
+    },
+    {
+      "date": "2026-12-04",
+      "end": "2026-12-04T11:42:00.000000-05:00",
+      "start": "2026-12-04T03:22:00.000000-05:00",
+      "minutesAsleep": 420,
+      "coreMinutes": 295,
+      "deepMinutes": 77,
+      "remMinutes": 48
+    },
+    {
+      "date": "2026-12-05",
+      "end": "2026-12-05T09:29:00.000000-05:00",
+      "start": "2026-12-05T04:37:00.000000-05:00",
+      "minutesAsleep": 285,
+      "coreMinutes": 190,
+      "deepMinutes": 53,
+      "remMinutes": 42
+    },
+    {
+      "date": "2026-12-05",
+      "end": "2026-12-05T16:04:00.000000-05:00",
+      "start": "2026-12-05T15:06:00.000000-05:00",
+      "minutesAsleep": 58,
+      "coreMinutes": 41,
+      "deepMinutes": 14,
+      "remMinutes": 3
+    },
+    {
+      "date": "2026-12-06",
+      "end": "2026-12-06T13:36:00.000000-05:00",
+      "start": "2026-12-06T03:25:00.000000-05:00",
+      "minutesAsleep": 536,
+      "coreMinutes": 366,
+      "deepMinutes": 86,
+      "remMinutes": 84
+    },
+    {
+      "date": "2026-12-06",
+      "end": "2026-12-06T23:00:00.000000-05:00",
+      "start": "2026-12-06T21:29:00.000000-05:00",
+      "minutesAsleep": 91,
+      "coreMinutes": 57,
+      "deepMinutes": 25,
+      "remMinutes": 9
+    },
+    {
+      "date": "2026-12-07",
+      "end": "2026-12-07T10:48:00.000000-05:00",
+      "start": "2026-12-07T05:08:00.000000-05:00",
+      "minutesAsleep": 320,
+      "coreMinutes": 211,
+      "deepMinutes": 58,
+      "remMinutes": 51
+    },
+    {
+      "date": "2026-12-08",
+      "end": "2026-12-08T12:24:00.000000-05:00",
+      "start": "2026-12-08T02:37:00.000000-05:00",
+      "minutesAsleep": 580,
+      "coreMinutes": 418,
+      "deepMinutes": 82,
+      "remMinutes": 80
+    }
+  ],
+  "vo2Max": [
+    {
+      "date": "2026-12-05",
+      "value": 54.247303557537386
+    },
+    {
+      "date": "2026-12-06",
+      "value": 54.247303557537386
+    },
+    {
+      "date": "2026-12-07",
+      "value": 54.247303557537386
+    }
+  ],
+  "bodyWeight": [
+    {
+      "date": "2026-11-05",
+      "value": 166.69813030594406
+    },
+    {
+      "date": "2026-11-06",
+      "value": 167.4984083176756
+    },
+    {
+      "date": "2026-11-11",
+      "value": 168.0980656708188
+    },
+    {
+      "date": "2026-11-12",
+      "value": 167.8996496348523
+    },
+    {
+      "date": "2026-11-13",
+      "value": 168.4993069879955
+    },
+    {
+      "date": "2026-11-16",
+      "value": 166.5989222879608
+    },
+    {
+      "date": "2026-11-20",
+      "value": 168.7991356645671
+    },
+    {
+      "date": "2026-11-23",
+      "value": 168.89834368255035
+    },
+    {
+      "date": "2026-11-24",
+      "value": 171.09855705915663
+    },
+    {
+      "date": "2026-11-25",
+      "value": 169.59941367629867
+    },
+    {
+      "date": "2026-11-27",
+      "value": 168.7991356645671
+    },
+    {
+      "date": "2026-11-29",
+      "value": 169.49800103569353
+    },
+    {
+      "date": "2026-11-30",
+      "value": 169.79782971226516
+    },
+    {
+      "date": "2026-12-01",
+      "value": 168.1994783114239
+    },
+    {
+      "date": "2026-12-02",
+      "value": 168.697723023962
+    },
+    {
+      "date": "2026-12-03",
+      "value": 168.0980656708188
+    },
+    {
+      "date": "2026-12-06",
+      "value": 169.89924235287026
+    },
+    {
+      "date": "2026-12-07",
+      "value": 168.59851500597873
+    },
+    {
+      "date": "2026-12-08",
+      "value": 168.3978943473904
+    }
+  ],
+  "averageHeartRate": [
+    {
+      "date": "2026-11-05",
+      "value": 68.41619718309859
+    },
+    {
+      "date": "2026-11-06",
+      "value": 60.33169187478016
+    },
+    {
+      "date": "2026-11-07",
+      "value": 63.140586365241965
+    },
+    {
+      "date": "2026-11-08",
+      "value": 60.65022735222106
+    },
+    {
+      "date": "2026-11-09",
+      "value": 60.37871674491393
+    },
+    {
+      "date": "2026-11-10",
+      "value": 61.01498257839721
+    },
+    {
+      "date": "2026-11-11",
+      "value": 72.95793226381461
+    },
+    {
+      "date": "2026-11-12",
+      "value": 61.625218302479915
+    },
+    {
+      "date": "2026-11-13",
+      "value": 59.90158172231986
+    },
+    {
+      "date": "2026-11-14",
+      "value": 66.46015514809591
+    },
+    {
+      "date": "2026-11-15",
+      "value": 70.65381844380403
+    },
+    {
+      "date": "2026-11-16",
+      "value": 63.19922013470401
+    },
+    {
+      "date": "2026-11-17",
+      "value": 58.75297410776767
+    },
+    {
+      "date": "2026-11-18",
+      "value": 72.41463414634147
+    },
+    {
+      "date": "2026-11-19",
+      "value": 59.80738137082601
+    },
+    {
+      "date": "2026-11-20",
+      "value": 61.17397355601948
+    },
+    {
+      "date": "2026-11-21",
+      "value": 55.96614894464357
+    },
+    {
+      "date": "2026-11-22",
+      "value": 57.13628191298094
+    },
+    {
+      "date": "2026-11-23",
+      "value": 60.73055162659123
+    },
+    {
+      "date": "2026-11-24",
+      "value": 61.504409171075835
+    },
+    {
+      "date": "2026-11-25",
+      "value": 61.36792120998945
+    },
+    {
+      "date": "2026-11-26",
+      "value": 63.123326286116985
+    },
+    {
+      "date": "2026-11-27",
+      "value": 66.85640837311789
+    },
+    {
+      "date": "2026-11-28",
+      "value": 70.14727854855923
+    },
+    {
+      "date": "2026-11-29",
+      "value": 67.86112102820421
+    },
+    {
+      "date": "2026-11-30",
+      "value": 70.9539748953975
+    },
+    {
+      "date": "2026-12-01",
+      "value": 63.43617771509168
+    },
+    {
+      "date": "2026-12-02",
+      "value": 64.74100463127894
+    },
+    {
+      "date": "2026-12-03",
+      "value": 59.04172510518934
+    },
+    {
+      "date": "2026-12-04",
+      "value": 68.10580325548479
+    },
+    {
+      "date": "2026-12-05",
+      "value": 78.79472025216707
+    },
+    {
+      "date": "2026-12-06",
+      "value": 55.090688259109314
+    },
+    {
+      "date": "2026-12-07",
+      "value": 65.99964689265536
+    },
+    {
+      "date": "2026-12-08",
+      "value": 59.29063205417607
+    }
+  ],
+  "respiratoryRate": [
+    {
+      "date": "2026-11-05",
+      "value": 18
+    },
+    {
+      "date": "2026-11-06",
+      "value": 16.6
+    },
+    {
+      "date": "2026-11-07",
+      "value": 18
+    },
+    {
+      "date": "2026-11-08",
+      "value": 17.2
+    },
+    {
+      "date": "2026-11-09",
+      "value": 16.8
+    },
+    {
+      "date": "2026-11-10",
+      "value": 16.4
+    },
+    {
+      "date": "2026-11-11",
+      "value": 17.4
+    },
+    {
+      "date": "2026-11-12",
+      "value": 16.8
+    },
+    {
+      "date": "2026-11-13",
+      "value": 16.8
+    },
+    {
+      "date": "2026-11-14",
+      "value": 16.6
+    },
+    {
+      "date": "2026-11-15",
+      "value": 17
+    },
+    {
+      "date": "2026-11-16",
+      "value": 18
+    },
+    {
+      "date": "2026-11-17",
+      "value": 17
+    },
+    {
+      "date": "2026-11-18",
+      "value": 16.4
+    },
+    {
+      "date": "2026-11-19",
+      "value": 16.8
+    },
+    {
+      "date": "2026-11-20",
+      "value": 16.4
+    },
+    {
+      "date": "2026-11-22",
+      "value": 16.8
+    },
+    {
+      "date": "2026-11-23",
+      "value": 17
+    },
+    {
+      "date": "2026-11-24",
+      "value": 18
+    },
+    {
+      "date": "2026-11-25",
+      "value": 17.2
+    },
+    {
+      "date": "2026-11-26",
+      "value": 17.2
+    },
+    {
+      "date": "2026-11-27",
+      "value": 18.4
+    },
+    {
+      "date": "2026-11-28",
+      "value": 17.6
+    },
+    {
+      "date": "2026-11-29",
+      "value": 17.4
+    },
+    {
+      "date": "2026-11-30",
+      "value": 15.8
+    },
+    {
+      "date": "2026-12-01",
+      "value": 15.8
+    },
+    {
+      "date": "2026-12-02",
+      "value": 17
+    },
+    {
+      "date": "2026-12-03",
+      "value": 17.2
+    },
+    {
+      "date": "2026-12-04",
+      "value": 17.8
+    },
+    {
+      "date": "2026-12-05",
+      "value": 16.6
+    },
+    {
+      "date": "2026-12-06",
+      "value": 16.8
+    },
+    {
+      "date": "2026-12-07",
+      "value": 16
     }
   ]
 }

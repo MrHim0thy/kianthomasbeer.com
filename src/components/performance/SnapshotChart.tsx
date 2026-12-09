@@ -12,7 +12,7 @@ export default function SnapshotChart({title,description,points,unit,color='ambe
   <div className="lab-panel-heading"><div><span className="lab-kicker">RECORDED TRENDS</span><h2 id={id}>{title}</h2></div><span className="lab-unit">{unit}</span></div><p className="lab-caption">{description}</p>
   {!known.length?<p className="lab-empty">No recorded measurements in this date range.</p>:<>
    <p className="lab-coverage">Observed window: {shortDate(plotPoints[0].date)}–{shortDate(plotPoints[plotPoints.length-1].date)}. Internal gaps are missing readings.</p>
-   <div className="lab-chart-scroll" tabIndex={0} role="group" aria-label={`${title}. Scroll horizontally on small screens. Focus a mark or use the data table for values.`}>
+   <div className="lab-chart-scroll" tabIndex={0} role="group" aria-label={`${title}. Focus a mark or use the data table for values.`}>
    <svg role="group" viewBox="0 0 600 235" aria-labelledby={`${id}-svg`}><title id={`${id}-svg`}>{title} in {unit}. Missing measurements are gaps.</title>
     {[0,1,2,3].map(i=><g key={i}><line x1="52" x2="570" y1={190-i*50} y2={190-i*50} className="lab-gridline"/><text x="43" y={194-i*50} textAnchor="end">{number(max*i/3,max<20?1:0)}</text></g>)}
     <text x="52" y="23">{unit}</text>
