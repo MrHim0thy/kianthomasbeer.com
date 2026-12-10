@@ -19,6 +19,7 @@ export interface Project {
   illustration?: ProjectIllustration;
   // Controls both public listings. Unpublished entries retain their data and detail routes.
   published?: boolean;
+  featuredOnHome?: boolean;
   displayOrder: number;
   problem?: string;
   approach?: string;
@@ -29,6 +30,7 @@ export interface Project {
 }
 // Add new entries here. Lower displayOrder values appear first.
 const projectEntries: Project[] = [
+  {slug:'world-plate-chronicles',title:'World Plate Chronicles',description:'Exploring food, culture and creativity through cooking, photography and culinary storytelling.',category:'Creative',categories:['Creative','Personal'],tools:['Cooking','Photography','Content Creation'],number:'07',kind:'world-plate',published:true,featuredOnHome:false,displayOrder:7,illustration:{src:'/images/world-plate/thumbnail.webp',alt:'Actual home-cooked paella with the World Plate Chronicles globe-and-plate logo',width:1600,height:900}},
   {
     slug: 'predicting-customer-loyalty',
     title: 'Predicting Customer Loyalty',
@@ -154,4 +156,4 @@ export function getPublishedProjects(collection: readonly Project[]) {
 }
 export const publishedProjects = getPublishedProjects(projects);
 // Selected Work grows with the published collection, showing at most six entries.
-export const featuredProjects = publishedProjects.slice(0, 6);
+export const featuredProjects = publishedProjects.filter(project => project.featuredOnHome !== false).slice(0, 6);

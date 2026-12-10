@@ -4,6 +4,7 @@ import { projects, getProjectCategories } from "../content";
 import { Heading, Art } from "../components/Shared";
 import NotFound from "./NotFound";
 import { lazy, Suspense } from "react";
+const WorldPlateChronicles = lazy(() => import("./WorldPlateChronicles"));
 const VirginiaAirQualityCaseStudy = lazy(() => import("../components/VirginiaAirQualityCaseStudy"));
 const HitSongCaseStudy = lazy(() => import("../components/hit-song/HitSongCaseStudy"));
 const MathEverydayCaseStudy = lazy(() => import("../components/math-everyday/MathEverydayCaseStudy"));
@@ -12,6 +13,7 @@ export default function ProjectDetail() {
   const slug = useLocation().pathname.split("/").pop();
   const p = projects.find((p) => p.slug === slug);
   if (!p) return <NotFound />;
+  if (p.slug === "world-plate-chronicles") return <Suspense fallback={<p role="status">Opening the kitchen notebook…</p>}><WorldPlateChronicles /></Suspense>;
   if (p.slug === "predicting-customer-loyalty") return <Suspense fallback={<p role="status">Loading customer loyalty case study…</p>}><CustomerLoyaltyCaseStudy /></Suspense>;
   if (p.slug === "math-everyday") return <Suspense fallback={<p role="status">Loading visual stories…</p>}><MathEverydayCaseStudy /></Suspense>;
   if (p.slug === "what-makes-a-hit-song") return <Suspense fallback={<p role="status">Loading music analytics…</p>}><HitSongCaseStudy /></Suspense>;

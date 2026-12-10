@@ -1,0 +1,1377 @@
+{
+  "version": 1,
+  "source": "Public Instagram post captions and media from the supplied December 10, 2026 export",
+  "profile": "https://www.instagram.com/worldplatechronicles/",
+  "countries": [
+    {
+      "code": "AF",
+      "name": "Afghanistan",
+      "region": "Asia"
+    },
+    {
+      "code": "AL",
+      "name": "Albania",
+      "region": "Europe"
+    },
+    {
+      "code": "DZ",
+      "name": "Algeria",
+      "region": "Africa"
+    },
+    {
+      "code": "AD",
+      "name": "Andorra",
+      "region": "Europe"
+    },
+    {
+      "code": "AO",
+      "name": "Angola",
+      "region": "Africa"
+    },
+    {
+      "code": "AG",
+      "name": "Antigua and Barbuda",
+      "region": "North America"
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "region": "South America"
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "region": "South America"
+    },
+    {
+      "code": "CN",
+      "name": "China",
+      "region": "Asia"
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia",
+      "region": "Africa"
+    },
+    {
+      "code": "GT",
+      "name": "Guatemala",
+      "region": "North America"
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "region": "Asia"
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "region": "Asia"
+    },
+    {
+      "code": "IR",
+      "name": "Iran",
+      "region": "Asia"
+    },
+    {
+      "code": "JM",
+      "name": "Jamaica",
+      "region": "North America"
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "region": "North America"
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "region": "Africa"
+    },
+    {
+      "code": "PH",
+      "name": "Philippines",
+      "region": "Asia"
+    },
+    {
+      "code": "SO",
+      "name": "Somalia",
+      "region": "Africa"
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "region": "Asia"
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "region": "Europe"
+    },
+    {
+      "code": "LK",
+      "name": "Sri Lanka",
+      "region": "Asia"
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "region": "Asia"
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "region": "North America"
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "region": "Asia"
+    }
+  ],
+  "posts": [
+    {
+      "id": "plate-17997292737077461",
+      "title": "Spanish Paella with Eggs & Capers",
+      "description": "A little twist on Spain’s iconic rice dish. Rich tomato-infused rice, fragrant spices, briny capers, and eggs cooked directly in the pan.",
+      "caption": "🇪🇸 Spanish Paella with Eggs & Capers\n\nA little twist on Spain’s iconic rice dish. Rich tomato-infused rice, fragrant spices, briny capers, and eggs cooked directly in the pan.\n\n📝 Ingredients:\n• 1½ cups short-grain rice\n• 3 eggs\n• 1 onion, diced\n• 4 garlic cloves\n• 1 can crushed tomatoes\n• 2½ cups vegetable stock\n• 1 tbsp capers\n• 1 tsp smoked paprika\n• Pinch of saffron\n• Olive oil, salt & pepper\n\n👨‍🍳 Instructions:\n\n1. Sauté onion and garlic in olive oil.\n2. Add tomatoes, paprika, and saffron. Cook until reduced.\n3. Stir in rice and stock, then simmer without stirring for 15–20 minutes.\n4. Make three wells, crack in the eggs, and cover until cooked.\n5. Finish with capers and herbs.\n\n🌍 Exploring the world, one plate at a time.\n\n#Paella #SpanishFood #SpanishCuisine #OnePanMeals #GlobalPlateChronicles",
+      "publishedDate": "2026-12-08",
+      "publishedLabel": "Dec 08, 2026 6:29 pm",
+      "countryCodes": [
+        "ES"
+      ],
+      "cuisine": "Spain",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17997292737077461.webp",
+          "thumbnail": "/images/world-plate/17997292737077461-small.webp",
+          "alt": "Spanish Paella with Eggs & Capers — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18131351677907239.webp",
+          "thumbnail": "/images/world-plate/18131351677907239-small.webp",
+          "alt": "Spanish Paella with Eggs & Capers — photograph 2"
+        }
+      ],
+      "ingredients": "• 1½ cups short-grain rice\n• 3 eggs\n• 1 onion, diced\n• 4 garlic cloves\n• 1 can crushed tomatoes\n• 2½ cups vegetable stock\n• 1 tbsp capers\n• 1 tsp smoked paprika\n• Pinch of saffron\n• Olive oil, salt & pepper",
+      "instructions": "1. Sauté onion and garlic in olive oil.\n2. Add tomatoes, paprika, and saffron. Cook until reduced.\n3. Stir in rice and stock, then simmer without stirring for 15–20 minutes.\n4. Make three wells, crack in the eggs, and cover until cooked.\n5. Finish with capers and herbs.",
+      "adaptation": "A little twist on Spain’s iconic rice dish. Rich tomato-infused rice, fragrant spices, briny capers, and eggs cooked directly in the pan."
+    },
+    {
+      "id": "plate-17976163473168380",
+      "title": "Spiced Chicken with Sautéed Peppers & Mushrooms",
+      "description": "Juicy, smoky chicken paired with sautéed vegetables, fluffy rice, and creamy avocado. Simple ingredients, bold flavors.",
+      "caption": "🌶️ Spiced Chicken with Sautéed Peppers & Mushrooms\n\nJuicy, smoky chicken paired with sautéed vegetables, fluffy rice, and creamy avocado. Simple ingredients, bold flavors.\n\n📝 Ingredients:\n\nChicken:\n• 1½ lbs chicken thighs\n• 2 tsp smoked paprika\n• 1 tsp cumin\n• 1 tsp chili powder\n• 3 garlic cloves\n• 2 tbsp olive oil\n• Juice of 1 lime\n• Salt & pepper\n\nVegetables:\n• 2 bell peppers, sliced\n• 8 oz mushrooms\n• 1 onion\n• 2 garlic cloves\n• Olive oil, salt & pepper\n\nTo serve:\n• Steamed rice\n• Fresh avocado\n\n👨‍🍳 Instructions:\n\n1. Marinate chicken with spices, garlic, oil, and lime for 30 minutes.\n2. Bake at 425°F for 20–25 minutes or until the internal temperature reaches 165°F.\n3. Sauté onions, peppers, mushrooms, and garlic until tender.\n4. Serve alongside rice and fresh avocado.\n\n🌍 Exploring the world, one plate at a time.\n\n#SpicedChicken #ChickenRecipes #HomeCooking #EasyDinner #GlobalPlateChronicles",
+      "publishedDate": "2026-12-08",
+      "publishedLabel": "Dec 08, 2026 6:13 pm",
+      "countryCodes": [],
+      "cuisine": "Personal / regional cooking",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17976163473168380.webp",
+          "thumbnail": "/images/world-plate/17976163473168380-small.webp",
+          "alt": "Spiced Chicken with Sautéed Peppers & Mushrooms — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/17994142179120537.webp",
+          "thumbnail": "/images/world-plate/17994142179120537-small.webp",
+          "alt": "Spiced Chicken with Sautéed Peppers & Mushrooms — photograph 2"
+        }
+      ],
+      "ingredients": "📝 Ingredients:\n\nChicken:\n• 1½ lbs chicken thighs\n• 2 tsp smoked paprika\n• 1 tsp cumin\n• 1 tsp chili powder\n• 3 garlic cloves\n• 2 tbsp olive oil\n• Juice of 1 lime\n• Salt & pepper\n\nVegetables:\n• 2 bell peppers, sliced\n• 8 oz mushrooms\n• 1 onion\n• 2 garlic cloves\n• Olive oil, salt & pepper\n\nTo serve:\n• Steamed rice\n• Fresh avocado",
+      "instructions": "1. Marinate chicken with spices, garlic, oil, and lime for 30 minutes.\n2. Bake at 425°F for 20–25 minutes or until the internal temperature reaches 165°F.\n3. Sauté onions, peppers, mushrooms, and garlic until tender.\n4. Serve alongside rice and fresh avocado."
+    },
+    {
+      "id": "plate-18495038545116625",
+      "title": "Homemade Chili Con Carne",
+      "description": "A hearty American comfort food with tender ground meat, beans, onions, and a rich, smoky tomato base. Even better the next day.",
+      "caption": "🇺🇸 Homemade Chili Con Carne\n\nA hearty American comfort food with tender ground meat, beans, onions, and a rich, smoky tomato base. Even better the next day.\n\n📝 Ingredients:\n• 1 lb ground beef or turkey\n• 1 can kidney beans\n• 1 can black beans\n• 1 large onion\n• 4 garlic cloves\n• 1 can crushed tomatoes\n• 1 cup stock\n• 2 tbsp tomato paste\n• 1 tbsp chili powder\n• 2 tsp cumin\n• 1 tsp smoked paprika\n• Salt, pepper & cayenne\n\n👨‍🍳 Instructions:\n\n1. Brown the ground meat in a large pot.\n2. Add onions and garlic, cooking until softened.\n3. Stir in tomato paste and spices.\n4. Add tomatoes, drained beans, and stock.\n5. Simmer for 30–45 minutes until rich and thick.\n\n🌍 Exploring the world, one plate at a time.\n\n#ChiliConCarne #AmericanFood #ComfortFood #EasyRecipes #GlobalPlateChronicles",
+      "publishedDate": "2026-12-08",
+      "publishedLabel": "Dec 08, 2026 6:12 pm",
+      "countryCodes": [
+        "US"
+      ],
+      "cuisine": "United States",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18495038545116625.webp",
+          "thumbnail": "/images/world-plate/18495038545116625-small.webp",
+          "alt": "Homemade Chili Con Carne — photograph 1"
+        }
+      ],
+      "ingredients": "• 1 lb ground beef or turkey\n• 1 can kidney beans\n• 1 can black beans\n• 1 large onion\n• 4 garlic cloves\n• 1 can crushed tomatoes\n• 1 cup stock\n• 2 tbsp tomato paste\n• 1 tbsp chili powder\n• 2 tsp cumin\n• 1 tsp smoked paprika\n• Salt, pepper & cayenne",
+      "instructions": "1. Brown the ground meat in a large pot.\n2. Add onions and garlic, cooking until softened.\n3. Stir in tomato paste and spices.\n4. Add tomatoes, drained beans, and stock.\n5. Simmer for 30–45 minutes until rich and thick."
+    },
+    {
+      "id": "plate-17948960616374388",
+      "title": "Vietnamese Lemongrass Chicken (Gà Xào Sả)",
+      "description": "Fragrant lemongrass, caramelized chicken, and a beautifully balanced sweet, salty, and savory sauce. Served over fluffy jasmine rice with fresh scallions.",
+      "caption": "🇻🇳 Vietnamese Lemongrass Chicken (Gà Xào Sả)\n\nFragrant lemongrass, caramelized chicken, and a beautifully balanced sweet, salty, and savory sauce. Served over fluffy jasmine rice with fresh scallions.\n\n📝 Ingredients:\n• 1½ lbs boneless chicken thighs\n• 2 stalks lemongrass, minced\n• 1 onion, sliced\n• 4 garlic cloves\n• 2 tbsp fish sauce\n• 1 tbsp soy sauce\n• 1 tbsp brown sugar\n• ½ cup water\n• 1 tsp chili flakes\n• Black pepper\n• Oil, scallions & jasmine rice\n\n👨‍🍳 Instructions:\n\n1. Marinate chicken with lemongrass, garlic, fish sauce, soy sauce, sugar, and chili for 30 minutes.\n2. Sear chicken over medium-high heat until golden.\n3. Add sliced onions and cook until softened.\n4. Add water and simmer for 10–15 minutes until the chicken is cooked through and the sauce thickens.\n5. Serve over jasmine rice and garnish with scallions.\n\n🌍 Exploring the world, one plate at a time.\n\n#VietnameseFood #LemongrassChicken #VietnameseCuisine #AsianRecipes #GlobalPlateChronicles",
+      "publishedDate": "2026-12-08",
+      "publishedLabel": "Dec 08, 2026 6:05 pm",
+      "countryCodes": [
+        "VN"
+      ],
+      "cuisine": "Vietnam",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17948960616374388.webp",
+          "thumbnail": "/images/world-plate/17948960616374388-small.webp",
+          "alt": "Vietnamese Lemongrass Chicken (Gà Xào Sả) — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18138508108589230.webp",
+          "thumbnail": "/images/world-plate/18138508108589230-small.webp",
+          "alt": "Vietnamese Lemongrass Chicken (Gà Xào Sả) — photograph 2"
+        }
+      ],
+      "ingredients": "• 1½ lbs boneless chicken thighs\n• 2 stalks lemongrass, minced\n• 1 onion, sliced\n• 4 garlic cloves\n• 2 tbsp fish sauce\n• 1 tbsp soy sauce\n• 1 tbsp brown sugar\n• ½ cup water\n• 1 tsp chili flakes\n• Black pepper\n• Oil, scallions & jasmine rice",
+      "instructions": "1. Marinate chicken with lemongrass, garlic, fish sauce, soy sauce, sugar, and chili for 30 minutes.\n2. Sear chicken over medium-high heat until golden.\n3. Add sliced onions and cook until softened.\n4. Add water and simmer for 10–15 minutes until the chicken is cooked through and the sauce thickens.\n5. Serve over jasmine rice and garnish with scallions."
+    },
+    {
+      "id": "plate-18380133253212772",
+      "title": "Moroccan-Style Catfish",
+      "description": "Tender catfish simmered in a golden, aromatic sauce with peppers, onions, and warming Moroccan spices. Served alongside herb quinoa and a refreshing chickpea salad.",
+      "caption": "🇲🇦 Moroccan-Style Catfish\n\nTender catfish simmered in a golden, aromatic sauce with peppers, onions, and warming Moroccan spices. Served alongside herb quinoa and a refreshing chickpea salad.\n\n📝 Ingredients:\n• 1½ lbs catfish fillets\n• 1 onion, sliced\n• 1 green bell pepper\n• 2 tomatoes\n• 4 garlic cloves\n• 1 tsp turmeric\n• 1 tsp cumin\n• 1 tsp paprika\n• ½ tsp ground coriander\n• ½ cup stock\n• 1 lemon\n• Olive oil, salt & pepper\n\n👨‍🍳 Instructions:\n\n1. Season the catfish with spices and lemon juice.\n2. Sauté onions, peppers, and garlic in olive oil.\n3. Add tomatoes, remaining spices, and stock.\n4. Simmer for 10 minutes before adding the fish.\n5. Gently cook for another 8–12 minutes until the fish is cooked through.\n\nServe with quinoa and chickpea cucumber salad.\n\n🌍 Exploring the world, one plate at a time.\n\n#MoroccanFood #MoroccanCuisine #FishRecipes #NorthAfricanFood #GlobalPlateChronicles",
+      "publishedDate": "2026-12-08",
+      "publishedLabel": "Dec 08, 2026 6:04 pm",
+      "countryCodes": [
+        "MA"
+      ],
+      "cuisine": "Morocco",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18380133253212772.webp",
+          "thumbnail": "/images/world-plate/18380133253212772-small.webp",
+          "alt": "Moroccan-Style Catfish — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18204714349382257.webp",
+          "thumbnail": "/images/world-plate/18204714349382257-small.webp",
+          "alt": "Moroccan-Style Catfish — photograph 2"
+        },
+        {
+          "src": "/images/world-plate/18000482223025675.webp",
+          "thumbnail": "/images/world-plate/18000482223025675-small.webp",
+          "alt": "Moroccan-Style Catfish — photograph 3"
+        },
+        {
+          "src": "/images/world-plate/18158411212545193.webp",
+          "thumbnail": "/images/world-plate/18158411212545193-small.webp",
+          "alt": "Moroccan-Style Catfish — photograph 4"
+        }
+      ],
+      "ingredients": "• 1½ lbs catfish fillets\n• 1 onion, sliced\n• 1 green bell pepper\n• 2 tomatoes\n• 4 garlic cloves\n• 1 tsp turmeric\n• 1 tsp cumin\n• 1 tsp paprika\n• ½ tsp ground coriander\n• ½ cup stock\n• 1 lemon\n• Olive oil, salt & pepper",
+      "instructions": "1. Season the catfish with spices and lemon juice.\n2. Sauté onions, peppers, and garlic in olive oil.\n3. Add tomatoes, remaining spices, and stock.\n4. Simmer for 10 minutes before adding the fish.\n5. Gently cook for another 8–12 minutes until the fish is cooked through.\n\nServe with quinoa and chickpea cucumber salad."
+    },
+    {
+      "id": "plate-18107462681355624",
+      "title": "Hunan Cilantro Chicken | 香菜炒鸡",
+      "description": "A fragrant Chinese stir-fry featuring tender chicken, fresh coriander, green peppers, and a savory, slightly spicy sauce. Inspired by Hunan cuisine, known for its bold flavors and generous use of fresh chilies. 🌶️",
+      "caption": "🇨🇳 Hunan Cilantro Chicken | 香菜炒鸡\n\nA fragrant Chinese stir-fry featuring tender chicken, fresh coriander, green peppers, and a savory, slightly spicy sauce. Inspired by Hunan cuisine, known for its bold flavors and generous use of fresh chilies. 🌶️\n\n🛒 Ingredients (2–3 servings)\n\n• 1 lb chicken thighs, sliced\n• 1 large bunch fresh coriander (cilantro)\n• 1 green pepper, sliced\n• 1 onion, sliced\n• 4 cloves garlic, minced\n• 1 tbsp ginger, minced\n• 2–3 fresh chilies\n• 2 tbsp light soy sauce\n• 1 tbsp Shaoxing wine\n• 1 tsp dark soy sauce\n• 1 tsp Chinese black vinegar\n• 1 tsp cornstarch\n• ½ tsp sugar\n• White pepper and cooking oil\n\n👨‍🍳 Instructions\n\n1. Marinate the chicken with half the light soy sauce, Shaoxing wine, cornstarch, and white pepper for 20 minutes.\n2. Stir-fry the chicken over high heat until fully cooked, then set aside.\n3. Sauté the garlic, ginger, chilies, onion, and green pepper.\n4. Return the chicken and add the remaining soy sauce, dark soy sauce, vinegar, and sugar.\n5. Toss in the fresh coriander, including the stems, and stir-fry for another minute.\n6. Serve hot with steamed rice.\n\n🌍 Exploring the world, one plate at a time.\n\n#HunanChicken #ChineseFood #HunanCuisine #CilantroChicken #ChineseCooking",
+      "publishedDate": "2026-12-08",
+      "publishedLabel": "Dec 08, 2026 5:25 pm",
+      "countryCodes": [
+        "CN"
+      ],
+      "cuisine": "China",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18107462681355624.webp",
+          "thumbnail": "/images/world-plate/18107462681355624-small.webp",
+          "alt": "Hunan Cilantro Chicken | 香菜炒鸡 — photograph 1"
+        }
+      ],
+      "ingredients": "• 1 lb chicken thighs, sliced\n• 1 large bunch fresh coriander (cilantro)\n• 1 green pepper, sliced\n• 1 onion, sliced\n• 4 cloves garlic, minced\n• 1 tbsp ginger, minced\n• 2–3 fresh chilies\n• 2 tbsp light soy sauce\n• 1 tbsp Shaoxing wine\n• 1 tsp dark soy sauce\n• 1 tsp Chinese black vinegar\n• 1 tsp cornstarch\n• ½ tsp sugar\n• White pepper and cooking oil",
+      "instructions": "1. Marinate the chicken with half the light soy sauce, Shaoxing wine, cornstarch, and white pepper for 20 minutes.\n2. Stir-fry the chicken over high heat until fully cooked, then set aside.\n3. Sauté the garlic, ginger, chilies, onion, and green pepper.\n4. Return the chicken and add the remaining soy sauce, dark soy sauce, vinegar, and sugar.\n5. Toss in the fresh coriander, including the stems, and stir-fry for another minute.\n6. Serve hot with steamed rice."
+    },
+    {
+      "id": "plate-18093158348710980",
+      "title": "Ethiopian Feast | Injera & Traditional Stews",
+      "description": "A little bit of everything from Ethiopia! Rich, slow-cooked stews, earthy lentils, spiced vegetables, and fresh tomato salad, all served on a bed of injera, Ethiopia’s traditional fermented flatbread. The best part? No utensils needed. Just tear, scoop, and enjoy.",
+      "caption": "🇪🇹 Ethiopian Feast | Injera & Traditional Stews\n\nA little bit of everything from Ethiopia! Rich, slow-cooked stews, earthy lentils, spiced vegetables, and fresh tomato salad, all served on a bed of injera, Ethiopia’s traditional fermented flatbread. The best part? No utensils needed. Just tear, scoop, and enjoy. \n\n🍽️ On the plate:\n\n• Doro Wat – Spicy chicken stew\n• Misir Wat – Berbere-spiced red lentils\n• Shiro Wat – Creamy chickpea flour stew\n• Kik Alicha – Mild yellow split pea stew\n• Atakilt Wat – Turmeric-spiced cabbage, carrots, and potatoes\n• Gomen – Sautéed collard greens\n• Timatim Salata – Fresh Ethiopian tomato salad\n• Injera – Traditional fermented flatbread\n\n👨‍🍳 Recipes\n\n🌶️ **Doro Wat**\n• 1 lb chicken\n• 2 onions, finely chopped\n• 2 tbsp berbere\n• 2 tbsp butter\n• 3 cloves garlic\n• 1 tsp ginger\n• 1 cup chicken broth\n\nSlowly cook the onions until softened. Add butter, garlic, ginger, and berbere. Add chicken and broth, then simmer for 35–45 minutes until tender and the sauce thickens.\n\n🫘 **Misir Wat**\n• 1 cup red lentils\n• 1 onion\n• 2 cloves garlic\n• 1 tbsp berbere\n• 2½ cups water\n\nSauté the onion, garlic, and berbere in oil. Add lentils and water, then simmer for 25 minutes.\n\n🥣 **Shiro Wat**\n• ½ cup shiro powder\n• 1 onion\n• 2 cloves garlic\n• 2 tbsp oil\n• 2 cups water\n\nSauté the onion and garlic. Add water and gradually whisk in the shiro powder. Simmer until smooth and creamy.\n\n🟡 **Kik Alicha**\n• 1 cup yellow split peas\n• 1 onion\n• 1 tsp turmeric\n• 2 cloves garlic\n• 3 cups water\n\nCombine the sautéed aromatics, turmeric, peas, and water. Simmer for 45–60 minutes until soft.\n\n🥬 **Atakilt Wat**\n• ½ cabbage\n• 2 carrots\n• 2 potatoes\n• 1 tsp turmeric\n• 1 onion\n\nSauté everything in oil, add a splash of water, cover, and cook until tender.\n\n🌿 **Gomen**\n• 1 bunch collard greens\n• 3 cloves garlic\n• 1 onion\n• 1 tbsp oil\n\nSauté the onion and garlic, add chopped greens, and cook until tender.\n\n🍅 **Timatim Salata**\n• 2 tomatoes\n• ½ red onion\n• 1 jalapeño\n• Lemon juice, olive oil, and salt\n\nChop everything and toss together.\n\nServe everything on a large piece of injera and enjoy!\n\n🌍 Exploring the world, one plate at a time.\n\n#EthiopianFood",
+      "publishedDate": "2026-12-08",
+      "publishedLabel": "Dec 08, 2026 5:20 pm",
+      "countryCodes": [
+        "ET"
+      ],
+      "cuisine": "Ethiopia",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18093158348710980.webp",
+          "thumbnail": "/images/world-plate/18093158348710980-small.webp",
+          "alt": "Ethiopian Feast | Injera & Traditional Stews — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18139296367587952.webp",
+          "thumbnail": "/images/world-plate/18139296367587952-small.webp",
+          "alt": "Ethiopian Feast | Injera & Traditional Stews — photograph 2"
+        }
+      ]
+    },
+    {
+      "id": "plate-18238128052331368",
+      "title": "Pad Kra Pao | Thai Holy Basil Stir-Fry",
+      "description": "One of Thailand’s most beloved street foods. Spicy, savory, garlicky, and packed with fragrant basil, served over jasmine rice with a crispy fried egg and fresh cucumber. Simple ingredients, incredible flavor, and ready in under 25 minutes. 🌶️🍳",
+      "caption": "🇹🇭 Pad Kra Pao | Thai Holy Basil Stir-Fry\n\nOne of Thailand’s most beloved street foods. Spicy, savory, garlicky, and packed with fragrant basil, served over jasmine rice with a crispy fried egg and fresh cucumber. Simple ingredients, incredible flavor, and ready in under 25 minutes. 🌶️🍳\n\n🛒 Ingredients (2–3 servings)\n\n• 1 lb ground chicken, pork, or turkey\n• 5 cloves garlic, minced\n• 3–5 Thai bird’s eye chilies, chopped\n• 1 shallot, diced\n• 1 cup holy basil leaves (Thai basil works too)\n• 2 tbsp oyster sauce\n• 1 tbsp fish sauce\n• 1 tbsp soy sauce\n• 1 tsp dark soy sauce\n• 1 tsp sugar\n• 2 tbsp neutral oil\n• 2–3 eggs\n• Jasmine rice\n• Fresh cucumber\n\n👨‍🍳 Instructions\n\n1. Crush the garlic and chilies together using a mortar and pestle.\n2. Heat oil in a wok over medium-high heat. Add the garlic, chilies, and shallot, frying until fragrant.\n3. Add the ground meat and stir-fry until fully cooked, breaking it apart as it browns.\n4. Add the oyster sauce, fish sauce, soy sauce, dark soy sauce, and sugar. Stir until everything is evenly coated.\n5. Turn off the heat and fold in the basil until just wilted.\n6. Fry an egg separately in hot oil until the edges are golden and crispy.\n7. Serve over jasmine rice, top with the fried egg, and finish with fresh cucumber slices.\n\n🌍 Exploring the world, one plate at a time.\n\n#PadKraPao #PadKrapow #ThaiFood #Thailand #ThaiCuisine",
+      "publishedDate": "2026-12-08",
+      "publishedLabel": "Dec 08, 2026 5:04 pm",
+      "countryCodes": [
+        "TH"
+      ],
+      "cuisine": "Thailand",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18238128052331368.webp",
+          "thumbnail": "/images/world-plate/18238128052331368-small.webp",
+          "alt": "Pad Kra Pao | Thai Holy Basil Stir-Fry — photograph 1"
+        }
+      ],
+      "ingredients": "🛒 Ingredients (2–3 servings)\n\n• 1 lb ground chicken, pork, or turkey\n• 5 cloves garlic, minced\n• 3–5 Thai bird’s eye chilies, chopped\n• 1 shallot, diced\n• 1 cup holy basil leaves (Thai basil works too)\n• 2 tbsp oyster sauce\n• 1 tbsp fish sauce\n• 1 tbsp soy sauce\n• 1 tsp dark soy sauce\n• 1 tsp sugar\n• 2 tbsp neutral oil\n• 2–3 eggs\n• Jasmine rice\n• Fresh cucumber",
+      "instructions": "1. Crush the garlic and chilies together using a mortar and pestle.\n2. Heat oil in a wok over medium-high heat. Add the garlic, chilies, and shallot, frying until fragrant.\n3. Add the ground meat and stir-fry until fully cooked, breaking it apart as it browns.\n4. Add the oyster sauce, fish sauce, soy sauce, dark soy sauce, and sugar. Stir until everything is evenly coated.\n5. Turn off the heat and fold in the basil until just wilted.\n6. Fry an egg separately in hot oil until the edges are golden and crispy.\n7. Serve over jasmine rice, top with the fried egg, and finish with fresh cucumber slices."
+    },
+    {
+      "id": "plate-18000288365850681",
+      "title": "Korean Spicy Chicken with Sichuan Green Beans",
+      "description": "Smoky, spicy, a little sweet, and seriously satisfying. Grilled gochujang chicken, numbing Sichuan-style green beans, and rice to soak it all up.",
+      "caption": "Korean Spicy Chicken with Sichuan Green Beans\n\nSmoky, spicy, a little sweet, and seriously satisfying. Grilled gochujang chicken, numbing Sichuan-style green beans, and rice to soak it all up.\n\nIngredients (serves 2–3)\n\nKorean Spicy Chicken\n\t•\t1.5 lb boneless chicken thighs\n\t•\t2 tbsp gochujang\n\t•\t1 tbsp soy sauce\n\t•\t1 tbsp honey or brown sugar\n\t•\t1 tbsp sesame oil\n\t•\t2 cloves garlic, grated\n\t•\t1 tsp grated ginger\n\t•\t1 tsp gochugaru (optional, for heat)\n\t•\tBlack pepper\n\nSichuan Green Beans\n\t•\t12 oz green beans, trimmed\n\t•\t1 tbsp neutral oil\n\t•\t2 cloves garlic, minced\n\t•\t1 tsp grated ginger\n\t•\t1 tsp chili crisp or chili oil\n\t•\t½ tsp Sichuan peppercorns, lightly crushed\n\t•\t1 tbsp soy sauce\n\t•\t1 tsp rice vinegar\n\nTo Serve\n\t•\tSteamed white rice\n\t•\tExtra chili crisp\n\t•\tSliced scallions\n\n⸻\n\nInstructions\n\n1. Marinate the chicken\nIn a bowl, mix gochujang, soy sauce, honey, sesame oil, garlic, ginger, gochugaru, and black pepper.\nToss chicken thighs to coat well. Marinate at least 30 minutes, up to overnight.\n\n2. Cook the chicken\nGrill over medium-high heat or pan-sear in a hot skillet.\nCook 5–6 minutes per side until caramelized and cooked through. Let rest, then slice.\n\n3. Make the Sichuan green beans\nHeat oil in a large pan over medium-high heat.\nAdd green beans and blister until lightly charred.\nLower heat, add garlic, ginger, chili crisp, and Sichuan peppercorns.\nStir in soy sauce and rice vinegar. Toss until glossy and fragrant.\n\n4. Assemble\nServe chicken over rice, spoon chili crisp on top, add green beans, and finish with scallions.\n#koreanfood #koreanchicken #koreancuisine #asianfusion #greenbeans",
+      "publishedDate": "2026-01-23",
+      "publishedLabel": "Jan 23, 2026 12:30 am",
+      "countryCodes": [
+        "KR",
+        "CN"
+      ],
+      "cuisine": "South Korea + China",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18000288365850681.webp",
+          "thumbnail": "/images/world-plate/18000288365850681-small.webp",
+          "alt": "Korean Spicy Chicken with Sichuan Green Beans — photograph 1"
+        }
+      ],
+      "ingredients": "Korean Spicy Chicken\n\t•\t1.5 lb boneless chicken thighs\n\t•\t2 tbsp gochujang\n\t•\t1 tbsp soy sauce\n\t•\t1 tbsp honey or brown sugar\n\t•\t1 tbsp sesame oil\n\t•\t2 cloves garlic, grated\n\t•\t1 tsp grated ginger\n\t•\t1 tsp gochugaru (optional, for heat)\n\t•\tBlack pepper\n\nSichuan Green Beans\n\t•\t12 oz green beans, trimmed\n\t•\t1 tbsp neutral oil\n\t•\t2 cloves garlic, minced\n\t•\t1 tsp grated ginger\n\t•\t1 tsp chili crisp or chili oil\n\t•\t½ tsp Sichuan peppercorns, lightly crushed\n\t•\t1 tbsp soy sauce\n\t•\t1 tsp rice vinegar\n\nTo Serve\n\t•\tSteamed white rice\n\t•\tExtra chili crisp\n\t•\tSliced scallions\n\n⸻",
+      "instructions": "1. Marinate the chicken\nIn a bowl, mix gochujang, soy sauce, honey, sesame oil, garlic, ginger, gochugaru, and black pepper.\nToss chicken thighs to coat well. Marinate at least 30 minutes, up to overnight.\n\n2. Cook the chicken\nGrill over medium-high heat or pan-sear in a hot skillet.\nCook 5–6 minutes per side until caramelized and cooked through. Let rest, then slice.\n\n3. Make the Sichuan green beans\nHeat oil in a large pan over medium-high heat.\nAdd green beans and blister until lightly charred.\nLower heat, add garlic, ginger, chili crisp, and Sichuan peppercorns.\nStir in soy sauce and rice vinegar. Toss until glossy and fragrant.\n\n4. Assemble\nServe chicken over rice, spoon chili crisp on top, add green beans, and finish with scallions."
+    },
+    {
+      "id": "plate-18079093112257657",
+      "title": "Laksa Fish Bowl",
+      "description": "This one’s all about bold, cozy flavors. Tender fish simmered in a spicy coconut laksa broth, spooned over rice and finished with herbs. Comfort food that still hits fresh.",
+      "caption": "Laksa Fish Bowl\n\nThis one’s all about bold, cozy flavors. Tender fish simmered in a spicy coconut laksa broth, spooned over rice and finished with herbs. Comfort food that still hits fresh.\n\nIngredients (serves 2–3)\n\nFish & Base\n\t•\t1–1.25 lb firm white fish (cod, snapper, or tilapia), cut into chunks\n\t•\t1 tbsp oil\n\t•\tSalt, to taste\n\nLaksa Broth\n\t•\t1 tbsp oil\n\t•\t1 small onion, finely sliced\n\t•\t3 cloves garlic, minced\n\t•\t1 tbsp grated ginger\n\t•\t2 tbsp laksa paste (store-bought or homemade)\n\t•\t1 tsp chili paste or sambal (optional, to taste)\n\t•\t1 can (13.5 oz) coconut milk\n\t•\t1 cup water or fish stock\n\t•\t1 tbsp fish sauce\n\t•\tJuice of ½ lime\n\nVeg Add-ins\n\t•\t1–1.5 cups snap peas or green beans\n\t•\tOptional: bell peppers, zucchini, or spinach\n\nTo Serve\n\t•\tSteamed jasmine rice\n\t•\tFresh cilantro\n\t•\tExtra lime wedges\n\n⸻\n\nInstructions\n\t1.\tPrep the fish\nLightly salt the fish pieces and set aside.\n\t2.\tBuild the base\nHeat oil in a pot over medium heat. Add onion and cook until soft. Stir in garlic and ginger and cook until fragrant, about 30 seconds.\n\t3.\tBloom the laksa\nAdd laksa paste and chili paste. Stir and cook for 1–2 minutes until the oils release and everything smells deep and spicy.\n\t4.\tSimmer the broth\nPour in coconut milk and water or stock. Stir in fish sauce. Bring to a gentle simmer.\n\t5.\tCook the fish\nAdd fish pieces and vegetables. Simmer gently for 6–8 minutes, until the fish is just cooked and flakes easily.\n\t6.\tFinish\nSqueeze in lime juice. Taste and adjust salt or spice.\n\t7.\tServe\nSpoon over rice, top with cilantro, and eat while hot.\n#malayfood #curry #laksa #fishcurry #homecooking",
+      "publishedDate": "2026-01-23",
+      "publishedLabel": "Jan 23, 2026 12:25 am",
+      "countryCodes": [],
+      "cuisine": "Malay-inspired",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18079093112257657.webp",
+          "thumbnail": "/images/world-plate/18079093112257657-small.webp",
+          "alt": "Laksa Fish Bowl — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18084930422127528.webp",
+          "thumbnail": "/images/world-plate/18084930422127528-small.webp",
+          "alt": "Laksa Fish Bowl — photograph 2"
+        }
+      ],
+      "ingredients": "Fish & Base\n\t•\t1–1.25 lb firm white fish (cod, snapper, or tilapia), cut into chunks\n\t•\t1 tbsp oil\n\t•\tSalt, to taste\n\nLaksa Broth\n\t•\t1 tbsp oil\n\t•\t1 small onion, finely sliced\n\t•\t3 cloves garlic, minced\n\t•\t1 tbsp grated ginger\n\t•\t2 tbsp laksa paste (store-bought or homemade)\n\t•\t1 tsp chili paste or sambal (optional, to taste)\n\t•\t1 can (13.5 oz) coconut milk\n\t•\t1 cup water or fish stock\n\t•\t1 tbsp fish sauce\n\t•\tJuice of ½ lime\n\nVeg Add-ins\n\t•\t1–1.5 cups snap peas or green beans\n\t•\tOptional: bell peppers, zucchini, or spinach\n\nTo Serve\n\t•\tSteamed jasmine rice\n\t•\tFresh cilantro\n\t•\tExtra lime wedges\n\n⸻",
+      "instructions": "1.\tPrep the fish\nLightly salt the fish pieces and set aside.\n\t2.\tBuild the base\nHeat oil in a pot over medium heat. Add onion and cook until soft. Stir in garlic and ginger and cook until fragrant, about 30 seconds.\n\t3.\tBloom the laksa\nAdd laksa paste and chili paste. Stir and cook for 1–2 minutes until the oils release and everything smells deep and spicy.\n\t4.\tSimmer the broth\nPour in coconut milk and water or stock. Stir in fish sauce. Bring to a gentle simmer.\n\t5.\tCook the fish\nAdd fish pieces and vegetables. Simmer gently for 6–8 minutes, until the fish is just cooked and flakes easily.\n\t6.\tFinish\nSqueeze in lime juice. Taste and adjust salt or spice.\n\t7.\tServe\nSpoon over rice, top with cilantro, and eat while hot."
+    },
+    {
+      "id": "plate-18310410781250229",
+      "title": "Somali Fish Curry",
+      "description": "Warm spices, tender fish, and a rich tomato-based sauce. Simple, comforting, and full of flavor. Served here with basmati rice and bananas, the classic Somali pairing that just works.",
+      "caption": "Somali Fish Curry 🐟🍛\n\nWarm spices, tender fish, and a rich tomato-based sauce. Simple, comforting, and full of flavor. Served here with basmati rice and bananas, the classic Somali pairing that just works.\n\nRecipe\n\nIngredients\n\t•\t1.5 lb firm white fish (tilapia, snapper, or cod)\n\t•\t2 tbsp oil\n\t•\t1 onion, finely chopped\n\t•\t3 cloves garlic, minced\n\t•\t1 tbsp grated ginger\n\t•\t2 tomatoes, blended or finely chopped\n\t•\t1 tbsp tomato paste\n\t•\t1 tsp cumin\n\t•\t1 tsp coriander\n\t•\t1 tsp turmeric\n\t•\t1 tsp paprika\n\t•\t1 tsp xawaash (or curry powder if needed)\n\t•\tSalt to taste\n\t•\tWater or broth as needed\n\t•\tCilantro for garnish (optional)\n\nInstructions\n\t1.\tHeat oil in a pan and sauté onion until soft.\n\t2.\tAdd garlic and ginger, cook 1 minute.\n\t3.\tStir in spices and tomato paste, toast briefly.\n\t4.\tAdd tomatoes and simmer until thick and fragrant.\n\t5.\tAdd fish gently and a splash of water or broth.\n\t6.\tSimmer 10 to 15 minutes until fish is cooked and sauce is rich.\n\t7.\tServe with rice and sliced banana on the side.\n\n#somalifood \n#fishcurry\n#homecooking\n#comfortfood\n#eastafrican",
+      "publishedDate": "2026-01-23",
+      "publishedLabel": "Jan 23, 2026 12:12 am",
+      "countryCodes": [
+        "SO"
+      ],
+      "cuisine": "Somalia",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18310410781250229.webp",
+          "thumbnail": "/images/world-plate/18310410781250229-small.webp",
+          "alt": "Somali Fish Curry — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/17871004749530941.webp",
+          "thumbnail": "/images/world-plate/17871004749530941-small.webp",
+          "alt": "Somali Fish Curry — photograph 2"
+        }
+      ],
+      "ingredients": "•\t1.5 lb firm white fish (tilapia, snapper, or cod)\n\t•\t2 tbsp oil\n\t•\t1 onion, finely chopped\n\t•\t3 cloves garlic, minced\n\t•\t1 tbsp grated ginger\n\t•\t2 tomatoes, blended or finely chopped\n\t•\t1 tbsp tomato paste\n\t•\t1 tsp cumin\n\t•\t1 tsp coriander\n\t•\t1 tsp turmeric\n\t•\t1 tsp paprika\n\t•\t1 tsp xawaash (or curry powder if needed)\n\t•\tSalt to taste\n\t•\tWater or broth as needed\n\t•\tCilantro for garnish (optional)",
+      "instructions": "1.\tHeat oil in a pan and sauté onion until soft.\n\t2.\tAdd garlic and ginger, cook 1 minute.\n\t3.\tStir in spices and tomato paste, toast briefly.\n\t4.\tAdd tomatoes and simmer until thick and fragrant.\n\t5.\tAdd fish gently and a splash of water or broth.\n\t6.\tSimmer 10 to 15 minutes until fish is cooked and sauce is rich.\n\t7.\tServe with rice and sliced banana on the side."
+    },
+    {
+      "id": "plate-17955551532073395",
+      "title": "Korean Spicy Chicken",
+      "description": "Sticky, spicy, and super easy. This is a go to weeknight meal that delivers big flavor without much work.",
+      "caption": "Korean Spicy Chicken 🍗🌶️\n\nSticky, spicy, and super easy. This is a go to weeknight meal that delivers big flavor without much work.\n\nRecipe\n\nIngredients\n\t•\t1.5 to 2 lb chicken thighs\n\t•\t1 zucchini sliced\n\t•\t1 to 2 bell peppers sliced\n\t•\t2 tbsp oil\n\nMarinade / Sauce\n\t•\t3 tbsp gochujang\n\t•\t2 tbsp soy sauce\n\t•\t1 tbsp honey or brown sugar\n\t•\t1 tbsp rice vinegar\n\t•\t1 tbsp sesame oil\n\t•\t3 cloves garlic minced\n\t•\t1 tsp grated ginger\n\t•\tOptional chili flakes for extra heat\n\nInstructions\n\t1.\tHeat oven to 400°F.\n\t2.\tMix all sauce ingredients in a bowl.\n\t3.\tToss chicken in the sauce until fully coated.\n\t4.\tLay zucchini and peppers in a baking dish, drizzle with oil.\n\t5.\tPlace chicken on top and pour any extra sauce over everything.\n\t6.\tBake uncovered for 35 to 45 minutes until chicken is cooked and caramelized.\n\t7.\tOptional broil 2 to 3 minutes for extra char.\n\t8.\tServe with rice and spoon the sauce over the top.\n\n#koreanfood\n#spicychicken\n#homecooking\n#weeknightdinner\n#easyrecipes\n#chickenrecipes\n#foodpost\n#homemade\n#dinnerideas",
+      "publishedDate": "2025-12-12",
+      "publishedLabel": "Dec 12, 2025 12:10 pm",
+      "countryCodes": [
+        "KR"
+      ],
+      "cuisine": "South Korea",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17955551532073395.webp",
+          "thumbnail": "/images/world-plate/17955551532073395-small.webp",
+          "alt": "Korean Spicy Chicken — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18098326498655636.webp",
+          "thumbnail": "/images/world-plate/18098326498655636-small.webp",
+          "alt": "Korean Spicy Chicken — photograph 2"
+        },
+        {
+          "src": "/images/world-plate/17904378108302982.webp",
+          "thumbnail": "/images/world-plate/17904378108302982-small.webp",
+          "alt": "Korean Spicy Chicken — photograph 3"
+        },
+        {
+          "src": "/images/world-plate/17926153740188819.webp",
+          "thumbnail": "/images/world-plate/17926153740188819-small.webp",
+          "alt": "Korean Spicy Chicken — photograph 4"
+        }
+      ],
+      "ingredients": "•\t1.5 to 2 lb chicken thighs\n\t•\t1 zucchini sliced\n\t•\t1 to 2 bell peppers sliced\n\t•\t2 tbsp oil\n\nMarinade / Sauce\n\t•\t3 tbsp gochujang\n\t•\t2 tbsp soy sauce\n\t•\t1 tbsp honey or brown sugar\n\t•\t1 tbsp rice vinegar\n\t•\t1 tbsp sesame oil\n\t•\t3 cloves garlic minced\n\t•\t1 tsp grated ginger\n\t•\tOptional chili flakes for extra heat",
+      "instructions": "1.\tHeat oven to 400°F.\n\t2.\tMix all sauce ingredients in a bowl.\n\t3.\tToss chicken in the sauce until fully coated.\n\t4.\tLay zucchini and peppers in a baking dish, drizzle with oil.\n\t5.\tPlace chicken on top and pour any extra sauce over everything.\n\t6.\tBake uncovered for 35 to 45 minutes until chicken is cooked and caramelized.\n\t7.\tOptional broil 2 to 3 minutes for extra char.\n\t8.\tServe with rice and spoon the sauce over the top."
+    },
+    {
+      "id": "plate-17873370099377642",
+      "title": "Doro Wat",
+      "description": "For episode 13, we’re traveling to Ethiopia for one of the most iconic and beloved dishes in the entire country: Doro Wat. This slow-cooked, deeply spiced chicken stew is rich, bold, and full of heat thanks to berbere and hours of simmering. Paired with fresh flatbread, it’s pure comfort and tradition in every bite.",
+      "caption": "🍽️ Episode 13: Trying Every Country’s National Dish 🍽️\n🇪🇹🔥 Ethiopia – Doro Wat 🔥🇪🇹\n\nFor episode 13, we’re traveling to Ethiopia for one of the most iconic and beloved dishes in the entire country: Doro Wat. This slow-cooked, deeply spiced chicken stew is rich, bold, and full of heat thanks to berbere and hours of simmering. Paired with fresh flatbread, it’s pure comfort and tradition in every bite.\n\n📝 Ingredients:\n\t•\tChicken thighs (cut into chunks)\n\t•\t3 large onions, cooked down until jammy\n\t•\t3 tbsp berbere spice\n\t•\t2 tbsp butter (or niter kibbeh if you have it)\n\t•\t4 cloves garlic\n\t•\t1 tbsp ginger\n\t•\tTomato paste\n\t•\tSalt to taste\n\t•\tOptional: hard boiled eggs (traditional in Doro Wat)\n\n👨‍🍳 How to Make It:\n1️⃣ Cook onions low and slow until soft and browned.\n2️⃣ Add butter, garlic, ginger, and berbere. Cook until fragrant and deep red.\n3️⃣ Stir in tomato paste and coat everything well.\n4️⃣ Add chicken and simmer until tender and saucy.\n5️⃣ Serve with injera or flatbread to scoop it all up.\n\n🔥 Pro Tip: Doro Wat gets even better the next day — the spices settle and the sauce thickens beautifully.",
+      "publishedDate": "2025-11-18",
+      "publishedLabel": "Nov 18, 2025 1:06 pm",
+      "countryCodes": [
+        "ET"
+      ],
+      "cuisine": "Ethiopia",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17873370099377642.webp",
+          "thumbnail": "/images/world-plate/17873370099377642-small.webp",
+          "alt": "Doro Wat — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18024961556780670.webp",
+          "thumbnail": "/images/world-plate/18024961556780670-small.webp",
+          "alt": "Doro Wat — photograph 2"
+        },
+        {
+          "src": "/images/world-plate/17949840717026433.webp",
+          "thumbnail": "/images/world-plate/17949840717026433-small.webp",
+          "alt": "Doro Wat — photograph 3"
+        }
+      ],
+      "ingredients": "•\tChicken thighs (cut into chunks)\n\t•\t3 large onions, cooked down until jammy\n\t•\t3 tbsp berbere spice\n\t•\t2 tbsp butter (or niter kibbeh if you have it)\n\t•\t4 cloves garlic\n\t•\t1 tbsp ginger\n\t•\tTomato paste\n\t•\tSalt to taste\n\t•\tOptional: hard boiled eggs (traditional in Doro Wat)",
+      "instructions": "1️⃣ Cook onions low and slow until soft and browned.\n2️⃣ Add butter, garlic, ginger, and berbere. Cook until fragrant and deep red.\n3️⃣ Stir in tomato paste and coat everything well.\n4️⃣ Add chicken and simmer until tender and saucy.\n5️⃣ Serve with injera or flatbread to scoop it all up.",
+      "seriesEpisode": 13
+    },
+    {
+      "id": "plate-18189464839335638",
+      "title": "Mediterranean Meal Prep Night!",
+      "description": "Built out a full spread tonight — fresh, colorful, and perfect for quick lunches all week:",
+      "caption": "🥗 Mediterranean Meal Prep Night! 🐟\n\nBuilt out a full spread tonight — fresh, colorful, and perfect for quick lunches all week:\n\n🍋 Spicy salmon with a drizzle of chili crisp\n🥒 Cucumber-onion salad in a garlicky vinaigrette\n🧆 Roasted chickpeas seasoned with paprika and cumin\n🌿 Quinoa tabbouleh loaded with parsley, lemon, and red onion\n\nEverything came together so clean and light but still super filling. 10/10 balance of protein, crunch, and flavor.\n\n#mealprep\n#mediterraneanfood\n#healthymeals\n#salmon\n#quinoa\n#chickpeas\n#freshfood\n#collegecooking\n#homemade\n#food",
+      "publishedDate": "2025-10-17",
+      "publishedLabel": "Oct 17, 2025 8:11 am",
+      "countryCodes": [],
+      "cuisine": "Mediterranean-inspired",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18189464839335638.webp",
+          "thumbnail": "/images/world-plate/18189464839335638-small.webp",
+          "alt": "Mediterranean Meal Prep Night! — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18017946224787086.webp",
+          "thumbnail": "/images/world-plate/18017946224787086-small.webp",
+          "alt": "Mediterranean Meal Prep Night! — photograph 2"
+        },
+        {
+          "src": "/images/world-plate/17945202591027171.webp",
+          "thumbnail": "/images/world-plate/17945202591027171-small.webp",
+          "alt": "Mediterranean Meal Prep Night! — photograph 3"
+        },
+        {
+          "src": "/images/world-plate/18091050598862471.webp",
+          "thumbnail": "/images/world-plate/18091050598862471-small.webp",
+          "alt": "Mediterranean Meal Prep Night! — photograph 4"
+        },
+        {
+          "src": "/images/world-plate/18080310566084124.webp",
+          "thumbnail": "/images/world-plate/18080310566084124-small.webp",
+          "alt": "Mediterranean Meal Prep Night! — photograph 5"
+        },
+        {
+          "src": "/images/world-plate/18068729759032576.webp",
+          "thumbnail": "/images/world-plate/18068729759032576-small.webp",
+          "alt": "Mediterranean Meal Prep Night! — photograph 6"
+        }
+      ]
+    },
+    {
+      "id": "plate-17882866131394440",
+      "title": "College Meals: Lemongrass Chicken",
+      "description": "Easy, fresh, and way better than takeout — this lemongrass chicken brings major flavor without needing fancy ingredients or tons of time. Juicy chicken simmered with peppers, onions, and lemongrass over fluffy rice = pure comfort meal vibes.",
+      "caption": "🍚 College Meals: Lemongrass Chicken 🍋\n\nEasy, fresh, and way better than takeout — this lemongrass chicken brings major flavor without needing fancy ingredients or tons of time. Juicy chicken simmered with peppers, onions, and lemongrass over fluffy rice = pure comfort meal vibes.\n\n📝 Ingredients:\n\t•\t1 lb chicken thighs or breast, cut into chunks\n\t•\t1 tbsp lemongrass paste (or 1 stalk, minced)\n\t•\t1 tbsp soy sauce\n\t•\t1 tbsp fish sauce\n\t•\t2 cloves garlic, minced\n\t•\t1 onion, sliced\n\t•\t1 red or yellow bell pepper, chopped\n\t•\t1 tbsp brown sugar\n\t•\t1/2 tsp chili flakes\n\t•\t1 tbsp oil\n\n👨‍🍳 How to Make It:\n1️⃣ Heat oil in a pan and sauté garlic, onion, and lemongrass until fragrant.\n2️⃣ Add chicken and cook until golden.\n3️⃣ Mix in soy sauce, fish sauce, sugar, and chili flakes.\n4️⃣ Toss in bell peppers and cook until tender.\n5️⃣ Serve over jasmine rice and top with a sprinkle of herbs or chili flakes!\n\n🔥 Pro Tip: Add a squeeze of lime or some coconut milk for an extra layer of flavor.\n\n#collegemeals\n#easyrecipes\n#chicken\n#homecooking\n#mealprep\n#quickdinner\n#ricebowl\n#comfortfood\n#tasty\n#yum",
+      "publishedDate": "2025-10-12",
+      "publishedLabel": "Oct 12, 2025 5:06 pm",
+      "countryCodes": [],
+      "cuisine": "Personal / regional cooking",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17882866131394440.webp",
+          "thumbnail": "/images/world-plate/17882866131394440-small.webp",
+          "alt": "College Meals: Lemongrass Chicken — photograph 1"
+        }
+      ],
+      "ingredients": "📝 Ingredients:\n\t•\t1 lb chicken thighs or breast, cut into chunks\n\t•\t1 tbsp lemongrass paste (or 1 stalk, minced)\n\t•\t1 tbsp soy sauce\n\t•\t1 tbsp fish sauce\n\t•\t2 cloves garlic, minced\n\t•\t1 onion, sliced\n\t•\t1 red or yellow bell pepper, chopped\n\t•\t1 tbsp brown sugar\n\t•\t1/2 tsp chili flakes\n\t•\t1 tbsp oil",
+      "instructions": "1️⃣ Heat oil in a pan and sauté garlic, onion, and lemongrass until fragrant.\n2️⃣ Add chicken and cook until golden.\n3️⃣ Mix in soy sauce, fish sauce, sugar, and chili flakes.\n4️⃣ Toss in bell peppers and cook until tender.\n5️⃣ Serve over jasmine rice and top with a sprinkle of herbs or chili flakes!"
+    },
+    {
+      "id": "plate-18099293479647064",
+      "title": "Fresh Homemade Bread – Simple, Rustic, and Perfectly Golden",
+      "description": "There’s nothing like pulling a warm loaf of bread straight from the oven—crispy on the outside, soft and airy on the inside. Just four ingredients and a little patience, and you’ve got pure comfort in loaf form.",
+      "caption": "🍞 Fresh Homemade Bread – Simple, Rustic, and Perfectly Golden 🍞\n\nThere’s nothing like pulling a warm loaf of bread straight from the oven—crispy on the outside, soft and airy on the inside. Just four ingredients and a little patience, and you’ve got pure comfort in loaf form.\n\n📝 Ingredients:\n\t•\t3 cups all-purpose flour\n\t•\t1 ½ tsp salt\n\t•\t½ tsp instant yeast\n\t•\t1 ½ cups warm water\n\n👨‍🍳 How to Make It:\n1️⃣ Mix flour, salt, and yeast in a bowl. Add warm water and stir until it forms a sticky dough.\n2️⃣ Cover and let rise 8–12 hours at room temp (overnight is perfect).\n3️⃣ Shape into a round loaf, dust with flour, and let rest 30 min.\n4️⃣ Bake in a preheated Dutch oven at 450°F (232°C) for 30 min covered, then 10–15 min uncovered until golden and crusty.\n5️⃣ Cool before slicing (if you can wait).\n\n🔥 Pro Tip: Add rosemary, garlic, or cheese to the dough for an easy twist on this classic loaf.\n\n#homemadebread\n#baking\n#bread\n#comfortfood\n#easyrecipe\n#homebaked\n#rustic\n#food\n#yum\n#simpleeats",
+      "publishedDate": "2025-10-09",
+      "publishedLabel": "Oct 09, 2025 12:08 pm",
+      "countryCodes": [],
+      "cuisine": "Personal / regional cooking",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18099293479647064.webp",
+          "thumbnail": "/images/world-plate/18099293479647064-small.webp",
+          "alt": "Fresh Homemade Bread – Simple, Rustic, and Perfectly Golden — photograph 1"
+        }
+      ],
+      "ingredients": "📝 Ingredients:\n\t•\t3 cups all-purpose flour\n\t•\t1 ½ tsp salt\n\t•\t½ tsp instant yeast\n\t•\t1 ½ cups warm water",
+      "instructions": "1️⃣ Mix flour, salt, and yeast in a bowl. Add warm water and stir until it forms a sticky dough.\n2️⃣ Cover and let rise 8–12 hours at room temp (overnight is perfect).\n3️⃣ Shape into a round loaf, dust with flour, and let rest 30 min.\n4️⃣ Bake in a preheated Dutch oven at 450°F (232°C) for 30 min covered, then 10–15 min uncovered until golden and crusty.\n5️⃣ Cool before slicing (if you can wait)."
+    },
+    {
+      "id": "plate-18141218161430984",
+      "title": "Homemade Grilled Chicken Skewers – Simple, Juicy & Packed with Flavor",
+      "description": "These grilled chicken skewers turned out perfectly charred, tender, and smoky. Marinated with spices and yogurt, then grilled alongside red peppers for that sweet heat—it’s the kind of meal that disappears fast off the plate.",
+      "caption": "🔥 Homemade Grilled Chicken Skewers – Simple, Juicy & Packed with Flavor 🔥\n\nThese grilled chicken skewers turned out perfectly charred, tender, and smoky. Marinated with spices and yogurt, then grilled alongside red peppers for that sweet heat—it’s the kind of meal that disappears fast off the plate.\n\n📝 What’s in it:\n\t•\tChicken thighs or breast (cut into chunks)\n\t•\t1/2 cup yogurt\n\t•\t2 tbsp olive oil\n\t•\t2 cloves garlic, minced\n\t•\t1 tsp paprika\n\t•\t1 tsp cumin\n\t•\t1/2 tsp chili powder\n\t•\t1/2 tsp black pepper\n\t•\tSalt to taste\n\t•\tRed bell peppers for skewering\n\n👨‍🍳 How to Make It:\n1️⃣ Mix marinade ingredients and coat chicken. Marinate for at least an hour (overnight = best flavor).\n2️⃣ Thread chicken and red peppers onto skewers.\n3️⃣ Grill on medium-high heat, turning occasionally until golden and cooked through.\n4️⃣ Sprinkle with a little sea salt right off the grill and serve hot!\n\n🔥 Pro Tip: A squeeze of lemon and a pinch of flaky salt right before serving takes it over the top.\n\n#food\n#grilling\n#chicken\n#skewers\n#homemade\n#easyrecipe\n#bbq\n#dinner\n#tasty\n#yum",
+      "publishedDate": "2025-10-08",
+      "publishedLabel": "Oct 08, 2025 7:09 pm",
+      "countryCodes": [],
+      "cuisine": "Personal / regional cooking",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18141218161430984.webp",
+          "thumbnail": "/images/world-plate/18141218161430984-small.webp",
+          "alt": "Homemade Grilled Chicken Skewers – Simple, Juicy & Packed with Flavor — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18342299248164510.webp",
+          "thumbnail": "/images/world-plate/18342299248164510-small.webp",
+          "alt": "Homemade Grilled Chicken Skewers – Simple, Juicy & Packed with Flavor — photograph 2"
+        },
+        {
+          "src": "/images/world-plate/17905451208253560.webp",
+          "thumbnail": "/images/world-plate/17905451208253560-small.webp",
+          "alt": "Homemade Grilled Chicken Skewers – Simple, Juicy & Packed with Flavor — photograph 3"
+        }
+      ],
+      "ingredients": "•\tChicken thighs or breast (cut into chunks)\n\t•\t1/2 cup yogurt\n\t•\t2 tbsp olive oil\n\t•\t2 cloves garlic, minced\n\t•\t1 tsp paprika\n\t•\t1 tsp cumin\n\t•\t1/2 tsp chili powder\n\t•\t1/2 tsp black pepper\n\t•\tSalt to taste\n\t•\tRed bell peppers for skewering",
+      "instructions": "1️⃣ Mix marinade ingredients and coat chicken. Marinate for at least an hour (overnight = best flavor).\n2️⃣ Thread chicken and red peppers onto skewers.\n3️⃣ Grill on medium-high heat, turning occasionally until golden and cooked through.\n4️⃣ Sprinkle with a little sea salt right off the grill and serve hot!"
+    },
+    {
+      "id": "plate-18331536079167734",
+      "title": "Feijoada",
+      "description": "Today we’re heading to Brazil for one of the most iconic comfort foods in the world: Feijoada! This black bean stew is rich, smoky, and loaded with cuts of pork, slow-simmered to perfection. Traditionally served with rice, farofa (toasted cassava flour), and orange slices—it’s hearty, soulful, and made to be shared.",
+      "caption": "🍽️ Episode 12: Trying Every Country’s National Dish 🍽️\n🇧🇷🥣 Brazil – Feijoada 🥣🇧🇷\n\nToday we’re heading to Brazil for one of the most iconic comfort foods in the world: Feijoada! This black bean stew is rich, smoky, and loaded with cuts of pork, slow-simmered to perfection. Traditionally served with rice, farofa (toasted cassava flour), and orange slices—it’s hearty, soulful, and made to be shared.\n\n📝 Ingredients:\n\t•\t1 lb black beans (soaked overnight)\n\t•\t1 lb pork shoulder (cubed)\n\t•\t1/2 lb sausage (chorizo, linguiça, or kielbasa)\n\t•\t1/2 lb smoked bacon or ribs\n\t•\t1 onion, chopped\n\t•\t4 cloves garlic, minced\n\t•\t2 bay leaves\n\t•\tSalt & pepper to taste\n\t•\tWater or broth to cover\n\nSides:\n\t•\tSteamed white rice\n\t•\tSautéed collard greens\n\t•\tOrange slices\n\t•\tFarofa (toasted cassava flour with butter and garlic)\n\n🧑‍🍳 How to Make It:\n1️⃣ Brown the pork and sausage in a large pot.\n2️⃣ Add onion and garlic, cook until soft.\n3️⃣ Add soaked beans, bay leaves, and water/broth. Simmer for 1.5–2 hours until thick and tender.\n4️⃣ Adjust salt and serve hot with all the traditional sides.\n\n🔥 Pro Tip: Let it rest overnight—it’s even better the next day!\n\nWhich country’s dish should we try next? Drop it below!\n#brazil#brazilgram_ #NationalDish #Feijoada #BrazilianFood #ComfortFood #stew #foodporn #ham#Episode12#porkknuckle",
+      "publishedDate": "2025-05-21",
+      "publishedLabel": "May 21, 2025 5:55 pm",
+      "countryCodes": [
+        "BR"
+      ],
+      "cuisine": "Brazil",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18331536079167734.webp",
+          "thumbnail": "/images/world-plate/18331536079167734-small.webp",
+          "alt": "Feijoada — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18075490729889186.webp",
+          "thumbnail": "/images/world-plate/18075490729889186-small.webp",
+          "alt": "Feijoada — photograph 2"
+        }
+      ],
+      "ingredients": "•\t1 lb black beans (soaked overnight)\n\t•\t1 lb pork shoulder (cubed)\n\t•\t1/2 lb sausage (chorizo, linguiça, or kielbasa)\n\t•\t1/2 lb smoked bacon or ribs\n\t•\t1 onion, chopped\n\t•\t4 cloves garlic, minced\n\t•\t2 bay leaves\n\t•\tSalt & pepper to taste\n\t•\tWater or broth to cover\n\nSides:\n\t•\tSteamed white rice\n\t•\tSautéed collard greens\n\t•\tOrange slices\n\t•\tFarofa (toasted cassava flour with butter and garlic)",
+      "instructions": "1️⃣ Brown the pork and sausage in a large pot.\n2️⃣ Add onion and garlic, cook until soft.\n3️⃣ Add soaked beans, bay leaves, and water/broth. Simmer for 1.5–2 hours until thick and tender.\n4️⃣ Adjust salt and serve hot with all the traditional sides.",
+      "seriesEpisode": 12
+    },
+    {
+      "id": "plate-18163798312350534",
+      "title": "Creamy Chili Garlic Pasta – Spicy, Rich, and Unstoppably Good",
+      "description": "This bowl is all about flavor—creamy, garlicky pasta coated in a fiery chili oil sauce with caramelized onions and a sprinkle of fresh herbs. It’s quick, comforting, and packs a punch in every bite. Perfect for spice lovers and pasta fans alike.",
+      "caption": "🔥 Creamy Chili Garlic Pasta – Spicy, Rich, and Unstoppably Good 🔥\n\nThis bowl is all about flavor—creamy, garlicky pasta coated in a fiery chili oil sauce with caramelized onions and a sprinkle of fresh herbs. It’s quick, comforting, and packs a punch in every bite. Perfect for spice lovers and pasta fans alike.\n\n⸻\n\n📝 Ingredients:\n\t•\t8 oz spaghetti or pasta of choice\n\t•\t1/4 cup butter\n\t•\t1/2 red onion, thinly sliced\n\t•\t4 cloves garlic, minced\n\t•\t2 tbsp chili crisp or chili oil (adjust to taste)\n\t•\t1/4 cup tomato paste\n\t•\t1/2 cup heavy cream (or milk for lighter option)\n\t•\tSalt to taste\n\t•\tFresh cilantro or parsley for garnish\n\n⸻\n\n👨‍🍳 How to Make It:\n1️⃣ Cook pasta until al dente. Reserve 1/4 cup of pasta water.\n2️⃣ In a skillet, melt butter and caramelize the onions until soft and golden.\n3️⃣ Add garlic and cook for 1–2 minutes until fragrant.\n4️⃣ Stir in chili crisp and tomato paste. Cook down until thick and deep red.\n5️⃣ Pour in cream, stir, and add pasta water to thin as needed.\n6️⃣ Toss in the pasta until fully coated. Season with salt.\n7️⃣ Garnish with herbs and an extra drizzle of chili oil. Done!\n\n🔥 Pro Tip: Add a squeeze of lemon or a spoonful of grated parmesan to take it up a notch.\n\nWould you try this spicy pasta twist?\n\n#spicypasta\n#chiligarlic\n#comfortfood\n#easyrecipe\n#homemade\n#pastanight\n#foodie\n#yum\n#creamy\n#flavorbomb\n#pasta#pastapasta #spaghetti#noodles #onion",
+      "publishedDate": "2025-05-17",
+      "publishedLabel": "May 17, 2025 7:48 pm",
+      "countryCodes": [],
+      "cuisine": "Personal / regional cooking",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18163798312350534.webp",
+          "thumbnail": "/images/world-plate/18163798312350534-small.webp",
+          "alt": "Creamy Chili Garlic Pasta – Spicy, Rich, and Unstoppably Good — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/17847161466473286.webp",
+          "thumbnail": "/images/world-plate/17847161466473286-small.webp",
+          "alt": "Creamy Chili Garlic Pasta – Spicy, Rich, and Unstoppably Good — photograph 2"
+        }
+      ],
+      "ingredients": "•\t8 oz spaghetti or pasta of choice\n\t•\t1/4 cup butter\n\t•\t1/2 red onion, thinly sliced\n\t•\t4 cloves garlic, minced\n\t•\t2 tbsp chili crisp or chili oil (adjust to taste)\n\t•\t1/4 cup tomato paste\n\t•\t1/2 cup heavy cream (or milk for lighter option)\n\t•\tSalt to taste\n\t•\tFresh cilantro or parsley for garnish\n\n⸻",
+      "instructions": "1️⃣ Cook pasta until al dente. Reserve 1/4 cup of pasta water.\n2️⃣ In a skillet, melt butter and caramelize the onions until soft and golden.\n3️⃣ Add garlic and cook for 1–2 minutes until fragrant.\n4️⃣ Stir in chili crisp and tomato paste. Cook down until thick and deep red.\n5️⃣ Pour in cream, stir, and add pasta water to thin as needed.\n6️⃣ Toss in the pasta until fully coated. Season with salt.\n7️⃣ Garnish with herbs and an extra drizzle of chili oil. Done!"
+    },
+    {
+      "id": "plate-18053847146021703",
+      "title": "Homemade Red Curry Bowl – Spicy, Rich & Cozy",
+      "description": "Thick, saucy, and full of bold flavor—this red curry hits the spot. Tender chunks of beef simmered in a rich tomato-forward curry sauce, served with fluffy white rice and fresh green onion for a little bite. Pure comfort in a bowl!",
+      "caption": "🔥 Homemade Red Curry Bowl – Spicy, Rich & Cozy 🔥\n\nThick, saucy, and full of bold flavor—this red curry hits the spot. Tender chunks of beef simmered in a rich tomato-forward curry sauce, served with fluffy white rice and fresh green onion for a little bite. Pure comfort in a bowl!\n\n📝 What’s in it:\n\t•\tDiced beef stew meat\n\t•\tOnion, garlic, ginger\n\t•\tCrushed tomatoes or tomato paste\n\t•\tChili flakes, cumin, turmeric, paprika\n\t•\tSimmered low and slow for that deep, rich flavor\n\t•\tServed with basmati rice and green onion\n\n🔥 Pro Tip: Let it simmer for at least an hour—the longer it cooks, the better it gets.\n\nSimple, hearty, and loaded with spice. Would you dig into this bowl?\n\n#redcurry\n#spicyfood\n#comfortfood\n#beefcurry\n#homemade\n#ricebowl\n#dinner\n#easyrecipe\n#flavorful\n#yum",
+      "publishedDate": "2025-05-04",
+      "publishedLabel": "May 04, 2025 7:35 pm",
+      "countryCodes": [],
+      "cuisine": "Personal / regional cooking",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18053847146021703.webp",
+          "thumbnail": "/images/world-plate/18053847146021703-small.webp",
+          "alt": "Homemade Red Curry Bowl – Spicy, Rich & Cozy — photograph 1"
+        }
+      ],
+      "ingredients": "•\tDiced beef stew meat\n\t•\tOnion, garlic, ginger\n\t•\tCrushed tomatoes or tomato paste\n\t•\tChili flakes, cumin, turmeric, paprika\n\t•\tSimmered low and slow for that deep, rich flavor\n\t•\tServed with basmati rice and green onion\n\n🔥 Pro Tip: Let it simmer for at least an hour—the longer it cooks, the better it gets.\n\nSimple, hearty, and loaded with spice. Would you dig into this bowl?\n\n#redcurry\n#spicyfood\n#comfortfood\n#beefcurry\n#homemade\n#ricebowl\n#dinner\n#easyrecipe\n#flavorful\n#yum"
+    },
+    {
+      "id": "plate-18020932220503574",
+      "title": "Mexican-Style Pasta – Bold Flavor Meets Comfort Food",
+      "description": "This one’s a fusion favorite: buttery pasta topped with spiced ground beef, sautéed onions, chilies, and fresh herbs. Finished with a sprinkle of cheese and a roasted serrano for that extra kick. It’s rich, spicy, and ridiculously satisfying.",
+      "caption": "🔥 Mexican-Style Pasta – Bold Flavor Meets Comfort Food 🔥\n\nThis one’s a fusion favorite: buttery pasta topped with spiced ground beef, sautéed onions, chilies, and fresh herbs. Finished with a sprinkle of cheese and a roasted serrano for that extra kick. It’s rich, spicy, and ridiculously satisfying.\n\n📝 What’s in it:\n\t•\tFettuccine tossed with butter & garlic\n\t•\tGround beef cooked with onions, cumin, paprika & chili powder\n\t•\tTopped with fresh cilantro, serrano pepper, and a hit of lime\n\t•\tOptional: sprinkle of cotija or parmesan for a salty bite\n\n🔥 Pro Tip: Let the beef get a little crispy on the edges—it adds texture and deep flavor.\n\nWould you try this spicy pasta twist?\n\n#food\n#pasta\n#mexicanfood\n#spicy\n#homemade\n#dinner\n#easyrecipe\n#yum\n#comfortfood\n#fusionfood",
+      "publishedDate": "2025-04-30",
+      "publishedLabel": "Apr 30, 2025 11:39 am",
+      "countryCodes": [
+        "MX"
+      ],
+      "cuisine": "Mexico",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18020932220503574.webp",
+          "thumbnail": "/images/world-plate/18020932220503574-small.webp",
+          "alt": "Mexican-Style Pasta – Bold Flavor Meets Comfort Food — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18067006213794702.webp",
+          "thumbnail": "/images/world-plate/18067006213794702-small.webp",
+          "alt": "Mexican-Style Pasta – Bold Flavor Meets Comfort Food — photograph 2"
+        }
+      ],
+      "ingredients": "•\tFettuccine tossed with butter & garlic\n\t•\tGround beef cooked with onions, cumin, paprika & chili powder\n\t•\tTopped with fresh cilantro, serrano pepper, and a hit of lime\n\t•\tOptional: sprinkle of cotija or parmesan for a salty bite\n\n🔥 Pro Tip: Let the beef get a little crispy on the edges—it adds texture and deep flavor.\n\nWould you try this spicy pasta twist?\n\n#food\n#pasta\n#mexicanfood\n#spicy\n#homemade\n#dinner\n#easyrecipe\n#yum\n#comfortfood\n#fusionfood",
+      "adaptation": "This one’s a fusion favorite: buttery pasta topped with spiced ground beef, sautéed onions, chilies, and fresh herbs. Finished with a sprinkle of cheese and a roasted serrano for that extra kick. It’s rich, spicy, and ridiculously satisfying."
+    },
+    {
+      "id": "plate-18122070697451721",
+      "title": "Chelo Kebab",
+      "description": "Today, we’re heading to Iran with one of their most iconic dishes: Chelo Kebab! Juicy, spiced ground beef kebab served with buttery saffron rice, fire-roasted tomato, grilled pepper, and a rich egg yolk to mix into the rice. It’s simple, flavorful, and full of tradition!",
+      "caption": "🍽️ Episode 11: Trying Every Country’s National Dish 🍽️\n🇮🇷🔥 Iran – Chelo Kebab 🔥🇮🇷\n\nToday, we’re heading to Iran with one of their most iconic dishes: Chelo Kebab! Juicy, spiced ground beef kebab served with buttery saffron rice, fire-roasted tomato, grilled pepper, and a rich egg yolk to mix into the rice. It’s simple, flavorful, and full of tradition!\n\n📝 Ingredients:\n\t•\t1 lb ground beef or lamb\n\t•\t1 small onion (grated)\n\t•\t1 tsp turmeric\n\t•\t1 tsp salt & pepper\n\t•\tCooked basmati rice (with a touch of saffron and butter)\n\t•\tGrilled tomato and pepper\n\t•\tRaw egg yolk (optional, but authentic!)\n\n🧑‍🍳 How to Make It:\n1️⃣ Mix meat, onion, salt, pepper, and turmeric. Shape onto skewers.\n2️⃣ Grill kebabs over charcoal until cooked and slightly charred.\n3️⃣ Cook basmati rice and mix a little saffron water and butter in for flavor.\n4️⃣ Plate kebab over rice with grilled veggies and egg yolk for mixing!\n\n🔥 Pro Tip: Traditional Chelo Kebab is all about the smoky flavor from grilling—charcoal makes a big difference!\n\nWhich country should we visit next on our plate? Drop your pick below!\n#Iran #kebab #CheloKebab #iranianfood #persian #persian #persianfood #Grilled #nationaldish #safron #kubideh #kubidehkebab #chelo",
+      "publishedDate": "2025-04-28",
+      "publishedLabel": "Apr 28, 2025 10:54 am",
+      "countryCodes": [
+        "IR"
+      ],
+      "cuisine": "Iran",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18122070697451721.webp",
+          "thumbnail": "/images/world-plate/18122070697451721-small.webp",
+          "alt": "Chelo Kebab — photograph 1"
+        }
+      ],
+      "ingredients": "•\t1 lb ground beef or lamb\n\t•\t1 small onion (grated)\n\t•\t1 tsp turmeric\n\t•\t1 tsp salt & pepper\n\t•\tCooked basmati rice (with a touch of saffron and butter)\n\t•\tGrilled tomato and pepper\n\t•\tRaw egg yolk (optional, but authentic!)",
+      "instructions": "1️⃣ Mix meat, onion, salt, pepper, and turmeric. Shape onto skewers.\n2️⃣ Grill kebabs over charcoal until cooked and slightly charred.\n3️⃣ Cook basmati rice and mix a little saffron water and butter in for flavor.\n4️⃣ Plate kebab over rice with grilled veggies and egg yolk for mixing!",
+      "seriesEpisode": 11
+    },
+    {
+      "id": "plate-17987029622803426",
+      "title": "Chicken Adobo",
+      "description": "For episode 10, we’re bringing the flavor from the Philippines with their beloved national dish: Chicken Adobo! This savory, tangy, and slightly sweet classic is made by simmering chicken in soy sauce, vinegar, garlic, and spices until it’s tender and packed with flavor. Served over rice and topped with fresh chili and cilantro—it’s simple but bold.",
+      "caption": "🍽️ Episode 10: Trying Every Country’s National Dish 🍽️\n🇵🇭✨ Philippines – Chicken Adobo ✨🇵🇭\n\nFor episode 10, we’re bringing the flavor from the Philippines with their beloved national dish: Chicken Adobo! This savory, tangy, and slightly sweet classic is made by simmering chicken in soy sauce, vinegar, garlic, and spices until it’s tender and packed with flavor. Served over rice and topped with fresh chili and cilantro—it’s simple but bold.\n\n📝 Ingredients:\n\t•\t1.5 lbs chicken (bone-in or boneless)\n\t•\t1/3 cup soy sauce\n\t•\t1/4 cup vinegar\n\t•\t4 cloves garlic (crushed)\n\t•\t1 bay leaf\n\t•\t1 tsp black pepper\n\t•\t1 tbsp oil\n\t•\t1 tsp sugar (optional)\n\t•\tWater as needed\n\t•\tSteamed rice to serve\n\n🧑‍🍳 How to Make It:\n1️⃣ Marinate chicken in soy sauce, garlic, and bay leaf for at least 30 mins.\n2️⃣ Sear chicken in oil until browned.\n3️⃣ Add marinade, vinegar, pepper, and enough water to cover. Simmer until tender (~30–40 min).\n4️⃣ Optional: Reduce sauce until slightly thickened.\n5️⃣ Serve over rice and top with fresh chili slices and cilantro (as pictured!)\n\n🔥 Pro Tip: Let it sit overnight—the flavors deepen and get even better!\n\nWhat dish should we cook next? Drop a country below!\n#adobo #phillipines #phillipino #adobonation #NationalDishSeries #ChickenAdobo #FilipinoFood #HomeCooking #ComfortFood #Episode10",
+      "publishedDate": "2025-04-18",
+      "publishedLabel": "Apr 18, 2025 2:54 pm",
+      "countryCodes": [
+        "PH"
+      ],
+      "cuisine": "Philippines",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17987029622803426.webp",
+          "thumbnail": "/images/world-plate/17987029622803426-small.webp",
+          "alt": "Chicken Adobo — photograph 1"
+        }
+      ],
+      "ingredients": "•\t1.5 lbs chicken (bone-in or boneless)\n\t•\t1/3 cup soy sauce\n\t•\t1/4 cup vinegar\n\t•\t4 cloves garlic (crushed)\n\t•\t1 bay leaf\n\t•\t1 tsp black pepper\n\t•\t1 tbsp oil\n\t•\t1 tsp sugar (optional)\n\t•\tWater as needed\n\t•\tSteamed rice to serve",
+      "instructions": "1️⃣ Marinate chicken in soy sauce, garlic, and bay leaf for at least 30 mins.\n2️⃣ Sear chicken in oil until browned.\n3️⃣ Add marinade, vinegar, pepper, and enough water to cover. Simmer until tender (~30–40 min).\n4️⃣ Optional: Reduce sauce until slightly thickened.\n5️⃣ Serve over rice and top with fresh chili slices and cilantro (as pictured!)",
+      "seriesEpisode": 10
+    },
+    {
+      "id": "plate-17912932736998029",
+      "title": "Pepián de Pollo",
+      "description": "Next up on our global food tour is Pepián de Pollo, Guatemala’s rich and hearty national dish. A beautiful blend of Mayan and Spanish influences, this thick chicken stew is full of roasted spices, seeds, and veggies—all simmered into a bold, nutty sauce that’s best served with rice or fresh tortillas.",
+      "caption": "🍽️ Episode 9: Trying Every Country’s National Dish 🍽️\n🇬🇹🔥 Guatemala – Pepián de Pollo 🔥🇬🇹\n\nNext up on our global food tour is Pepián de Pollo, Guatemala’s rich and hearty national dish. A beautiful blend of Mayan and Spanish influences, this thick chicken stew is full of roasted spices, seeds, and veggies—all simmered into a bold, nutty sauce that’s best served with rice or fresh tortillas.\n\n📝 Ingredients:\n\t•\t1 whole chicken (cut into pieces)\n\t•\t2 tomatoes\n\t•\t1 onion\n\t•\t3 cloves garlic\n\t•\t1 dried pasilla or guajillo chili (seeded)\n\t•\t1/4 cup sesame seeds\n\t•\t1/4 cup pepitas (pumpkin seeds)\n\t•\t2 corn tortillas (toasted)\n\t•\t2 potatoes & 2 carrots (chopped)\n\t•\t1 cinnamon stick\n\t•\tWater or chicken broth\n\t•\tSalt & pepper\n\n🧑‍🍳 How to Make It:\n1️⃣ Toast & Blend: Toast chili, seeds, garlic, onion, tomatoes, tortillas, and cinnamon in a dry pan. Blend with water to make a thick sauce.\n2️⃣ Simmer Chicken: Boil chicken in water until cooked, then add chopped potatoes and carrots.\n3️⃣ Add Sauce: Pour the blended sauce into the pot. Simmer everything until rich and thick.\n4️⃣ Serve: With rice and warm corn tortillas on the side.\n#guatemala #guatemalan #guatemalafood #pepian #foodie#dinner#food\n🔥 Pro Tip: Toasting each ingredient separately brings out the deep, smoky flavors Pepián is known for!",
+      "publishedDate": "2025-04-15",
+      "publishedLabel": "Apr 15, 2025 3:00 pm",
+      "countryCodes": [
+        "GT"
+      ],
+      "cuisine": "Guatemala",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17912932736998029.webp",
+          "thumbnail": "/images/world-plate/17912932736998029-small.webp",
+          "alt": "Pepián de Pollo — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/17930353827014641.webp",
+          "thumbnail": "/images/world-plate/17930353827014641-small.webp",
+          "alt": "Pepián de Pollo — photograph 2"
+        }
+      ],
+      "ingredients": "•\t1 whole chicken (cut into pieces)\n\t•\t2 tomatoes\n\t•\t1 onion\n\t•\t3 cloves garlic\n\t•\t1 dried pasilla or guajillo chili (seeded)\n\t•\t1/4 cup sesame seeds\n\t•\t1/4 cup pepitas (pumpkin seeds)\n\t•\t2 corn tortillas (toasted)\n\t•\t2 potatoes & 2 carrots (chopped)\n\t•\t1 cinnamon stick\n\t•\tWater or chicken broth\n\t•\tSalt & pepper",
+      "instructions": "1️⃣ Toast & Blend: Toast chili, seeds, garlic, onion, tomatoes, tortillas, and cinnamon in a dry pan. Blend with water to make a thick sauce.\n2️⃣ Simmer Chicken: Boil chicken in water until cooked, then add chopped potatoes and carrots.\n3️⃣ Add Sauce: Pour the blended sauce into the pot. Simmer everything until rich and thick.\n4️⃣ Serve: With rice and warm corn tortillas on the side.",
+      "seriesEpisode": 9
+    },
+    {
+      "id": "plate-18140059315387503",
+      "title": "Homemade Chicken Shawarma Plate!",
+      "description": "📝 Chicken Shawarma Marinade:\n\t•\t1 lb chicken thighs or breasts (cut into chunks)\n\t•\t1/2 cup plain yogurt\n\t•\t2 tbsp olive oil\n\t•\t1 tbsp lemon juice\n\t•\t2 cloves garlic, minced\n\t•\t1 tsp paprika\n\t•\t1 tsp cumin\n\t•\t1/2 tsp turmeric\n\t•\t1/2 tsp cinnamon\n\t•\tSalt & pepper to taste",
+      "caption": "Homemade Chicken Shawarma Plate!\nGrilled chicken, golden rice, and a quick chickpea salad—simple, bold, and so satisfying. Here’s how I made it:\n\n📝 Chicken Shawarma Marinade:\n\t•\t1 lb chicken thighs or breasts (cut into chunks)\n\t•\t1/2 cup plain yogurt\n\t•\t2 tbsp olive oil\n\t•\t1 tbsp lemon juice\n\t•\t2 cloves garlic, minced\n\t•\t1 tsp paprika\n\t•\t1 tsp cumin\n\t•\t1/2 tsp turmeric\n\t•\t1/2 tsp cinnamon\n\t•\tSalt & pepper to taste\n\nInstructions:\n1️⃣ Mix all marinade ingredients and coat chicken. Let sit for at least 1 hour (overnight is best).\n2️⃣ Grill or pan-sear until cooked through and slightly charred.\n\n🍚 Sides:\n\t•\tTurmeric Rice: Cook basmati rice with a bit of turmeric, salt, and olive oil.\n\t•\tChickpea Salad: Toss canned chickpeas with chopped red onion, lemon juice, olive oil, and salt.\n\t•\tTop with sliced serrano peppers for extra heat!\n\nTag someone who needs to try this!\n\n#food\n#chicken\n#shawarma\n#rice\n#homemade\n#easymeal\n#dinner\n#grilled\n#tasty\n#yum",
+      "publishedDate": "2025-04-14",
+      "publishedLabel": "Apr 14, 2025 4:20 pm",
+      "countryCodes": [],
+      "cuisine": "Middle Eastern-inspired",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18140059315387503.webp",
+          "thumbnail": "/images/world-plate/18140059315387503-small.webp",
+          "alt": "Homemade Chicken Shawarma Plate! — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18190965922308184.webp",
+          "thumbnail": "/images/world-plate/18190965922308184-small.webp",
+          "alt": "Homemade Chicken Shawarma Plate! — photograph 2"
+        },
+        {
+          "src": "/images/world-plate/18336999682095181.webp",
+          "thumbnail": "/images/world-plate/18336999682095181-small.webp",
+          "alt": "Homemade Chicken Shawarma Plate! — photograph 3"
+        }
+      ],
+      "ingredients": "2️⃣ Grill or pan-sear until cooked through and slightly charred.\n\n🍚 Sides:\n\t•\tTurmeric Rice: Cook basmati rice with a bit of turmeric, salt, and olive oil.\n\t•\tChickpea Salad: Toss canned chickpeas with chopped red onion, lemon juice, olive oil, and salt.\n\t•\tTop with sliced serrano peppers for extra heat!\n\nTag someone who needs to try this!\n\n#food\n#chicken\n#shawarma\n#rice\n#homemade\n#easymeal\n#dinner\n#grilled\n#tasty\n#yum"
+    },
+    {
+      "id": "plate-18032825117323530",
+      "title": "Serrano Beet Nachos – Bold, Vibrant & Unexpectedly Delicious!",
+      "description": "These aren’t your average nachos! Crispy tortilla chips loaded with toppings and drizzled in a creamy serrano beet sauce that’s spicy, earthy, and totally unforgettable. Perfect for sharing (or not), this colorful twist is a must-try for anyone who loves bold flavors and creative combos.",
+      "caption": "🌶️ Serrano Beet Nachos – Bold, Vibrant & Unexpectedly Delicious! 🌱\n\nThese aren’t your average nachos! Crispy tortilla chips loaded with toppings and drizzled in a creamy serrano beet sauce that’s spicy, earthy, and totally unforgettable. Perfect for sharing (or not), this colorful twist is a must-try for anyone who loves bold flavors and creative combos.\n\n📝 What You Need:\n\t•\tTortilla chips (your fave kind)\n\t•\tBlack beans or refried beans\n\t•\tShredded cheese (or vegan cheese)\n\t•\tPickled onions, avocado, jalapeños, cilantro\n\nFor the Serrano Beet Sauce:\n\t•\t1 small roasted beet (peeled & chopped)\n\t•\t1–2 serrano peppers (adjust to your spice level)\n\t•\t1/2 cup Greek yogurt or vegan alt\n\t•\t1 tbsp lime juice\n\t•\tSalt to taste\n\n🧑‍🍳 How to Make It:\n1️⃣ Blend Sauce: Toss all sauce ingredients in a blender until smooth and creamy.\n2️⃣ Assemble Nachos: Layer chips with beans and cheese, bake until melty.\n3️⃣ Top It Off: Drizzle that vibrant serrano beet sauce all over, then add your toppings.\n4️⃣ Snack Time: Dig in while it’s hot and saucy!\n\n🔥 Pro Tip: Add a fried egg or grilled veggies on top to turn it into a full meal!\n\nWould you try beet sauce on your nachos? Yay or nay? Comment below!\n#CreativeEats #nachonight #BoldFlavors #FoodArt #spicysnacks #beets#beetsbeetsbeets #serrano #serranos#nachos#snack#spicy",
+      "publishedDate": "2025-03-28",
+      "publishedLabel": "Mar 28, 2025 3:58 pm",
+      "countryCodes": [],
+      "cuisine": "Personal / regional cooking",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18032825117323530.webp",
+          "thumbnail": "/images/world-plate/18032825117323530-small.webp",
+          "alt": "Serrano Beet Nachos – Bold, Vibrant & Unexpectedly Delicious! — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/17843722407450811.webp",
+          "thumbnail": "/images/world-plate/17843722407450811-small.webp",
+          "alt": "Serrano Beet Nachos – Bold, Vibrant & Unexpectedly Delicious! — photograph 2"
+        },
+        {
+          "src": "/images/world-plate/18150670423366004.webp",
+          "thumbnail": "/images/world-plate/18150670423366004-small.webp",
+          "alt": "Serrano Beet Nachos – Bold, Vibrant & Unexpectedly Delicious! — photograph 3"
+        }
+      ],
+      "ingredients": "•\tTortilla chips (your fave kind)\n\t•\tBlack beans or refried beans\n\t•\tShredded cheese (or vegan cheese)\n\t•\tPickled onions, avocado, jalapeños, cilantro\n\nFor the Serrano Beet Sauce:\n\t•\t1 small roasted beet (peeled & chopped)\n\t•\t1–2 serrano peppers (adjust to your spice level)\n\t•\t1/2 cup Greek yogurt or vegan alt\n\t•\t1 tbsp lime juice\n\t•\tSalt to taste",
+      "instructions": "1️⃣ Blend Sauce: Toss all sauce ingredients in a blender until smooth and creamy.\n2️⃣ Assemble Nachos: Layer chips with beans and cheese, bake until melty.\n3️⃣ Top It Off: Drizzle that vibrant serrano beet sauce all over, then add your toppings.\n4️⃣ Snack Time: Dig in while it’s hot and saucy!",
+      "adaptation": "These aren’t your average nachos! Crispy tortilla chips loaded with toppings and drizzled in a creamy serrano beet sauce that’s spicy, earthy, and totally unforgettable. Perfect for sharing (or not), this colorful twist is a must-try for anyone who loves bold flavors and creative combos."
+    },
+    {
+      "id": "plate-18000646937762690",
+      "title": "Szechuan Tofu – A Fiery, Flavor-Packed Dish!",
+      "description": "Craving something spicy, savory, and packed with umami? Szechuan Tofu is the ultimate dish! This bold and mouth-numbing delight combines crispy tofu with a rich, spicy sauce infused with Szechuan peppercorns, chili paste, and garlic. Perfect for spice lovers! 🌶️🔥",
+      "caption": "🔥 Szechuan Tofu – A Fiery, Flavor-Packed Dish! 🔥\n\nCraving something spicy, savory, and packed with umami? Szechuan Tofu is the ultimate dish! This bold and mouth-numbing delight combines crispy tofu with a rich, spicy sauce infused with Szechuan peppercorns, chili paste, and garlic. Perfect for spice lovers! 🌶️🔥\n\n📝 Ingredients:\n🍽️ 1 block firm tofu (cubed)\n🌶️ 1 tbsp Szechuan peppercorns\n🧄 3 cloves garlic (minced)\n🧅 1-inch ginger (grated)\n🫑 1 tbsp chili bean paste (Doubanjiang)\n🥢 1 tbsp soy sauce\n🍚 1 tsp rice vinegar\n🥄 1 tbsp cornstarch + 2 tbsp water (for thickening)\n🫒 2 tbsp oil\n🌿 Green onions for garnish\n\n🧑‍🍳 How to Make It:\n1️⃣ Crisp the Tofu: Pan-fry or air-fry tofu cubes until golden brown, then set aside.\n2️⃣ Build the Sauce: Sauté Szechuan peppercorns, garlic, ginger, and chili bean paste until fragrant.\n3️⃣ Simmer: Add soy sauce, vinegar, and cornstarch slurry. Let it thicken.\n4️⃣ Combine & Serve: Toss the tofu in the sauce, garnish with green onions, and enjoy over rice!\n\n🔥 Pro Tip: Want extra heat? Add dried red chilies or more Szechuan peppercorns for that signature numbing spice!\n\nTag a friend who’d love this dish and save it for later! 👇#vegeterian #Tofu #szechuan #spicyfood #szechuanfood #vegetarian #vegan #veganfood #vegeterianfood #SpicyEats #AsianFood #PlantBased #pepper #peppercorns",
+      "publishedDate": "2025-03-14",
+      "publishedLabel": "Mar 14, 2025 8:47 am",
+      "countryCodes": [
+        "CN"
+      ],
+      "cuisine": "China",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18000646937762690.webp",
+          "thumbnail": "/images/world-plate/18000646937762690-small.webp",
+          "alt": "Szechuan Tofu – A Fiery, Flavor-Packed Dish! — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/17943074903841373.webp",
+          "thumbnail": "/images/world-plate/17943074903841373-small.webp",
+          "alt": "Szechuan Tofu – A Fiery, Flavor-Packed Dish! — photograph 2"
+        }
+      ],
+      "ingredients": "🍽️ 1 block firm tofu (cubed)\n🌶️ 1 tbsp Szechuan peppercorns\n🧄 3 cloves garlic (minced)\n🧅 1-inch ginger (grated)\n🫑 1 tbsp chili bean paste (Doubanjiang)\n🥢 1 tbsp soy sauce\n🍚 1 tsp rice vinegar\n🥄 1 tbsp cornstarch + 2 tbsp water (for thickening)\n🫒 2 tbsp oil\n🌿 Green onions for garnish",
+      "instructions": "1️⃣ Crisp the Tofu: Pan-fry or air-fry tofu cubes until golden brown, then set aside.\n2️⃣ Build the Sauce: Sauté Szechuan peppercorns, garlic, ginger, and chili bean paste until fragrant.\n3️⃣ Simmer: Add soy sauce, vinegar, and cornstarch slurry. Let it thicken.\n4️⃣ Combine & Serve: Toss the tofu in the sauce, garnish with green onions, and enjoy over rice!"
+    },
+    {
+      "id": "plate-18073073044769425",
+      "title": "Sri Lankan Rice and Curry",
+      "description": "This week, we’re diving into the vibrant flavors of Sri Lankan Fish Curry (Maalu Mirisata)—a rich, coconut-infused dish packed with bold spices and fresh seafood. This curry perfectly balances heat, tanginess, and creaminess, making it a staple in Sri Lankan cuisine! 🌶️🥥🐟",
+      "caption": "🍽️ Episode 8: Trying Every Country’s National Dish 🍽️\n🇱🇰🔥 Sri Lankan Rice and Curry– A Spicy & Aromatic Delight! 🔥🇱🇰\n\nThis week, we’re diving into the vibrant flavors of Sri Lankan Fish Curry (Maalu Mirisata)—a rich, coconut-infused dish packed with bold spices and fresh seafood. This curry perfectly balances heat, tanginess, and creaminess, making it a staple in Sri Lankan cuisine! 🌶️🥥🐟\n\n📝 Ingredients:\n🐟 1 lb firm white fish (tuna, snapper, or mackerel)\n🥥 1 cup coconut milk\n🧅 1 onion, sliced\n🧄 3 cloves garlic, minced\n🫚 1-inch ginger, grated\n🍅 2 tomatoes, chopped\n🌶️ 2-3 dried red chilies (or more for extra heat!)\n🍋 1 tbsp tamarind paste\n🌿 1 tsp turmeric, cumin & coriander\n🥄 1 tsp chili powder\n🍛 1 tsp mustard seeds\n🫒 2 tbsp coconut oil\n🧂 Salt to taste\n🍃 Fresh curry leaves (optional but highly recommended!)\n\n🧑‍🍳 How to Make It:\n1️⃣ Sauté Aromatics: Heat coconut oil in a pan, add mustard seeds, curry leaves, onion, garlic, and ginger. Sauté until fragrant.\n2️⃣ Build the Base: Stir in tomatoes, tamarind, and spices. Cook until tomatoes soften.\n3️⃣ Simmer the Curry: Pour in coconut milk and let the flavors blend.\n4️⃣ Add Fish: Gently place fish pieces in the curry and let simmer for 10-12 minutes until cooked through.\n5️⃣ Serve & Enjoy: Pair with steamed rice, roti, or string hoppers for an authentic Sri Lankan experience!\n\n🔥 Pro Tip: For an extra depth of flavor, marinate the fish with turmeric and salt for 15 minutes before cooking!\n\nWhich country should we cook from next? Drop your suggestions below! 👇\n#srilanka #srilankafood #srilankan #srilankatravel #fishcurry #srilankanfoodiegram #SpicyFood #CoconutCurry #curry #nationaldish #foodporn #foodies",
+      "publishedDate": "2025-03-04",
+      "publishedLabel": "Mar 04, 2025 6:17 am",
+      "countryCodes": [
+        "LK"
+      ],
+      "cuisine": "Sri Lanka",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18073073044769425.webp",
+          "thumbnail": "/images/world-plate/18073073044769425-small.webp",
+          "alt": "Sri Lankan Rice and Curry — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18074241955775808.webp",
+          "thumbnail": "/images/world-plate/18074241955775808-small.webp",
+          "alt": "Sri Lankan Rice and Curry — photograph 2"
+        }
+      ],
+      "ingredients": "🐟 1 lb firm white fish (tuna, snapper, or mackerel)\n🥥 1 cup coconut milk\n🧅 1 onion, sliced\n🧄 3 cloves garlic, minced\n🫚 1-inch ginger, grated\n🍅 2 tomatoes, chopped\n🌶️ 2-3 dried red chilies (or more for extra heat!)\n🍋 1 tbsp tamarind paste\n🌿 1 tsp turmeric, cumin & coriander\n🥄 1 tsp chili powder\n🍛 1 tsp mustard seeds\n🫒 2 tbsp coconut oil\n🧂 Salt to taste\n🍃 Fresh curry leaves (optional but highly recommended!)",
+      "instructions": "1️⃣ Sauté Aromatics: Heat coconut oil in a pan, add mustard seeds, curry leaves, onion, garlic, and ginger. Sauté until fragrant.\n2️⃣ Build the Base: Stir in tomatoes, tamarind, and spices. Cook until tomatoes soften.\n3️⃣ Simmer the Curry: Pour in coconut milk and let the flavors blend.\n4️⃣ Add Fish: Gently place fish pieces in the curry and let simmer for 10-12 minutes until cooked through.\n5️⃣ Serve & Enjoy: Pair with steamed rice, roti, or string hoppers for an authentic Sri Lankan experience!",
+      "seriesEpisode": 8
+    },
+    {
+      "id": "plate-18132185077395563",
+      "title": "Tandoori Chicken Kabobs – A Spicy, Smoky Delight!",
+      "description": "Juicy, smoky, and packed with bold Indian spices—Tandoori Chicken Kabobs are the ultimate grilled treat! Marinated in a rich blend of yogurt, garlic, and warm spices, these skewers deliver the perfect balance of heat and flavor. Whether grilled over an open flame or roasted in the oven, they’re guaranteed to impress! 🌶️🔥",
+      "caption": "🔥 Tandoori Chicken Kabobs – A Spicy, Smoky Delight! 🔥\n\nJuicy, smoky, and packed with bold Indian spices—Tandoori Chicken Kabobs are the ultimate grilled treat! Marinated in a rich blend of yogurt, garlic, and warm spices, these skewers deliver the perfect balance of heat and flavor. Whether grilled over an open flame or roasted in the oven, they’re guaranteed to impress! 🌶️🔥\n\n📝 Ingredients:\n🍗 1 lb chicken (cubed)\n🥄 1 cup yogurt\n🧄 3 cloves garlic (minced)\n🫚 1 tbsp ginger (grated)\n🌶️ 1 tsp chili powder\n🌿 1 tsp cumin & coriander\n🧂 1 tsp garam masala & turmeric\n🍋 Juice of 1 lemon\n🫒 2 tbsp olive oil\n🧂 Salt to taste\n\n🧑‍🍳 How to Make It:\n1️⃣ Marinate: Mix all ingredients and coat the chicken. Let it marinate for at least 2 hours (overnight for best results!).\n2️⃣ Skewer & Grill: Thread chicken onto skewers and grill on medium-high heat until charred and cooked through (~10-15 min).\n3️⃣ Serve & Enjoy: Pair with naan, rice, or a fresh yogurt dip for the ultimate feast!\n\n🔥 Pro Tip: Want extra smokiness? Use a charcoal grill or add a piece of hot coal to the marinade for that authentic tandoor flavor!\n\nWould you try these kabobs? Tag a friend who’d love this! 👇\n#TandooriChicken #IndianFood #GrilledPerfection #KabobLovers #SmokyFlavors #FoodieFavorites",
+      "publishedDate": "2025-02-19",
+      "publishedLabel": "Feb 19, 2025 1:53 pm",
+      "countryCodes": [
+        "IN"
+      ],
+      "cuisine": "India",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18132185077395563.webp",
+          "thumbnail": "/images/world-plate/18132185077395563-small.webp",
+          "alt": "Tandoori Chicken Kabobs – A Spicy, Smoky Delight! — photograph 1"
+        }
+      ],
+      "ingredients": "🍗 1 lb chicken (cubed)\n🥄 1 cup yogurt\n🧄 3 cloves garlic (minced)\n🫚 1 tbsp ginger (grated)\n🌶️ 1 tsp chili powder\n🌿 1 tsp cumin & coriander\n🧂 1 tsp garam masala & turmeric\n🍋 Juice of 1 lemon\n🫒 2 tbsp olive oil\n🧂 Salt to taste",
+      "instructions": "1️⃣ Marinate: Mix all ingredients and coat the chicken. Let it marinate for at least 2 hours (overnight for best results!).\n2️⃣ Skewer & Grill: Thread chicken onto skewers and grill on medium-high heat until charred and cooked through (~10-15 min).\n3️⃣ Serve & Enjoy: Pair with naan, rice, or a fresh yogurt dip for the ultimate feast!"
+    },
+    {
+      "id": "plate-18070076827879257",
+      "title": "Argentinian Asado",
+      "description": "This week, we fire up the grill for Asado, Argentina’s iconic barbecue tradition! More than just a meal, Asado is a cultural experience—slow-cooked meats, smoky flavors, and gatherings filled with good company. Whether it’s beef ribs, chorizo, or short ribs, every bite is infused with the passion of Argentinian grilling. 🇦🇷🔥",
+      "caption": "🍽️ Episode 7: Trying Every Country’s National Dish 🍽️\n🇦🇷🔥 Argentinian Asado – The Ultimate BBQ Experience 🔥🇦🇷\n\nThis week, we fire up the grill for Asado, Argentina’s iconic barbecue tradition! More than just a meal, Asado is a cultural experience—slow-cooked meats, smoky flavors, and gatherings filled with good company. Whether it’s beef ribs, chorizo, or short ribs, every bite is infused with the passion of Argentinian grilling. 🇦🇷🔥\n\n📝 What You Need:\n🥩 A selection of high-quality beef (short ribs, flank steak, chorizo)\n🔥 Charcoal or wood for an authentic smoky flavor\n🧂 Coarse salt—because simplicity is key\n🌿 Chimichurri sauce (parsley, garlic, vinegar, olive oil)\n\n🧑‍🍳 How to Make It:\n1️⃣ Prepare the Grill: Heat up a charcoal or wood-fired grill (no gas!) and let the embers reach a steady heat.\n2️⃣ Season Simply: Sprinkle coarse salt over the meat—no fancy rubs needed!\n3️⃣ Slow & Low: Cook the meat low and slow over indirect heat, flipping occasionally.\n4️⃣ Rest & Serve: Let the meat rest for a few minutes, then serve with fresh chimichurri sauce and a side of grilled veggies or crusty bread.\n\n🔥 Pro Tip: Asado is about patience—good meat takes time! Pair it with a Malbec wine for the full Argentinian experience. 🍷\n\nWhat country should we try next? Comment below! 👇\n#argentina #argentina🇦🇷 #argentinefood #argentinafood #nationaldish #Asado #argentinianbbq #argentinianfood #MeatLovers #BBQ #Foodie",
+      "publishedDate": "2025-02-18",
+      "publishedLabel": "Feb 18, 2025 7:17 pm",
+      "countryCodes": [
+        "AR"
+      ],
+      "cuisine": "Argentina",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18070076827879257.webp",
+          "thumbnail": "/images/world-plate/18070076827879257-small.webp",
+          "alt": "Argentinian Asado — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/17878635150250999.webp",
+          "thumbnail": "/images/world-plate/17878635150250999-small.webp",
+          "alt": "Argentinian Asado — photograph 2"
+        }
+      ],
+      "ingredients": "🥩 A selection of high-quality beef (short ribs, flank steak, chorizo)\n🔥 Charcoal or wood for an authentic smoky flavor\n🧂 Coarse salt—because simplicity is key\n🌿 Chimichurri sauce (parsley, garlic, vinegar, olive oil)",
+      "instructions": "1️⃣ Prepare the Grill: Heat up a charcoal or wood-fired grill (no gas!) and let the embers reach a steady heat.\n2️⃣ Season Simply: Sprinkle coarse salt over the meat—no fancy rubs needed!\n3️⃣ Slow & Low: Cook the meat low and slow over indirect heat, flipping occasionally.\n4️⃣ Rest & Serve: Let the meat rest for a few minutes, then serve with fresh chimichurri sauce and a side of grilled veggies or crusty bread.",
+      "seriesEpisode": 7
+    },
+    {
+      "id": "plate-18070238362805749",
+      "title": "Fungee & Pepperpot",
+      "description": "Next on our journey: Fungee & Pepperpot, a delicious and comforting dish from Antigua & Barbuda! This Caribbean classic features a rich, slow-cooked stew packed with meats, veggies, and spices, served alongside fungee—a smooth, polenta-like dish made from cornmeal and okra. A true island favorite! 🌴✨",
+      "caption": "🍽️ Episode 6: Trying Every Country’s National Dish 🍽️\n🇦🇬🔥 Fungee & Pepperpot – Antigua & Barbuda’s National Dish 🔥🇦🇬\n\nNext on our journey: Fungee & Pepperpot, a delicious and comforting dish from Antigua & Barbuda! This Caribbean classic features a rich, slow-cooked stew packed with meats, veggies, and spices, served alongside fungee—a smooth, polenta-like dish made from cornmeal and okra. A true island favorite! 🌴✨\n\n📝 Ingredients:\nFor the Pepperpot:\n\t•\t1 lb beef or pork (or both!) 🥩🐖\n\t•\t1 smoked turkey leg (optional) 🍗\n\t•\t1 onion, chopped 🧅\n\t•\t3 cloves garlic, minced 🧄\n\t•\t2 cups spinach or callaloo 🌿\n\t•\t2 carrots, sliced 🥕\n\t•\t1 eggplant, diced 🍆\n\t•\t1 can butter beans\n\t•\t1 tbsp thyme\n\t•\t1 tsp allspice\n\t•\t1 Scotch bonnet pepper (whole for mild, chopped for heat) 🌶️\n\t•\t4 cups broth\n\nFor the Fungee:\n\t•\t1 cup cornmeal 🌽\n\t•\t1 cup okra, chopped\n\t•\t2 cups water\n\t•\t1 tbsp butter\n\t•\tSalt to taste\n\n🧑‍🍳 Instructions:\n1️⃣ Make the Pepperpot: Brown meat, then add onion, garlic, thyme, and allspice. Pour in broth, add veggies & beans, and simmer for 1 hour.\n2️⃣ Make the Fungee: Boil water, add okra & salt, then slowly whisk in cornmeal. Stir until thick and smooth, then mix in butter.\n3️⃣ Serve & Enjoy: Scoop fungee onto a plate and top with flavorful pepperpot!\n\n🔥 Pro Tip: Let the stew sit overnight for even deeper flavors!\n\nWhat country should we try next? Comment below! 👇\n#nationaldishes #antiguaandbarbuda #fungeeandpepperpot #antiguabarbuda #caribbeanfood #ComfortFood #carribeanfood #carribbeanfood #pepperpot",
+      "publishedDate": "2025-02-04",
+      "publishedLabel": "Feb 04, 2025 3:54 pm",
+      "countryCodes": [
+        "AG"
+      ],
+      "cuisine": "Antigua and Barbuda",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18070238362805749.webp",
+          "thumbnail": "/images/world-plate/18070238362805749-small.webp",
+          "alt": "Fungee & Pepperpot — photograph 1"
+        }
+      ],
+      "ingredients": "For the Pepperpot:\n\t•\t1 lb beef or pork (or both!) 🥩🐖\n\t•\t1 smoked turkey leg (optional) 🍗\n\t•\t1 onion, chopped 🧅\n\t•\t3 cloves garlic, minced 🧄\n\t•\t2 cups spinach or callaloo 🌿\n\t•\t2 carrots, sliced 🥕\n\t•\t1 eggplant, diced 🍆\n\t•\t1 can butter beans\n\t•\t1 tbsp thyme\n\t•\t1 tsp allspice\n\t•\t1 Scotch bonnet pepper (whole for mild, chopped for heat) 🌶️\n\t•\t4 cups broth\n\nFor the Fungee:\n\t•\t1 cup cornmeal 🌽\n\t•\t1 cup okra, chopped\n\t•\t2 cups water\n\t•\t1 tbsp butter\n\t•\tSalt to taste",
+      "instructions": "1️⃣ Make the Pepperpot: Brown meat, then add onion, garlic, thyme, and allspice. Pour in broth, add veggies & beans, and simmer for 1 hour.\n2️⃣ Make the Fungee: Boil water, add okra & salt, then slowly whisk in cornmeal. Stir until thick and smooth, then mix in butter.\n3️⃣ Serve & Enjoy: Scoop fungee onto a plate and top with flavorful pepperpot!",
+      "seriesEpisode": 6
+    },
+    {
+      "id": "plate-17900022972108724",
+      "title": "Muamba de Galinha",
+      "description": "Next stop on our global food journey: Muamba de Galinha, a rich and flavorful Angolan chicken stew! Made with palm oil, garlic, and spices, this dish is bold, hearty, and full of African soul. Served with funge (cassava porridge) or rice, it’s a must-try! 🌍✨",
+      "caption": "🍽️ Episode 5: Trying Every Country’s National Dish 🍽️\n🇦🇴🔥 Muamba Chicken – Angola’s National Dish 🔥🇦🇴\n\nNext stop on our global food journey: Muamba de Galinha, a rich and flavorful Angolan chicken stew! Made with palm oil, garlic, and spices, this dish is bold, hearty, and full of African soul. Served with funge (cassava porridge) or rice, it’s a must-try! 🌍✨\n\n📝 Ingredients:\n\t•\t1 whole chicken, cut into pieces 🍗\n\t•\t3 tbsp red palm oil 🟠\n\t•\t1 onion, chopped 🧅\n\t•\t3 cloves garlic, minced 🧄\n\t•\t2 tomatoes, diced 🍅\n\t•\t1 chili pepper, chopped 🌶️\n\t•\t1/2 cup okra, sliced\n\t•\t1 tsp paprika\n\t•\t1/2 a butternut squash\n\t•\tSalt & pepper to taste\n\t•\t2 cups chicken broth\n\n🧑‍🍳 Instructions:\n1️⃣ Sauté onion, garlic, and chili in palm oil.\n2️⃣ Brown chicken pieces, then add tomatoes, paprika, bay leaf, and broth.\n3️⃣ Simmer for 30-40 minutes until tender.\n4️⃣ Add okra and butternut squash cook for 10 more minutes.\n5️⃣ Serve with funge or rice and enjoy!\n\n🔥 Pro Tip: For extra depth, marinate the chicken in garlic, lemon, and spices before cooking! 🍋\n\nWhich country should we try next? Drop your suggestions! 👇\n #nationaldishes #MuambaChicken #AngolanCuisine #AfricanFood #ComfortFood #WorldFlavors#angola #angolan #angola🇦🇴 #angolanfood #butternutsquash",
+      "publishedDate": "2025-01-29",
+      "publishedLabel": "Jan 29, 2025 4:55 pm",
+      "countryCodes": [
+        "AO"
+      ],
+      "cuisine": "Angola",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17900022972108724.webp",
+          "thumbnail": "/images/world-plate/17900022972108724-small.webp",
+          "alt": "Muamba de Galinha — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18054883505010518.webp",
+          "thumbnail": "/images/world-plate/18054883505010518-small.webp",
+          "alt": "Muamba de Galinha — photograph 2"
+        }
+      ],
+      "ingredients": "•\t1 whole chicken, cut into pieces 🍗\n\t•\t3 tbsp red palm oil 🟠\n\t•\t1 onion, chopped 🧅\n\t•\t3 cloves garlic, minced 🧄\n\t•\t2 tomatoes, diced 🍅\n\t•\t1 chili pepper, chopped 🌶️\n\t•\t1/2 cup okra, sliced\n\t•\t1 tsp paprika\n\t•\t1/2 a butternut squash\n\t•\tSalt & pepper to taste\n\t•\t2 cups chicken broth",
+      "instructions": "1️⃣ Sauté onion, garlic, and chili in palm oil.\n2️⃣ Brown chicken pieces, then add tomatoes, paprika, bay leaf, and broth.\n3️⃣ Simmer for 30-40 minutes until tender.\n4️⃣ Add okra and butternut squash cook for 10 more minutes.\n5️⃣ Serve with funge or rice and enjoy!",
+      "seriesEpisode": 5
+    },
+    {
+      "id": "plate-18041764916068586",
+      "title": "Algerian Couscous",
+      "description": "Welcome to Episode 4 of our journey exploring national dishes from around the world! Today, we’re tasting Algerian Couscous, a comforting dish featuring fluffy steamed couscous, tender meat, and hearty vegetables simmered in aromatic spices. A true North African classic! 🌍✨",
+      "caption": "🍽️ Episode 4: Trying Every Country’s National Dish 🍽️\n🇩🇿🥘 Algerian Couscous 🥘🇩🇿\n\nWelcome to Episode 4 of our journey exploring national dishes from around the world! Today, we’re tasting Algerian Couscous, a comforting dish featuring fluffy steamed couscous, tender meat, and hearty vegetables simmered in aromatic spices. A true North African classic! 🌍✨\n\n📝 Ingredients:\n\t•\t2 cups couscous\n\t•\t1 lb lamb or chicken 🍖\n\t•\t2 tbsp olive oil\n\t•\t1 onion, 2 cloves garlic 🧄🧅\n\t•\t2 tomatoes 🍅\n\t•\tCarrots, zucchini, turnip 🥕\n\t•\t1 can chickpeas\n\t•\tCumin, paprika, cinnamon, turmeric 🌿\n\t•\t4 cups broth\n\n🧑‍🍳 Instructions:\n1️⃣ Steam couscous until fluffy.\n2️⃣ Sauté onion, garlic, and meat with spices.\n3️⃣ Add veggies, broth, and simmer until tender.\n4️⃣ Steam couscous again for extra fluffiness.\n5️⃣ Serve topped with stew and enjoy!\n\n🔥 Pro Tip: Pair it with harissa for a spicy kick! 🌶️\n\nWhat country should we try next? Comment below! 👇\n#nationaldish #couscous #algeria #algerianfood #algerian_food #algeriancouscous #northafricanfood #ComfortFood #worldfood",
+      "publishedDate": "2025-01-25",
+      "publishedLabel": "Jan 25, 2025 10:54 pm",
+      "countryCodes": [
+        "DZ"
+      ],
+      "cuisine": "Algeria",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18041764916068586.webp",
+          "thumbnail": "/images/world-plate/18041764916068586-small.webp",
+          "alt": "Algerian Couscous — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18018331232438000.webp",
+          "thumbnail": "/images/world-plate/18018331232438000-small.webp",
+          "alt": "Algerian Couscous — photograph 2"
+        }
+      ],
+      "ingredients": "•\t2 cups couscous\n\t•\t1 lb lamb or chicken 🍖\n\t•\t2 tbsp olive oil\n\t•\t1 onion, 2 cloves garlic 🧄🧅\n\t•\t2 tomatoes 🍅\n\t•\tCarrots, zucchini, turnip 🥕\n\t•\t1 can chickpeas\n\t•\tCumin, paprika, cinnamon, turmeric 🌿\n\t•\t4 cups broth",
+      "instructions": "1️⃣ Steam couscous until fluffy.\n2️⃣ Sauté onion, garlic, and meat with spices.\n3️⃣ Add veggies, broth, and simmer until tender.\n4️⃣ Steam couscous again for extra fluffiness.\n5️⃣ Serve topped with stew and enjoy!",
+      "seriesEpisode": 4
+    },
+    {
+      "id": "plate-18034391495435940",
+      "title": "Escudella",
+      "description": "Today, we’re diving into Escudella, Andorra’s hearty and traditional national dish! 🥘 This rich stew, often enjoyed during the winter months, is a comforting mix of meats, vegetables, and pasta or rice, making it the perfect meal to warm up with. Whether served for special occasions or a cozy night in, Escudella is all about bringing people together with its wholesome flavors.",
+      "caption": "🌍 Episode 3: Trying Every Country’s National Dish 🍽️\n🎉 Next stop: Andorra 🇦🇩\n\nToday, we’re diving into Escudella, Andorra’s hearty and traditional national dish! 🥘 This rich stew, often enjoyed during the winter months, is a comforting mix of meats, vegetables, and pasta or rice, making it the perfect meal to warm up with. Whether served for special occasions or a cozy night in, Escudella is all about bringing people together with its wholesome flavors.\n\n🤤🤤🤤🤤🤤🤤🤤🤤🤤/10\n\n🌟 Quick Recipe:\n1️⃣ Ingredients\n\t•\t1 lb beef (cut into chunks)\n\t•\t1 lb pork (ribs or sausage)\n\t•\t1 chicken breast\n\t•\t1 cup chickpeas (soaked overnight)\n\t•\t2 potatoes (diced)\n\t•\t2 carrots (sliced)\n\t•\t1 onion (chopped)\n\t•\t1 cup cabbage (shredded)\n\t•\t1/2 cup short pasta or rice\n\t•\t1 bay leaf\n\t•\tSalt and pepper to taste\n\n2️⃣ Instructions\n\t1.\tIn a large pot, simmer beef, pork, and chicken with water and bay leaf for about 1.5 hours. Skim off any foam.\n\t2.\tAdd chickpeas, potatoes, carrots, onion, and cabbage. Continue simmering for another 45 minutes.\n\t3.\tAdd pasta or rice and cook until tender.\n\t4.\tSeason with salt and pepper to taste. Serve hot and enjoy the comforting flavors of Andorra!\n\n💡 Pro Tip: Let the stew rest for a while before serving to allow the flavors to meld together perfectly.\n\n🌟 Fun Fact: Escudella is traditionally served in two parts—first the broth as a soup, followed by the meats and vegetables as a main dish.\n\n💬 What’s your favorite winter comfort food? Let us know in the comments!\n\n📲 Follow us for more delicious dishes from around the world!\n\n#Escudella #AndorranCuisine #tastetheworld #foodieadventure #NationalDishes #ComfortFood#andorra #stew #globalfood #andorra🇦🇩",
+      "publishedDate": "2025-01-20",
+      "publishedLabel": "Jan 20, 2025 5:26 pm",
+      "countryCodes": [
+        "AD"
+      ],
+      "cuisine": "Andorra",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18034391495435940.webp",
+          "thumbnail": "/images/world-plate/18034391495435940-small.webp",
+          "alt": "Escudella — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/17871376458270695.webp",
+          "thumbnail": "/images/world-plate/17871376458270695-small.webp",
+          "alt": "Escudella — photograph 2"
+        },
+        {
+          "src": "/images/world-plate/18043567832338862.webp",
+          "thumbnail": "/images/world-plate/18043567832338862-small.webp",
+          "alt": "Escudella — photograph 3"
+        }
+      ],
+      "ingredients": "•\t1 lb beef (cut into chunks)\n\t•\t1 lb pork (ribs or sausage)\n\t•\t1 chicken breast\n\t•\t1 cup chickpeas (soaked overnight)\n\t•\t2 potatoes (diced)\n\t•\t2 carrots (sliced)\n\t•\t1 onion (chopped)\n\t•\t1 cup cabbage (shredded)\n\t•\t1/2 cup short pasta or rice\n\t•\t1 bay leaf\n\t•\tSalt and pepper to taste",
+      "instructions": "1.\tIn a large pot, simmer beef, pork, and chicken with water and bay leaf for about 1.5 hours. Skim off any foam.\n\t2.\tAdd chickpeas, potatoes, carrots, onion, and cabbage. Continue simmering for another 45 minutes.\n\t3.\tAdd pasta or rice and cook until tender.\n\t4.\tSeason with salt and pepper to taste. Serve hot and enjoy the comforting flavors of Andorra!\n\n💡 Pro Tip: Let the stew rest for a while before serving to allow the flavors to meld together perfectly.\n\n🌟 Fun Fact: Escudella is traditionally served in two parts—first the broth as a soup, followed by the meats and vegetables as a main dish.\n\n💬 What’s your favorite winter comfort food? Let us know in the comments!\n\n📲 Follow us for more delicious dishes from around the world!",
+      "seriesEpisode": 3
+    },
+    {
+      "id": "plate-17973013598684712",
+      "title": "Jamaican Chicken Curry Recipe",
+      "description": "2️⃣ Sear the Chicken:\n\t•\tHeat oil in a pot. Brown the chicken pieces on all sides, then set aside.",
+      "caption": "🌴🍛 Jamaican Chicken Curry Recipe 🍛🌴\nTransport yourself to the Caribbean with this flavorful Jamaican-style chicken curry! A spicy, hearty dish that’s perfect for any occasion. 🌶️✨\n\n📝 Ingredients:\n\t•\t2 lbs chicken (bone-in or boneless, chopped) 🐓\n\t•\t2 tbsp Jamaican curry powder\n\t•\t1 tsp allspice\n\t•\t2 sprigs of thyme 🌿\n\t•\t1 Scotch bonnet pepper (or 1 tsp hot pepper sauce) 🌶️\n\t•\t1 onion, diced 🧅\n\t•\t3 garlic cloves, minced 🧄\n\t•\t1-inch ginger, grated\n\t•\t2 potatoes, diced 🥔\n\t•\t1 carrot, sliced 🥕\n\t•\t1 cup coconut milk 🥥\n\t•\t1 ½ cups chicken broth\n\t•\tSalt & black pepper to taste\n\t•\t2 tbsp vegetable oil\n\n🧑‍🍳 Instructions:\n1️⃣ Season the Chicken:\n\t•\tMix chicken with curry powder, allspice, thyme, and salt. Let it marinate for 30 minutes.\n\n2️⃣ Sear the Chicken:\n\t•\tHeat oil in a pot. Brown the chicken pieces on all sides, then set aside.\n\n3️⃣ Build the Base:\n\t•\tIn the same pot, sauté onion, garlic, and ginger until fragrant.\n\n4️⃣ Simmer the Curry:\n\t•\tReturn chicken to the pot. Add potatoes, carrots, Scotch bonnet (whole for mild, chopped for spicy), coconut milk, and chicken broth.\n\n5️⃣ Cook Until Tender:\n\t•\tCover and let simmer for 30-40 minutes, stirring occasionally. Adjust seasoning if needed.\n\n6️⃣ Serve:\n\t•\tGarnish with fresh thyme and serve over steamed rice or with roti. Enjoy!\n\n🔥 Pro Tip: Let the Scotch bonnet pepper infuse whole for subtle heat or chop it up for a fiery kick!\n\n🌟 Tag us when you try this recipe!\n#jamaicancuisine #CaribbeanEats #HomeCooking #islandflavor #spicyfood #caribbeanfood #jamaicanfood #curry #globalfood #jamaica",
+      "publishedDate": "2025-01-17",
+      "publishedLabel": "Jan 17, 2025 12:24 pm",
+      "countryCodes": [
+        "JM"
+      ],
+      "cuisine": "Jamaica",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17973013598684712.webp",
+          "thumbnail": "/images/world-plate/17973013598684712-small.webp",
+          "alt": "Jamaican Chicken Curry Recipe — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18069132085693407.webp",
+          "thumbnail": "/images/world-plate/18069132085693407-small.webp",
+          "alt": "Jamaican Chicken Curry Recipe — photograph 2"
+        }
+      ],
+      "ingredients": "•\t2 lbs chicken (bone-in or boneless, chopped) 🐓\n\t•\t2 tbsp Jamaican curry powder\n\t•\t1 tsp allspice\n\t•\t2 sprigs of thyme 🌿\n\t•\t1 Scotch bonnet pepper (or 1 tsp hot pepper sauce) 🌶️\n\t•\t1 onion, diced 🧅\n\t•\t3 garlic cloves, minced 🧄\n\t•\t1-inch ginger, grated\n\t•\t2 potatoes, diced 🥔\n\t•\t1 carrot, sliced 🥕\n\t•\t1 cup coconut milk 🥥\n\t•\t1 ½ cups chicken broth\n\t•\tSalt & black pepper to taste\n\t•\t2 tbsp vegetable oil",
+      "instructions": "1️⃣ Season the Chicken:\n\t•\tMix chicken with curry powder, allspice, thyme, and salt. Let it marinate for 30 minutes.\n\n2️⃣ Sear the Chicken:\n\t•\tHeat oil in a pot. Brown the chicken pieces on all sides, then set aside.\n\n3️⃣ Build the Base:\n\t•\tIn the same pot, sauté onion, garlic, and ginger until fragrant.\n\n4️⃣ Simmer the Curry:\n\t•\tReturn chicken to the pot. Add potatoes, carrots, Scotch bonnet (whole for mild, chopped for spicy), coconut milk, and chicken broth.\n\n5️⃣ Cook Until Tender:\n\t•\tCover and let simmer for 30-40 minutes, stirring occasionally. Adjust seasoning if needed.\n\n6️⃣ Serve:\n\t•\tGarnish with fresh thyme and serve over steamed rice or with roti. Enjoy!"
+    },
+    {
+      "id": "plate-17896574961136070",
+      "title": "Tave Kosi",
+      "description": "Today, we’re exploring the comforting flavors of Tave Kosi, Albania’s beloved national dish! 🥘 This rich and tangy baked lamb and yogurt casserole is the ultimate blend of simplicity and tradition. With tender, seasoned lamb and creamy, custard-like yogurt, this dish is both hearty and soul-soothing.\n🤤🤤🤤🤤🤤🤤🤤🤤🤤/10",
+      "caption": "🌍 Episode 2: Trying Every Country’s National Dish 🍽️\n🎉 Next stop: Albania 🇦🇱\n\nToday, we’re exploring the comforting flavors of Tave Kosi, Albania’s beloved national dish! 🥘 This rich and tangy baked lamb and yogurt casserole is the ultimate blend of simplicity and tradition. With tender, seasoned lamb and creamy, custard-like yogurt, this dish is both hearty and soul-soothing.\n🤤🤤🤤🤤🤤🤤🤤🤤🤤/10\n\n🌟 Quick Recipe:\n1️⃣ Ingredients\n\t•\t1 lb lamb (or beef)\n\t•\t2 cups plain yogurt\n\t•\t2 tbsp flour\n\t•\t2 eggs\n\t•\t1 clove garlic (minced)\n\t•\t1 tbsp butter\n\t•\t1 tsp oregano\n\t•\tSalt and pepper to taste\n\n2️⃣ Instructions\n\t1.\tSeason and sear the lamb in a hot skillet until browned. Transfer to a baking dish.\n\t2.\tIn the same skillet, melt butter and whisk in flour. Gradually add yogurt and stir until smooth.\n\t3.\tRemove from heat and mix in eggs, garlic, oregano, salt, and pepper.\n\t4.\tPour the yogurt mixture over the lamb.\n\t5.\tBake at 350°F (175°C) for 40–45 minutes or until golden and bubbly.\n\n💡 Pro Tip: Pair it with a side of crusty bread or a fresh salad to round out the meal!\n\n🌟 Fun Fact: “Tave Kosi” means “Casserole with Yogurt” and is often served during family gatherings and special occasions in Albania. Its tangy yogurt flavor makes it truly unique among Mediterranean dishes.\n\n💬 Have you tried Tave Kosi? What’s your go-to comfort food? Let us know in the comments!\n\n📲 Follow us for more global flavors coming soon!\n\n#tavekosi #albaniafood #tasteintravel #foodieadventures #nationaldish #globalfood #albania #albanianfood",
+      "publishedDate": "2025-01-15",
+      "publishedLabel": "Jan 15, 2025 6:03 pm",
+      "countryCodes": [
+        "AL"
+      ],
+      "cuisine": "Albania",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17896574961136070.webp",
+          "thumbnail": "/images/world-plate/17896574961136070-small.webp",
+          "alt": "Tave Kosi — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18000939080720705.webp",
+          "thumbnail": "/images/world-plate/18000939080720705-small.webp",
+          "alt": "Tave Kosi — photograph 2"
+        }
+      ],
+      "ingredients": "•\t1 lb lamb (or beef)\n\t•\t2 cups plain yogurt\n\t•\t2 tbsp flour\n\t•\t2 eggs\n\t•\t1 clove garlic (minced)\n\t•\t1 tbsp butter\n\t•\t1 tsp oregano\n\t•\tSalt and pepper to taste",
+      "instructions": "1.\tSeason and sear the lamb in a hot skillet until browned. Transfer to a baking dish.\n\t2.\tIn the same skillet, melt butter and whisk in flour. Gradually add yogurt and stir until smooth.\n\t3.\tRemove from heat and mix in eggs, garlic, oregano, salt, and pepper.\n\t4.\tPour the yogurt mixture over the lamb.\n\t5.\tBake at 350°F (175°C) for 40–45 minutes or until golden and bubbly.\n\n💡 Pro Tip: Pair it with a side of crusty bread or a fresh salad to round out the meal!\n\n🌟 Fun Fact: “Tave Kosi” means “Casserole with Yogurt” and is often served during family gatherings and special occasions in Albania. Its tangy yogurt flavor makes it truly unique among Mediterranean dishes.\n\n💬 Have you tried Tave Kosi? What’s your go-to comfort food? Let us know in the comments!\n\n📲 Follow us for more global flavors coming soon!",
+      "seriesEpisode": 2
+    },
+    {
+      "id": "plate-18161193358329231",
+      "title": "Kabuli Pulao",
+      "description": "Today, we’re making Kabuli Pulao, the national dish of Afghanistan! 🥘✨ This iconic dish combines fragrant basmati rice, tender meat, and sweet-and-savory toppings that create a perfect harmony of flavors.",
+      "caption": "🌍 SERIES PREMIERE: Trying Every Country’s National Dish 🍽️\n🎉 First stop: Afghanistan 🇦🇫\n\nToday, we’re making Kabuli Pulao, the national dish of Afghanistan! 🥘✨ This iconic dish combines fragrant basmati rice, tender meat, and sweet-and-savory toppings that create a perfect harmony of flavors.\n\n🤤🤤🤤🤤🤤🤤🤤🤤/10\n\n🌟 Quick Recipe:\n1️⃣ Ingredients\n\t•\t2 cups basmati rice\n\t•\t1 lb lamb or chicken\n\t•\t1 large onion (sliced)\n\t•\t2 carrots (julienned)\n\t•\t1/2 cup raisins\n\t•\t1/4 cup almonds (optional)\n\t•\t1 tsp ground cardamom\n\t•\t1 tsp cinnamon\n\t•\t1/2 tsp cumin\n\t•\t2 cups stock (chicken or lamb)\n\t•\tSalt and pepper to taste\n\n2️⃣ Instructions\n\t1.\tSauté the onion until golden, then add your meat. Cook until browned.\n\t2.\tAdd cardamom, cinnamon, and cumin, and pour in the stock. Simmer until the meat is tender.\n\t3.\tCook the basmati rice in the flavorful broth until done.\n\t4.\tIn a separate pan, caramelize carrots, raisins, and almonds in a little oil or butter.\n\t5.\tLayer the rice, meat, and toppings in a serving dish. Let it rest for a few minutes before serving.\n\n🌟 Fun Fact: Kabuli Pulao is a dish served at Afghan celebrations and is a symbol of hospitality and joy.\n\n💬 Have you tried Kabuli Pulao before? What dish should we try next? Drop your suggestions below!\n\n📲 Follow us for more global flavors coming soon!\n\n#KabuliPulao #AfghanCuisine #tasteintravel #foodielife #NationalDishes #afghanfood #pulao #afghanculture",
+      "publishedDate": "2025-01-13",
+      "publishedLabel": "Jan 13, 2025 9:54 am",
+      "countryCodes": [
+        "AF"
+      ],
+      "cuisine": "Afghanistan",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18161193358329231.webp",
+          "thumbnail": "/images/world-plate/18161193358329231-small.webp",
+          "alt": "Kabuli Pulao — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18015799085482214.webp",
+          "thumbnail": "/images/world-plate/18015799085482214-small.webp",
+          "alt": "Kabuli Pulao — photograph 2"
+        }
+      ],
+      "ingredients": "•\t2 cups basmati rice\n\t•\t1 lb lamb or chicken\n\t•\t1 large onion (sliced)\n\t•\t2 carrots (julienned)\n\t•\t1/2 cup raisins\n\t•\t1/4 cup almonds (optional)\n\t•\t1 tsp ground cardamom\n\t•\t1 tsp cinnamon\n\t•\t1/2 tsp cumin\n\t•\t2 cups stock (chicken or lamb)\n\t•\tSalt and pepper to taste",
+      "instructions": "1.\tSauté the onion until golden, then add your meat. Cook until browned.\n\t2.\tAdd cardamom, cinnamon, and cumin, and pour in the stock. Simmer until the meat is tender.\n\t3.\tCook the basmati rice in the flavorful broth until done.\n\t4.\tIn a separate pan, caramelize carrots, raisins, and almonds in a little oil or butter.\n\t5.\tLayer the rice, meat, and toppings in a serving dish. Let it rest for a few minutes before serving.\n\n🌟 Fun Fact: Kabuli Pulao is a dish served at Afghan celebrations and is a symbol of hospitality and joy.\n\n💬 Have you tried Kabuli Pulao before? What dish should we try next? Drop your suggestions below!\n\n📲 Follow us for more global flavors coming soon!",
+      "seriesEpisode": 1
+    },
+    {
+      "id": "plate-18376716841116104",
+      "title": "Mushroom, Pepper & Onion Tacos",
+      "description": "These tacos are proof that veggies can be the main event. 🌱 Tag your plant-based taco crew!",
+      "caption": "“🌮✨ Who says veggie tacos can’t steal the show? These Mushroom, Pepper, and Onion Tacos are loaded with smoky, savory goodness and perfect for any taco night! 🫑🍄🧅\n\nQuick Recipe:\n1️⃣ Sauté sliced mushrooms, bell peppers, and onions in olive oil.\n2️⃣ Season with cumin, smoked paprika, chili powder, garlic powder, salt, and a dash of lime juice.\n3️⃣ Toast your tortillas and pile on the veggies.\n4️⃣ Top with avocado, cilantro, and your favorite salsa! 🥑🌿🔥\n\nThese tacos are proof that veggies can be the main event. 🌱 Tag your plant-based taco crew!\n\n#VeggieTacos #MeatlessMonday #Tacos #vegetarian #mexicanfood #vegan #veganfood #HealthyEats #texmex #VegetarianRecipes #mexicanfoodporn #dinnerinspo #Foodie #mushrooms #veggiefood”",
+      "publishedDate": "2025-01-12",
+      "publishedLabel": "Jan 12, 2025 9:04 am",
+      "countryCodes": [
+        "MX"
+      ],
+      "cuisine": "Mexico",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18376716841116104.webp",
+          "thumbnail": "/images/world-plate/18376716841116104-small.webp",
+          "alt": "Mushroom, Pepper & Onion Tacos — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18035475314435749.webp",
+          "thumbnail": "/images/world-plate/18035475314435749-small.webp",
+          "alt": "Mushroom, Pepper & Onion Tacos — photograph 2"
+        },
+        {
+          "src": "/images/world-plate/17895000669111683.webp",
+          "thumbnail": "/images/world-plate/17895000669111683-small.webp",
+          "alt": "Mushroom, Pepper & Onion Tacos — photograph 3"
+        }
+      ]
+    },
+    {
+      "id": "plate-18039132131366768",
+      "title": "Chicken Al Pastor",
+      "description": "2️⃣ Coat 1.5 lbs of chicken thighs and marinate for 2 hours (or overnight!).\n3️⃣ Grill or pan-sear until charred and juicy.\n4️⃣ Slice, serve, and top with fresh cilantro, onions, and a squeeze of lime! 🌿🍋",
+      "caption": "“🌮🔥 Craving bold flavors? Try this Chicken Al Pastor with a tropical twist – we’re using pineapple for that sweet tangy kick! 🍍 Perfect for tacos, bowls, or straight from the grill.\n\nQuick Recipe:\n1️⃣ Blend a marinade with:\n\t•\t1 cup diced pineapple 🍍\n\t•\t3 chipotle peppers in adobo 🌶️\n\t•\t3 garlic cloves 🧄\n\t•\t1/4 cup apple cider vinegar\n\t•\t2 tbsp achiote paste\n\t•\t1 tbsp cumin & smoked paprika\n\t•\tSalt & pepper to taste\n\n2️⃣ Coat 1.5 lbs of chicken thighs and marinate for 2 hours (or overnight!).\n3️⃣ Grill or pan-sear until charred and juicy.\n4️⃣ Slice, serve, and top with fresh cilantro, onions, and a squeeze of lime! 🌿🍋\n\nTag us if you try it!\n\n#AlPastor #TacoTuesday #Pineapple#MexicanFood #chickenrecipes #Foodie #easyrecipes  #Taco #FlavorExplosion #FoodInspo #HomeChefLife #DinnerIdeas #homemade #foodiegram #QuickMeals”",
+      "publishedDate": "2025-01-05",
+      "publishedLabel": "Jan 05, 2025 2:22 pm",
+      "countryCodes": [
+        "MX"
+      ],
+      "cuisine": "Mexico",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18039132131366768.webp",
+          "thumbnail": "/images/world-plate/18039132131366768-small.webp",
+          "alt": "Chicken Al Pastor — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18148537435360006.webp",
+          "thumbnail": "/images/world-plate/18148537435360006-small.webp",
+          "alt": "Chicken Al Pastor — photograph 2"
+        }
+      ]
+    },
+    {
+      "id": "plate-18336405328154205",
+      "title": "Ground Beef Bulgogi",
+      "description": "",
+      "caption": "“Ground Beef Bulgogi: a quick, savory, and satisfying meal that’s perfect for any night! 🍖🍚\n\nRecipe:\n\t•\t1 lb ground beef\n\t•\t1/4 cup soy sauce\n\t•\t2 tbsp brown sugar\n\t•\t2 tsp sesame oil\n\t•\t3 cloves garlic (minced)\n\t•\t1 tsp grated ginger\n\t•\t1/2 tsp red pepper flakes (optional)\n\t•\t1 small onion (finely chopped)\n\t•\t2 green onions (sliced)\n\t•\t1 tbsp sesame seeds\n\t•\tCooked rice, for serving\n\nInstructions:\n\t1.\tIn a bowl, mix soy sauce, brown sugar, sesame oil, garlic, ginger, and red pepper flakes.\n\t2.\tHeat a pan over medium-high heat, cook ground beef until browned. Drain excess fat.\n\t3.\tAdd the sauce mixture and onion to the pan with the beef. Cook for 5 minutes, stirring frequently.\n\t4.\tSprinkle with green onions and sesame seeds.\n\t5.\tServe hot over rice and enjoy!\n\n#Bulgogi #KoreanFood #QuickDinner #EasyRecipe #SavoryEats #ComfortFood #Homemade #asianfood #RiceBowls #BeefRecipe #dinnerideas #FoodLovers #SimpleCooking #Flavor #korean",
+      "publishedDate": "2025-01-03",
+      "publishedLabel": "Jan 03, 2025 4:53 pm",
+      "countryCodes": [
+        "KR"
+      ],
+      "cuisine": "South Korea",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18336405328154205.webp",
+          "thumbnail": "/images/world-plate/18336405328154205-small.webp",
+          "alt": "Ground Beef Bulgogi — photograph 1"
+        }
+      ],
+      "instructions": "1.\tIn a bowl, mix soy sauce, brown sugar, sesame oil, garlic, ginger, and red pepper flakes.\n\t2.\tHeat a pan over medium-high heat, cook ground beef until browned. Drain excess fat.\n\t3.\tAdd the sauce mixture and onion to the pan with the beef. Cook for 5 minutes, stirring frequently.\n\t4.\tSprinkle with green onions and sesame seeds.\n\t5.\tServe hot over rice and enjoy!"
+    },
+    {
+      "id": "plate-18046768087959161",
+      "title": "Indian Fish Curry",
+      "description": "",
+      "caption": "“Indian Fish Curry: a perfect blend of spices and flavors for a hearty meal! 🐟🍛\n\nRecipe:\n\t•\t1 lb fish fillets (cut into pieces)\n\t•\t2 tbsp oil\n\t•\t1 onion (finely chopped)\n\t•\t2 tomatoes (pureed)\n\t•\t1 tsp ginger-garlic paste\n\t•\t1 tsp turmeric powder\n\t•\t1 tsp red chili powder\n\t•\t2 tsp coriander powder\n\t•\t1 tsp garam masala\n\t•\t1/2 cup coconut milk\n\t•\t1/2 tsp mustard seeds\n\t•\tA few curry leaves\n\t•\tSalt to taste\n\t•\tFresh cilantro for garnish\n\nInstructions:\n\t1.\tHeat oil in a pan and sauté mustard seeds and curry leaves until they splutter.\n\t2.\tAdd onions and cook until golden brown.\n\t3.\tStir in ginger-garlic paste, cook for 1 minute.\n\t4.\tAdd tomato puree, turmeric, chili powder, and coriander powder. Cook until the oil separates.\n\t5.\tPour in coconut milk, mix well, and bring to a simmer.\n\t6.\tGently add fish pieces, cover, and cook for 7-10 minutes until the fish is tender.\n\t7.\tSprinkle garam masala, garnish with cilantro, and serve hot with rice or naan.\n\n#indianfood #fishcurry #SpicyEats #seafoodlover #HomemadeMeals #ComfortFood #Curry #DinnerIdeas #foodporn #HealthyCooking #QuickMeals #Foodie #foodphotography #seafood",
+      "publishedDate": "2024-12-30",
+      "publishedLabel": "Dec 30, 2024 2:07 pm",
+      "countryCodes": [
+        "IN"
+      ],
+      "cuisine": "India",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18046768087959161.webp",
+          "thumbnail": "/images/world-plate/18046768087959161-small.webp",
+          "alt": "Indian Fish Curry — photograph 1"
+        }
+      ],
+      "instructions": "1.\tHeat oil in a pan and sauté mustard seeds and curry leaves until they splutter.\n\t2.\tAdd onions and cook until golden brown.\n\t3.\tStir in ginger-garlic paste, cook for 1 minute.\n\t4.\tAdd tomato puree, turmeric, chili powder, and coriander powder. Cook until the oil separates.\n\t5.\tPour in coconut milk, mix well, and bring to a simmer.\n\t6.\tGently add fish pieces, cover, and cook for 7-10 minutes until the fish is tender.\n\t7.\tSprinkle garam masala, garnish with cilantro, and serve hot with rice or naan."
+    },
+    {
+      "id": "plate-18026964824290129",
+      "title": "Chicken Tikka Masala",
+      "description": "",
+      "caption": "“Chicken Tikka Masala: rich, creamy, and full of bold flavors! 🥘🍗\n\nRecipe:\n\t•\t1 lb chicken (boneless, cubed)\n\t•\t1 cup plain yogurt\n\t•\t2 tbsp garam masala\n\t•\t1 tsp turmeric\n\t•\t1 tsp chili powder\n\t•\t1 tbsp ginger (grated)\n\t•\t3 garlic cloves (minced)\n\t•\t2 tbsp oil\n\t•\t1 onion (chopped)\n\t•\t1 cup tomato puree\n\t•\t1 cup heavy cream\n\t•\tSalt to taste\n\nInstructions:\n\t1.\tMarinate chicken with yogurt, garam masala, turmeric, chili powder, ginger, and garlic for 1-2 hours.\n\t2.\tHeat oil in a pan, cook marinated chicken until slightly charred, then set aside.\n\t3.\tIn the same pan, sauté onions until golden, then add tomato puree. Cook for 5 minutes.\n\t4.\tStir in heavy cream, salt, and simmer until thickened.\n\t5.\tAdd chicken back to the pan, cook for another 5-7 minutes.\n\t6.\tServe hot with rice or naan.\n\n#ChickenTikkaMasala #IndianCuisine #ComfortFood #HomemadeMeals #EasyDinner#FoodLovers #ChickenRecipe #SpicyFood #DinnerIdeas #FoodieLife #CurryLovers #EasyCooking",
+      "publishedDate": "2024-12-29",
+      "publishedLabel": "Dec 29, 2024 4:34 pm",
+      "countryCodes": [
+        "IN"
+      ],
+      "cuisine": "India",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18026964824290129.webp",
+          "thumbnail": "/images/world-plate/18026964824290129-small.webp",
+          "alt": "Chicken Tikka Masala — photograph 1"
+        }
+      ],
+      "instructions": "1.\tMarinate chicken with yogurt, garam masala, turmeric, chili powder, ginger, and garlic for 1-2 hours.\n\t2.\tHeat oil in a pan, cook marinated chicken until slightly charred, then set aside.\n\t3.\tIn the same pan, sauté onions until golden, then add tomato puree. Cook for 5 minutes.\n\t4.\tStir in heavy cream, salt, and simmer until thickened.\n\t5.\tAdd chicken back to the pan, cook for another 5-7 minutes.\n\t6.\tServe hot with rice or naan."
+    },
+    {
+      "id": "plate-17993687579591621",
+      "title": "Shrimp Fried Rice",
+      "description": "",
+      "caption": "“Shrimp fried rice: simple, delicious, and full of flavor! 🍤🍚\n\nRecipe:\n\t•\t2 cups cooked rice (preferably day-old)\n\t•\t1/2 lb shrimp (peeled and deveined)\n\t•\t2 eggs (lightly beaten)\n\t•\t1/2 cup frozen peas and carrots\n\t•\t3 tbsp soy sauce\n\t•\t1 tbsp sesame oil\n\t•\t2 cloves garlic (minced)\n\t•\t1/4 cup chopped green onions\n\t•\tSalt and pepper to taste\n\nInstructions:\n\t1.\tHeat sesame oil in a pan over medium heat.\n\t2.\tCook shrimp until pink, then remove and set aside.\n\t3.\tAdd garlic, peas, and carrots to the pan; sauté for 2-3 minutes.\n\t4.\tPush veggies to the side, scramble the eggs, then mix them in.\n\t5.\tAdd rice, soy sauce, and shrimp back to the pan; stir well.\n\t6.\tCook for 5 minutes, top with green onions, and serve!\n\n#FriedRice #EasyRecipe #Homemade #QuickDinner #AsianCooking #RiceLovers #Shrimp #HomeCooking #globalfood",
+      "publishedDate": "2024-12-26",
+      "publishedLabel": "Dec 26, 2024 8:17 pm",
+      "countryCodes": [],
+      "cuisine": "Personal / regional cooking",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17993687579591621.webp",
+          "thumbnail": "/images/world-plate/17993687579591621-small.webp",
+          "alt": "Shrimp Fried Rice — photograph 1"
+        }
+      ],
+      "instructions": "1.\tHeat sesame oil in a pan over medium heat.\n\t2.\tCook shrimp until pink, then remove and set aside.\n\t3.\tAdd garlic, peas, and carrots to the pan; sauté for 2-3 minutes.\n\t4.\tPush veggies to the side, scramble the eggs, then mix them in.\n\t5.\tAdd rice, soy sauce, and shrimp back to the pan; stir well.\n\t6.\tCook for 5 minutes, top with green onions, and serve!"
+    },
+    {
+      "id": "plate-17875675593144103",
+      "title": "Paella: A Taste of Spain at Home",
+      "description": "🍽️ Paella: A Taste of Spain at Home 🇪🇸\nBring the vibrant flavors of Spain to your table with this classic paella recipe! Packed with saffron-infused rice, fresh seafood, and savory spices, it’s a dish that will transport your taste buds. 🌞",
+      "caption": "Post:\n\n🍽️ Paella: A Taste of Spain at Home 🇪🇸\nBring the vibrant flavors of Spain to your table with this classic paella recipe! Packed with saffron-infused rice, fresh seafood, and savory spices, it’s a dish that will transport your taste buds. 🌞\n\nIngredients:\n\t•\t2 tbsp olive oil\n\t•\t1 onion, finely chopped\n\t•\t3 garlic cloves, minced\n\t•\t1 red bell pepper, diced\n\t•\t2 cups short-grain rice (e.g., Arborio)\n\t•\t1/2 tsp saffron threads (soaked in 2 tbsp warm water)\n\t•\t4 cups chicken or seafood stock\n\t•\t1/2 lb shrimp, peeled and deveined\n\t•\t1/2 lb mussels, cleaned\n\t•\t1/2 cup peas\n\t•\t1 tsp smoked paprika\n\t•\tSalt and pepper to taste\n\t•\tLemon wedges, for garnish\n\t•\tFresh parsley, chopped (optional)\n\nInstructions:\n\t1.\tHeat olive oil in a large, shallow pan over medium heat.\n\t2.\tSauté onion, garlic, and bell pepper until softened.\n\t3.\tStir in rice and smoked paprika, coating the grains in the oil.\n\t4.\tAdd stock and saffron (with soaking water). Stir gently, then let simmer uncovered for 15 minutes.\n\t5.\tAdd shrimp, mussels, and peas. Cover and cook until the seafood is cooked and the mussels open (discard any that don’t).\n\t6.\tSeason with salt and pepper. Garnish with parsley and lemon wedges. Serve immediately!\n\n🌟 Ready to wow your guests with this beautiful dish? Try it out and let me know how it turns out!\n\nHashtags:\n#Paella\n#SpanishFood\n#SeafoodLovers\n#EasyRecipes\n#HomeCooking\n#DeliciousEats\n#OnePanMeal\n#DinnerIdeas\n#FoodieFavorites\n#WeekendCooking",
+      "publishedDate": "2024-12-24",
+      "publishedLabel": "Dec 24, 2024 10:01 am",
+      "countryCodes": [
+        "ES"
+      ],
+      "cuisine": "Spain",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17875675593144103.webp",
+          "thumbnail": "/images/world-plate/17875675593144103-small.webp",
+          "alt": "Paella: A Taste of Spain at Home — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/17926390563005913.webp",
+          "thumbnail": "/images/world-plate/17926390563005913-small.webp",
+          "alt": "Paella: A Taste of Spain at Home — photograph 2"
+        },
+        {
+          "src": "/images/world-plate/17953555625857648.webp",
+          "thumbnail": "/images/world-plate/17953555625857648-small.webp",
+          "alt": "Paella: A Taste of Spain at Home — photograph 3"
+        }
+      ],
+      "ingredients": "•\t2 tbsp olive oil\n\t•\t1 onion, finely chopped\n\t•\t3 garlic cloves, minced\n\t•\t1 red bell pepper, diced\n\t•\t2 cups short-grain rice (e.g., Arborio)\n\t•\t1/2 tsp saffron threads (soaked in 2 tbsp warm water)\n\t•\t4 cups chicken or seafood stock\n\t•\t1/2 lb shrimp, peeled and deveined\n\t•\t1/2 lb mussels, cleaned\n\t•\t1/2 cup peas\n\t•\t1 tsp smoked paprika\n\t•\tSalt and pepper to taste\n\t•\tLemon wedges, for garnish\n\t•\tFresh parsley, chopped (optional)",
+      "instructions": "1.\tHeat olive oil in a large, shallow pan over medium heat.\n\t2.\tSauté onion, garlic, and bell pepper until softened.\n\t3.\tStir in rice and smoked paprika, coating the grains in the oil.\n\t4.\tAdd stock and saffron (with soaking water). Stir gently, then let simmer uncovered for 15 minutes.\n\t5.\tAdd shrimp, mussels, and peas. Cover and cook until the seafood is cooked and the mussels open (discard any that don’t).\n\t6.\tSeason with salt and pepper. Garnish with parsley and lemon wedges. Serve immediately!\n\n🌟 Ready to wow your guests with this beautiful dish? Try it out and let me know how it turns out!\n\nHashtags:"
+    },
+    {
+      "id": "plate-17948853608877445",
+      "title": "Beef Rendang",
+      "description": "Craving something rich, aromatic, and absolutely unforgettable? Beef Rendang is a slow-cooked, deeply spiced Indonesian dish that’s pure comfort in every bite. 🥘 Here’s how you can bring this traditional favorite to your table:",
+      "caption": "Beef Rendang: A Taste of Indonesia 🇮🇩\n\nCraving something rich, aromatic, and absolutely unforgettable? Beef Rendang is a slow-cooked, deeply spiced Indonesian dish that’s pure comfort in every bite. 🥘 Here’s how you can bring this traditional favorite to your table:\n\n🌶️ Beef Rendang Recipe\n\nIngredients:\n\t•\t2 lbs beef chuck or stew meat, cut into chunks\n\t•\t2 cups coconut milk\n\t•\t1 cup water\n\t•\t3 tbsp cooking oil\n\t•\t1 stalk lemongrass, smashed\n\t•\t5 kaffir lime leaves (or bay leaves)\n\t•\t1 cinnamon stick\n\t•\t1 tbsp tamarind paste (or 1 tbsp lime juice)\n\t•\t2 tsp sugar\n\t•\tSalt to taste\n\nSpice Paste:\n\t•\t4 shallots\n\t•\t4 garlic cloves\n\t•\t3 red chilies (or 1 tsp chili powder for less heat)\n\t•\t1-inch piece of ginger\n\t•\t1-inch piece of galangal (optional, but authentic!)\n\t•\t2 tsp ground turmeric\n\t•\t2 tsp ground coriander\n\nInstructions:\n\t1.\tMake the Spice Paste: Blend all the spice paste ingredients until smooth.\n\t2.\tCook the Beef: Heat oil in a large pot. Sauté the spice paste until fragrant. Add beef, lemongrass, lime leaves, and cinnamon stick. Stir to coat the beef with spices.\n\t3.\tSimmer: Add coconut milk, water, tamarind paste, sugar, and salt. Bring to a boil, then reduce to a simmer. Cover and cook for 2 hours, stirring occasionally.\n\t4.\tReduce: Uncover and cook on low heat for another hour, allowing the liquid to thicken and coat the beef. Stir frequently to prevent burning.\n\t5.\tServe: Pair with steamed rice and enjoy the rich, melt-in-your-mouth flavors!\n\n✨ Cooking tip: Rendang is even better the next day as the flavors deepen!\n\nLet me know if you give this a try—your kitchen will smell like magic! 🌟\n\n#BeefRendang #IndonesianCuisine #SlowCookedDelights #FoodieAdventures #FlavorExplosion #SpicedPerfection #ComfortFood #RecipeShare #WorldFlavors",
+      "publishedDate": "2024-12-22",
+      "publishedLabel": "Dec 22, 2024 2:21 pm",
+      "countryCodes": [
+        "ID"
+      ],
+      "cuisine": "Indonesia",
+      "associationEvidence": "Explicit country flag, country/cuisine name or hashtag in the published caption.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17948853608877445.webp",
+          "thumbnail": "/images/world-plate/17948853608877445-small.webp",
+          "alt": "Beef Rendang — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18323601178086285.webp",
+          "thumbnail": "/images/world-plate/18323601178086285-small.webp",
+          "alt": "Beef Rendang — photograph 2"
+        }
+      ],
+      "ingredients": "•\t2 lbs beef chuck or stew meat, cut into chunks\n\t•\t2 cups coconut milk\n\t•\t1 cup water\n\t•\t3 tbsp cooking oil\n\t•\t1 stalk lemongrass, smashed\n\t•\t5 kaffir lime leaves (or bay leaves)\n\t•\t1 cinnamon stick\n\t•\t1 tbsp tamarind paste (or 1 tbsp lime juice)\n\t•\t2 tsp sugar\n\t•\tSalt to taste\n\nSpice Paste:\n\t•\t4 shallots\n\t•\t4 garlic cloves\n\t•\t3 red chilies (or 1 tsp chili powder for less heat)\n\t•\t1-inch piece of ginger\n\t•\t1-inch piece of galangal (optional, but authentic!)\n\t•\t2 tsp ground turmeric\n\t•\t2 tsp ground coriander",
+      "instructions": "1.\tMake the Spice Paste: Blend all the spice paste ingredients until smooth.\n\t2.\tCook the Beef: Heat oil in a large pot. Sauté the spice paste until fragrant. Add beef, lemongrass, lime leaves, and cinnamon stick. Stir to coat the beef with spices.\n\t3.\tSimmer: Add coconut milk, water, tamarind paste, sugar, and salt. Bring to a boil, then reduce to a simmer. Cover and cook for 2 hours, stirring occasionally.\n\t4.\tReduce: Uncover and cook on low heat for another hour, allowing the liquid to thicken and coat the beef. Stir frequently to prevent burning.\n\t5.\tServe: Pair with steamed rice and enjoy the rich, melt-in-your-mouth flavors!\n\n✨ Cooking tip: Rendang is even better the next day as the flavors deepen!\n\nLet me know if you give this a try—your kitchen will smell like magic! 🌟"
+    },
+    {
+      "id": "plate-18090819070512931",
+      "title": "Garlic Chili Lime Shrimp Tacos",
+      "description": "Super quick, fresh, and full of flavor!🌶️🧄🍋 #TacoTuesday #Tacos #FoodieLife #TacoLovers #SpicyEats #HomemadeDeliciousness #FreshFlavors #DinnerInspo #FlavorExplosion",
+      "caption": "“Zesty, spicy, and irresistibly fresh! 🌮 Made my signature garlic chili lime tacos tonight, and they’re a flavor explosion! Who’s ready for taco night done right? ”Quick Garlic Chili Lime Shrimp Tacos Recipe (10 Minutes)\n\nIngredients:\n\t•\t1 lb shrimp (peeled and deveined)\n\t•\t2 fresh limes (juice and zest)\n\t•\t3 cloves garlic, minced\n\t•\t1 fresh chili, finely chopped (or 1 tsp chili flakes)\n\t•\t1 tsp paprika\n\t•\tSalt and pepper to taste\n\t•\t2 tbsp olive oil\n\t•\t6-8 small tortillas\n\t•\t1 cup shredded cheddar cheese\n\t•\t1/4 cup chopped white or green onion\n\nInstructions:\n\t1.\tPrep the Shrimp:\nIn a bowl, combine shrimp, lime zest, lime juice, garlic, chili, paprika, salt, and pepper. Toss to coat evenly.\n\t2.\tCook the Shrimp:\nHeat olive oil in a skillet over medium heat. Add the shrimp and cook for 2-3 minutes per side, until pink and fully cooked.\n\t3.\tWarm the Tortillas:\nHeat tortillas in a dry skillet for a few seconds until warm.\n\t4.\tAssemble the Tacos:\nPlace shrimp on each tortilla. Top with shredded cheddar cheese and chopped onions.\n\t5.\tServe:\nAdd a squeeze of fresh lime juice on top and enjoy immediately!\n\nSuper quick, fresh, and full of flavor!🌶️🧄🍋 #TacoTuesday #Tacos #FoodieLife #TacoLovers #SpicyEats #HomemadeDeliciousness #FreshFlavors #DinnerInspo #FlavorExplosion",
+      "publishedDate": "2024-12-21",
+      "publishedLabel": "Dec 21, 2024 1:16 pm",
+      "countryCodes": [],
+      "cuisine": "Personal / regional cooking",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/18090819070512931.webp",
+          "thumbnail": "/images/world-plate/18090819070512931-small.webp",
+          "alt": "Garlic Chili Lime Shrimp Tacos — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18030110456400696.webp",
+          "thumbnail": "/images/world-plate/18030110456400696-small.webp",
+          "alt": "Garlic Chili Lime Shrimp Tacos — photograph 2"
+        }
+      ],
+      "ingredients": "•\t1 lb shrimp (peeled and deveined)\n\t•\t2 fresh limes (juice and zest)\n\t•\t3 cloves garlic, minced\n\t•\t1 fresh chili, finely chopped (or 1 tsp chili flakes)\n\t•\t1 tsp paprika\n\t•\tSalt and pepper to taste\n\t•\t2 tbsp olive oil\n\t•\t6-8 small tortillas\n\t•\t1 cup shredded cheddar cheese\n\t•\t1/4 cup chopped white or green onion",
+      "instructions": "1.\tPrep the Shrimp:\nIn a bowl, combine shrimp, lime zest, lime juice, garlic, chili, paprika, salt, and pepper. Toss to coat evenly.\n\t2.\tCook the Shrimp:\nHeat olive oil in a skillet over medium heat. Add the shrimp and cook for 2-3 minutes per side, until pink and fully cooked.\n\t3.\tWarm the Tortillas:\nHeat tortillas in a dry skillet for a few seconds until warm.\n\t4.\tAssemble the Tacos:\nPlace shrimp on each tortilla. Top with shredded cheddar cheese and chopped onions.\n\t5.\tServe:\nAdd a squeeze of fresh lime juice on top and enjoy immediately!\n\nSuper quick, fresh, and full of flavor!🌶️🧄🍋 #TacoTuesday #Tacos #FoodieLife #TacoLovers #SpicyEats #HomemadeDeliciousness #FreshFlavors #DinnerInspo #FlavorExplosion"
+    },
+    {
+      "id": "plate-17842658385389047",
+      "title": "Yogurt-Marinated Kabobs",
+      "description": "Broil Method with Yogurt Marinade for Yogurt Kabobs:\n\t1.\tPrepare the Marinade:\nIn a large bowl, combine:\n\t•\t2 tablespoons plain yogurt\n\t•\t1 small onion, finely grated\n\t•\t2 garlic cloves, minced\n\t•\t1 teaspoon ground cumin\n\t•\t1 teaspoon ground coriander\n\t•\t1/2 teaspoon paprika\n\t•\t1/2 teaspoon turmeric or saffron\n\t•\tSalt and black pepper to taste\n\t2.\tMarinate the Meat:\nAdd 1 pound of chicken thigh or breast to the marinade. Mix thoroughly until well combined. Cover and let the mixture marinate in the refrigerator for at least 30 minutes (or up to 8 hours for deeper flavor).\n\t3.\tPreheat the Broiler:\nSet your oven to broil on high and position the oven rack about 6 inches from the broiler.\n\t4.\tPrepare a Baking Sheet:\nLine a baking sheet with foil and lightly grease it to prevent sticking.\n\t5.\tBroil the Kabobs:\nPlace the kabobs on the prepared baking sheet. Broil for 5-6 minutes on one side, then carefully flip them using tongs. Broil for another 3-4 minutes on the other side, or until the kabobs are fully cooked and slightly charred.\n\t7.\tPrepare the Yogurt Sauce (Optional):\nWhile the kabobs are broiling, mix together:\n\t•\t1 cup plain yogurt\n\t•\t1 tablespoon olive oil\n\t•\t1 garlic clove, minced\n\t•\t1 teaspoon lemon juice\n\t•\tPinch of salt\n\t8.\tServe:\nDrizzle the kabobs with the yogurt sauce, garnish with fresh parsley, and serve with pita, rice, or salad.",
+      "caption": "Discover the rich, tangy, and smoky flavors of yogurt marinated Kabob – a Middle Eastern-inspired dish that’s perfect for any occasion! Pair it with warm pita, a fresh salad, or fragrant rice. Here’s how to bring this delicious recipe to life:\n\nBroil Method with Yogurt Marinade for Yogurt Kabobs:\n\t1.\tPrepare the Marinade:\nIn a large bowl, combine:\n\t•\t2 tablespoons plain yogurt\n\t•\t1 small onion, finely grated\n\t•\t2 garlic cloves, minced\n\t•\t1 teaspoon ground cumin\n\t•\t1 teaspoon ground coriander\n\t•\t1/2 teaspoon paprika\n\t•\t1/2 teaspoon turmeric or saffron\n\t•\tSalt and black pepper to taste\n\t2.\tMarinate the Meat:\nAdd 1 pound of chicken thigh or breast to the marinade. Mix thoroughly until well combined. Cover and let the mixture marinate in the refrigerator for at least 30 minutes (or up to 8 hours for deeper flavor).\n\t3.\tPreheat the Broiler:\nSet your oven to broil on high and position the oven rack about 6 inches from the broiler.\n\t4.\tPrepare a Baking Sheet:\nLine a baking sheet with foil and lightly grease it to prevent sticking.\n\t5.\tBroil the Kabobs:\nPlace the kabobs on the prepared baking sheet. Broil for 5-6 minutes on one side, then carefully flip them using tongs. Broil for another 3-4 minutes on the other side, or until the kabobs are fully cooked and slightly charred.\n\t7.\tPrepare the Yogurt Sauce (Optional):\nWhile the kabobs are broiling, mix together:\n\t•\t1 cup plain yogurt\n\t•\t1 tablespoon olive oil\n\t•\t1 garlic clove, minced\n\t•\t1 teaspoon lemon juice\n\t•\tPinch of salt\n\t8.\tServe:\nDrizzle the kabobs with the yogurt sauce, garnish with fresh parsley, and serve with pita, rice, or salad.\n\nMarinating the kabobs in yogurt before broiling makes them extra tender and flavorful while still achieving that delicious charred exterior!\n\nLet us know how your Yogurt Kabobs turn out! Share your version in the comments or tag us. Cooking connects us to the world – one plate at a time!\n\n#Kabob #WorldPlatesChronicles #MiddleEasternFlavors #FoodieAdventure #GlobalEats #FlavorsOfTheWorld #CulinaryJourney",
+      "publishedDate": "2024-12-20",
+      "publishedLabel": "Dec 20, 2024 1:45 pm",
+      "countryCodes": [],
+      "cuisine": "Middle Eastern-inspired",
+      "associationEvidence": "No specific country assigned; caption is regional, personal or ambiguous.",
+      "photos": [
+        {
+          "src": "/images/world-plate/17842658385389047.webp",
+          "thumbnail": "/images/world-plate/17842658385389047-small.webp",
+          "alt": "Yogurt-Marinated Kabobs — photograph 1"
+        },
+        {
+          "src": "/images/world-plate/18009084911680736.webp",
+          "thumbnail": "/images/world-plate/18009084911680736-small.webp",
+          "alt": "Yogurt-Marinated Kabobs — photograph 2"
+        }
+      ]
+    }
+  ]
+}

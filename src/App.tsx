@@ -70,7 +70,7 @@ export default function App() {
       >
         Skip to content
       </a>
-      <div className={location.pathname === "/performance-lab" ? "site-shell performance-layout" : "site-shell"}>
+      <div className={location.pathname === "/performance-lab" ? "site-shell performance-layout" : location.pathname === "/projects/world-plate-chronicles" ? "site-shell world-plate-layout" : "site-shell"}>
         <header className="site-header">
           <Brand showMascot={false} />
           <button
